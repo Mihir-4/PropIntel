@@ -1,0 +1,80 @@
+{
+  "dataset_version": "1.0.0",
+  "created_at": "2026-06-30T13:25:14.910501",
+  "rows": 34990,
+  "columns": 39,
+  "column_list": [
+    "property_id",
+    "source_dataset",
+    "source_file",
+    "city",
+    "locality_raw",
+    "locality",
+    "property_type",
+    "bhk",
+    "area_sqft",
+    "furnishing",
+    "parking",
+    "amen_gymnasium",
+    "amen_swimming_pool",
+    "amen_clubhouse",
+    "amen_24x7_security",
+    "amen_lift_available",
+    "amen_power_backup",
+    "amen_landscaped_gardens",
+    "amen_shopping_mall",
+    "amen_hospital",
+    "amen_school",
+    "listed_price",
+    "price_per_sqft",
+    "listing_density",
+    "locality_price_pct_rank",
+    "amenity_score",
+    "crime_index",
+    "population_density",
+    "annual_appreciation_pct",
+    "rental_yield_pct",
+    "market_volatility",
+    "growth_score",
+    "infrastructure_score",
+    "city_price_percentile",
+    "luxury_flag",
+    "prime_location_flag",
+    "area_category",
+    "bhk_category",
+    "area_per_bhk"
+  ],
+  "raw_columns": 21,
+  "engineered_columns": 18,
+  "lookup_tables": [
+    {
+      "name": "market_stats",
+      "rows": 7,
+      "level": "city"
+    },
+    {
+      "name": "locality_statistics",
+      "rows": 2294,
+      "level": "locality"
+    }
+  ],
+  "cities": [
+    "Ahmedabad",
+    "Bangalore",
+    "Chennai",
+    "Delhi",
+    "Hyderabad",
+    "Kolkata",
+    "Mumbai"
+  ],
+  "city_distribution": {
+    "Mumbai": 6875,
+    "Kolkata": 6272,
+    "Ahmedabad": 6077,
+    "Bangalore": 5488,
+    "Chennai": 4288,
+    "Delhi": 4060,
+    "Hyderabad": 1930
+  },
+  "property_id_format": "PROP000001"
+}

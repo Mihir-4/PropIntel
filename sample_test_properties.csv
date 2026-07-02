@@ -1,0 +1,29 @@
+city,locality,bhk,area_sqft,listed_price,parking,amen_gymnasium,amen_swimming_pool,amen_clubhouse,amen_24x7_security,amen_lift_available,amen_power_backup,amen_landscaped_gardens,amen_shopping_mall,amen_hospital,amen_school
+Mumbai,Andheri West,2,950,18500000,True,True,True,True,True,True,True,True,True,True,True
+Mumbai,Powai,3,1450,32000000,True,True,True,True,True,True,True,True,False,True,True
+Mumbai,Thane West,2,1100,12000000,True,True,False,True,True,True,True,False,True,True,True
+Mumbai,Borivali West,3,1350,22000000,True,True,True,True,True,True,True,True,True,True,True
+Mumbai,Chembur,2,890,15500000,True,False,True,True,True,True,True,False,False,True,True
+Bangalore,Whitefield,3,1500,14500000,True,True,True,True,True,True,True,True,True,True,True
+Bangalore,Sarjapur Road,2,1100,9800000,True,True,True,False,True,True,True,False,False,True,True
+Bangalore,Hebbal,4,2200,28000000,True,True,True,True,True,True,True,True,True,True,True
+Bangalore,Electronic City,2,1050,7500000,True,True,False,False,True,True,True,False,True,True,True
+Bangalore,Indiranagar,3,1600,38000000,True,True,True,True,True,True,True,True,True,True,True
+Delhi,Vasant Kunj,3,1800,42000000,True,True,True,True,True,True,True,True,True,True,True
+Delhi,Dwarka,2,1200,11500000,True,True,False,True,True,True,True,False,True,True,True
+Delhi,Saket,4,2500,68000000,True,True,True,True,True,True,True,True,True,True,True
+Delhi,Rohini,2,1050,8500000,False,False,False,False,True,True,True,False,False,True,True
+Delhi,Greater Kailash,3,1700,55000000,True,True,True,True,True,True,True,True,True,True,True
+Chennai,Velachery,2,1100,8800000,True,True,True,False,True,True,True,False,True,True,True
+Chennai,Adyar,3,1500,21000000,True,True,True,True,True,True,True,True,True,True,True
+Chennai,OMR,2,1250,9200000,True,True,True,True,True,True,True,True,False,True,True
+Hyderabad,Gachibowli,3,1650,16500000,True,True,True,True,True,True,True,True,True,True,True
+Hyderabad,Madhapur,2,1200,11000000,True,True,True,True,True,True,True,True,True,True,True
+Hyderabad,Kondapur,4,2200,28000000,True,True,True,True,True,True,True,True,True,True,True
+Kolkata,New Town,2,1100,6800000,True,True,True,False,True,True,True,False,True,True,True
+Kolkata,Rajarhat,3,1400,9500000,True,True,True,True,True,True,True,False,True,True,True
+Kolkata,Salt Lake,3,1550,14500000,True,True,True,True,True,True,True,True,True,True,True
+Ahmedabad,Bopal,3,1500,8500000,True,True,True,True,True,True,True,True,True,True,True
+Ahmedabad,Thaltej,4,2200,35000000,True,True,True,True,True,True,True,True,True,True,True
+Ahmedabad,Satellite,2,1100,7200000,True,True,False,True,True,True,True,False,True,True,True
+Ahmedabad,Vastrapur,3,1400,11500000,True,True,True,True,True,True,True,True,True,True,True

@@ -1,0 +1,67 @@
+======================================================================
+STANDARDIZATION REPORT (PHASE 1.1)
+Generated: 2026-06-29T17:27:37.226259
+======================================================================
+
+SOURCE INVENTORY:
+----------------------------------------------------------------------
+File:    Mumbai.csv
+City:    Mumbai
+Dataset: metro_mumbai
+Rows:    7719 → 7719
+
+File:    Delhi.csv
+City:    Delhi
+Dataset: metro_delhi
+Rows:    4998 → 4998
+
+File:    Bangalore.csv
+City:    Bangalore
+Dataset: metro_bangalore
+Rows:    6207 → 6207
+
+File:    Chennai.csv
+City:    Chennai
+Dataset: metro_chennai
+Rows:    5014 → 5014
+
+File:    Hyderabad.csv
+City:    Hyderabad
+Dataset: metro_hyderabad
+Rows:    2518 → 2518
+
+File:    Kolkata.csv
+City:    Kolkata
+Dataset: metro_kolkata
+Rows:    6507 → 6507
+
+File:    ahmedabad.csv
+City:    Ahmedabad
+Dataset: magicbricks_ahmedabad
+Rows:    6853 → 6853
+
+OUTPUT SCHEMA VERIFICATION:
+----------------------------------------------------------------------
+source_dataset                 | Non-Null:  100.0% | Dtype: object
+source_file                    | Non-Null:  100.0% | Dtype: object
+city                           | Non-Null:  100.0% | Dtype: object
+locality_raw                   | Non-Null:  100.0% | Dtype: object
+locality                       | Non-Null:  100.0% | Dtype: object
+property_type                  | Non-Null:   17.1% | Dtype: object
+bhk                            | Non-Null:   99.9% | Dtype: Int64
+area_sqft                      | Non-Null:  100.0% | Dtype: float64
+furnishing                     | Non-Null:   15.4% | Dtype: object
+parking                        | Non-Null:   82.8% | Dtype: object
+amen_gymnasium                 | Non-Null:   82.8% | Dtype: object
+amen_swimming_pool             | Non-Null:   82.8% | Dtype: object
+amen_clubhouse                 | Non-Null:   82.8% | Dtype: object
+amen_24x7_security             | Non-Null:   82.8% | Dtype: object
+amen_lift_available            | Non-Null:   82.8% | Dtype: object
+amen_power_backup              | Non-Null:   82.8% | Dtype: object
+amen_landscaped_gardens        | Non-Null:   82.8% | Dtype: object
+amen_shopping_mall             | Non-Null:   82.8% | Dtype: object
+amen_hospital                  | Non-Null:   82.8% | Dtype: object
+amen_school                    | Non-Null:   82.8% | Dtype: object
+listed_price                   | Non-Null:   99.7% | Dtype: float64
+
+======================================================================

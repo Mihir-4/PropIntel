@@ -1,0 +1,90 @@
+source_dataset,source_file,city,locality_raw,locality,property_type,bhk,area_sqft,furnishing,parking,amen_gymnasium,amen_swimming_pool,amen_clubhouse,amen_24x7_security,amen_lift_available,amen_power_backup,amen_landscaped_gardens,amen_shopping_mall,amen_hospital,amen_school,listed_price,failure_reason
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,600.0,Unfurnished,,,,,,,,,,,,2500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Ghodasar,Ghodasar,Apartment,2.0,55.0,Semi-Furnished,,,,,,,,,,,,3400000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,2bhk vandanam gota,2Bhk Vandanam Gota,Apartment,2.0,85.0,Unfurnished,,,,,,,,,,,,5300000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,sarfaraj sarkar,Sarfaraj Sarkar,Apartment,1.0,70.0,Unfurnished,,,,,,,,,,,,1500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,900.0,Unfurnished,,,,,,,,,,,,4500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Avkar hall,Avkar Hall,Apartment,1.0,55.0,Furnished,,,,,,,,,,,,200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Pramukh Darshan Apartment,Pramukh Darshan Apartment,Apartment,1.0,75.0,Semi-Furnished,,,,,,,,,,,,1500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,800.0,Unfurnished,,,,,,,,,,,,3700000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Ghodasar,Ghodasar,Apartment,1.0,91.0,Unfurnished,,,,,,,,,,,,1700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Khamasa,Khamasa,Apartment,1.0,42.0,Unfurnished,,,,,,,,,,,,2100000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,80.0,Unfurnished,,,,,,,,,,,,1600000.0,area_below_100_sqft|empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,400.0,Semi-Furnished,,,,,,,,,,,,4000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Vasna,Vasna,Apartment,1.0,60.0,Semi-Furnished,,,,,,,,,,,,3000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,1000.0,Semi-Furnished,,,,,,,,,,,,3150000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,720.0,Semi-Furnished,,,,,,,,,,,,4200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Vasna,Vasna,Apartment,1.0,68.0,Semi-Furnished,,,,,,,,,,,,3200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Juhapura,Juhapura,Apartment,1.0,12.0,Furnished,,,,,,,,,,,,450000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,740.0,Unfurnished,,,,,,,,,,,,2300000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,765.0,Furnished,,,,,,,,,,,,4500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,800.0,Unfurnished,,,,,,,,,,,,2600000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Builder Floor,1.0,500.0,Semi-Furnished,,,,,,,,,,,,2000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,790.0,Unfurnished,,,,,,,,,,,,2200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,1000.0,Furnished,,,,,,,,,,,,5000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,457.0,Unfurnished,,,,,,,,,,,,1950000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,774.0,Semi-Furnished,,,,,,,,,,,,2800000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Vasna,Vasna,Apartment,1.0,80.0,Semi-Furnished,,,,,,,,,,,,3250000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Meghaninagar,Meghaninagar,Apartment,1.0,80.0,Unfurnished,,,,,,,,,,,,300000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Maninagar,Maninagar,Apartment,1.0,75.0,Semi-Furnished,,,,,,,,,,,,1800000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Maninagar,Maninagar,Apartment,1.0,70.0,Unfurnished,,,,,,,,,,,,1700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Builder Floor,1.0,372.0,Unfurnished,,,,,,,,,,,,1200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Godhavi,Godhavi,Apartment,1.0,65.0,Unfurnished,,,,,,,,,,,,1400000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Bopal,Bopal,Apartment,2.0,75.0,Semi-Furnished,,,,,,,,,,,,3000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,999.0,Unfurnished,,,,,,,,,,,,5100000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Ambawadi,Ambawadi,Apartment,2.0,90.0,Unfurnished,,,,,,,,,,,,1500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,naroda,Naroda,Apartment,1.0,90.0,Semi-Furnished,,,,,,,,,,,,1600000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Sanand,Sanand,Apartment,1.0,77.0,Unfurnished,,,,,,,,,,,,1700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Isanpur,Isanpur,Apartment,1.0,72.0,Semi-Furnished,,,,,,,,,,,,1500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Nana Chiloda,Nana Chiloda,Apartment,2.0,82.0,Furnished,,,,,,,,,,,,4900000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Muthia,Muthia,Apartment,1.0,86.0,Unfurnished,,,,,,,,,,,,1750000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,avas yojna,Avas Yojna,Apartment,1.0,28.0,Furnished,,,,,,,,,,,,2200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1000.0,Unfurnished,,,,,,,,,,,,5200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,513.0,Unfurnished,,,,,,,,,,,,2600000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Maninagar,Maninagar,Apartment,1.0,70.0,Semi-Furnished,,,,,,,,,,,,1650000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Vatva,Vatva,Apartment,1.0,56.0,Unfurnished,,,,,,,,,,,,1000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Saraspur,Saraspur,Apartment,1.0,25.0,Semi-Furnished,,,,,,,,,,,,700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,990.0,Furnished,,,,,,,,,,,,5000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1584.0,Unfurnished,,,,,,,,,,,,5000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,1.0,765.0,Furnished,,,,,,,,,,,,4200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Saraspur,Saraspur,Apartment,1.0,45.0,Unfurnished,,,,,,,,,,,,1310000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,990.0,Unfurnished,,,,,,,,,,,,4200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Odhav,Odhav,Apartment,1.0,36.0,Unfurnished,,,,,,,,,,,,2600000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Narolgam,Narolgam,Apartment,1.0,75.0,Unfurnished,,,,,,,,,,,,1650000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Lambha,Lambha,Apartment,1.0,80.0,Unfurnished,,,,,,,,,,,,2700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,100.0,Unfurnished,,,,,,,,,,,,650000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,810.0,Unfurnished,,,,,,,,,,,,4850000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,864.0,Semi-Furnished,,,,,,,,,,,,6100000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,543.0,Semi-Furnished,,,,,,,,,,,,6200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1395.0,Semi-Furnished,,,,,,,,,,,,7800000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,800.0,Semi-Furnished,,,,,,,,,,,,7500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,805.0,Furnished,,,,,,,,,,,,6700000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1647.0,Unfurnished,,,,,,,,,,,,10000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1066.0,Furnished,,,,,,,,,,,,6800000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,963.0,Unfurnished,,,,,,,,,,,,10500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,945.0,Unfurnished,,,,,,,,,,,,6500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1650.0,Unfurnished,,,,,,,,,,,,8500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,999.0,Unfurnished,,,,,,,,,,,,5500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,1188.0,Furnished,,,,,,,,,,,,5500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1620.0,Unfurnished,,,,,,,,,,,,7200000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,968.0,Unfurnished,,,,,,,,,,,,7100000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,2.0,1350.0,Semi-Furnished,,,,,,,,,,,,7800000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1350.0,Furnished,,,,,,,,,,,,7500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Penthouse,3.0,1700.0,Unfurnished,,,,,,,,,,,,8000000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Vastral,Vastral,Apartment,3.0,35.0,Unfurnished,,,,,,,,,,,,6200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,2700.0,Unfurnished,,,,,,,,,,,,22900000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1710.0,Unfurnished,,,,,,,,,,,,13799999.999999998,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,3.0,1800.0,Unfurnished,,,,,,,,,,,,15100000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,,,Apartment,4.0,2070.0,Unfurnished,,,,,,,,,,,,12500000.0,empty_locality
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Nikol,Nikol,Apartment,3.0,93.0,Furnished,,,,,,,,,,,,11000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Hebatpur,Hebatpur,Apartment,4.0,25.0,,,,,,,,,,,,,28500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Hebatpur,Hebatpur,Apartment,4.0,25.0,,,,,,,,,,,,,28700000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Hebatpur,Hebatpur,Apartment,4.0,25.0,,,,,,,,,,,,,28300000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Hebatpur,Hebatpur,Apartment,4.0,25.0,,,,,,,,,,,,,28200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Hebatpur,Hebatpur,Apartment,4.0,25.0,,,,,,,,,,,,,29000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Shilaj,Shilaj,Penthouse,5.0,12.0,Unfurnished,,,,,,,,,,,,70000000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Bodakdev,Bodakdev,Apartment,5.0,750000.0,Unfurnished,,,,,,,,,,,,76500000.0,area_above_50000_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Ambli,Ambli,Apartment,6.0,13.0,Unfurnished,,,,,,,,,,,,160500000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Ambli,Ambli,Apartment,4.0,10.0,Unfurnished,,,,,,,,,,,,131200000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Iscon Ambli Road,Iscon Ambli Road,Penthouse,6.0,11.0,Unfurnished,,,,,,,,,,,,142800000.0,area_below_100_sqft
+magicbricks_ahmedabad,ahmedabad.csv,Ahmedabad,Iscon Ambli Road,Iscon Ambli Road,Apartment,6.0,12.0,Unfurnished,,,,,,,,,,,,144100000.0,area_below_100_sqft

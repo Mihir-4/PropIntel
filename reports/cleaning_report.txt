@@ -1,0 +1,54 @@
+======================================================================
+DATA CLEANING REPORT (PHASE 1.2)
+Generated: 2026-06-29T17:27:45.124452
+Reference Year: 2026
+======================================================================
+
+PIPELINE STEPS:
+----------------------------------------------------------------------
+  Input rows                       :   39,816
+  Dropped (critical nulls)         :      167  ( 0.42%)
+  Dropped (exact duplicates)       :    4,570  (11.48%)
+  Dropped (validation failures)    :       89  ( 0.22%)
+  FINAL CLEAN ROWS                 :   34,990  (87.88%)
+
+VALIDATION FAILURE BREAKDOWN:
+----------------------------------------------------------------------
+  empty_locality                                    46
+  area_below_100_sqft                               43
+  area_above_50000_sqft                              1
+
+CITY DISTRIBUTION AFTER CLEANING:
+----------------------------------------------------------------------
+  Mumbai           6,875  (19.65%)
+  Delhi            4,060  (11.60%)
+  Bangalore        5,488  (15.68%)
+  Hyderabad        1,930  ( 5.52%)
+  Chennai          4,288  (12.25%)
+  Kolkata          6,272  (17.93%)
+  Ahmedabad        6,077  (17.37%)
+
+LOCALITY NORMALIZATION SAMPLES (first 20 changes):
+----------------------------------------------------------------------
+  'kandivali'  →  'Kandivali'
+  'thakur village kandivali east'  →  'Thakur Village Kandivali East'
+  'raheja vihar'  →  'Raheja Vihar'
+  'raheja vihar'  →  'Raheja Vihar'
+  'MHADA Colony 20'  →  'Mhada Colony 20'
+  'taloja panchanand'  →  'Taloja Panchanand'
+  'azad nagar'  →  'Azad Nagar'
+  'taloja panchanand'  →  'Taloja Panchanand'
+  '15th Road'  →  '15Th Road'
+  'Vasai east'  →  'Vasai East'
+  'ULWE SECTOR 19'  →  'Ulwe Sector 19'
+  'Worli South Mumbai'  →  'Worli South'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'mumbai'  →  'Mumbai'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+  'Mira Road and Beyond'  →  'Mira Road And Beyond'
+
+======================================================================

@@ -1,0 +1,71 @@
+{
+  "generated_at": "2026-06-30T15:01:05.364968",
+  "best_model": "catboost",
+  "results": [
+    {
+      "name": "catboost",
+      "metrics": {
+        "MAE": 5589687.820434404,
+        "RMSE": 20662007.858614977,
+        "MSE": 426918568749467.06,
+        "R2": 0.31641922836960956,
+        "MAPE_pct": 42.37822107263345
+      },
+      "train_time_sec": 4.152111530303955,
+      "predict_time_sec": 0.049807071685791016,
+      "artifact": "D:\\Data Vidwan\\Task 7(Real Estate Platform)\\data\\models\\catboost.pkl"
+    },
+    {
+      "name": "lightgbm",
+      "metrics": {
+        "MAE": 5556453.711877366,
+        "RMSE": 20978395.048189502,
+        "MSE": 440093058797901.8,
+        "R2": 0.29532427318992305,
+        "MAPE_pct": 42.31084418319194
+      },
+      "train_time_sec": 0.6457178592681885,
+      "predict_time_sec": 0.029999732971191406,
+      "artifact": "D:\\Data Vidwan\\Task 7(Real Estate Platform)\\data\\models\\lightgbm.pkl"
+    },
+    {
+      "name": "random_forest",
+      "metrics": {
+        "MAE": 5780437.328268993,
+        "RMSE": 21010649.882307187,
+        "MSE": 441447408476895.0,
+        "R2": 0.2931556924197415,
+        "MAPE_pct": 46.14800309532538
+      },
+      "train_time_sec": 3.171917676925659,
+      "predict_time_sec": 0.06088519096374512,
+      "artifact": "D:\\Data Vidwan\\Task 7(Real Estate Platform)\\data\\models\\random_forest.pkl"
+    },
+    {
+      "name": "xgboost",
+      "metrics": {
+        "MAE": 5718122.47146778,
+        "RMSE": 21807826.835673437,
+        "MSE": 475581311294718.56,
+        "R2": 0.2385005864230344,
+        "MAPE_pct": 45.25066865392213
+      },
+      "train_time_sec": 0.9843945503234863,
+      "predict_time_sec": 0.01400303840637207,
+      "artifact": "D:\\Data Vidwan\\Task 7(Real Estate Platform)\\data\\models\\xgboost.pkl"
+    },
+    {
+      "name": "linear_regression",
+      "metrics": {
+        "MAE": 6308990.231086475,
+        "RMSE": 22890851.215059463,
+        "MSE": 523991069349989.4,
+        "R2": 0.1609870225066281,
+        "MAPE_pct": 48.033057895599576
+      },
+      "train_time_sec": 0.13729500770568848,
+      "predict_time_sec": 0.00099945068359375,
+      "artifact": "D:\\Data Vidwan\\Task 7(Real Estate Platform)\\data\\models\\linear_regression.pkl"
+    }
+  ]
+}

@@ -1,0 +1,2295 @@
+city,locality,listings,median_price,median_price_per_sqft,median_area,median_bhk,amenity_coverage
+Ahmedabad,Panchavati 2Nd Lane,1,20000000.0,117647.0,170.0,4.0,0.0
+Ahmedabad,Tp 44 Chandkheda,1,12500000.0,89286.0,140.0,3.0,0.0
+Ahmedabad,Karnavati Club Road,1,8000000.0,60150.0,133.0,2.0,0.0
+Ahmedabad,Narol Vatva Road,1,2300000.0,20909.0,110.0,2.0,0.0
+Ahmedabad,Rajpur Gomtipur Road,1,6000000.0,20000.0,300.0,2.0,0.0
+Ahmedabad,Bhavya Park,2,76150000.0,19606.0,3924.0,6.0,0.0
+Ahmedabad,New C G Road Chandkheda,1,13000000.0,18571.0,700.0,3.0,0.0
+Ahmedabad,Panchavati Society,12,49450000.0,16876.0,3056.0,4.0,0.0
+Ahmedabad,15 The Address,1,59900000.0,16779.0,3570.0,4.0,0.0
+Ahmedabad,Rajpath Rangoli Road,12,53700000.0,16685.0,3500.0,5.0,0.0
+Ahmedabad,Friends Colony Bodakdev,18,48850000.0,16262.0,3000.0,4.0,0.0
+Ahmedabad,Reva,1,27000000.0,16052.0,1682.0,4.0,0.0
+Ahmedabad,Vaishno Devi Circle,2,20900000.0,15864.0,1214.0,3.5,0.0
+Ahmedabad,Iscon Ambli Road,155,55000000.0,15837.0,3500.0,4.0,0.0
+Ahmedabad,Ambli Bopal Road,123,52700000.0,15500.0,3239.0,4.0,0.0
+Ahmedabad,Shivranjani Cross Road,1,40000000.0,15420.0,2594.0,4.0,0.0
+Ahmedabad,Ambli Road,17,52300000.0,15399.0,3335.0,4.0,0.0
+Ahmedabad,Sumeru,8,37400000.0,15393.0,2462.0,4.0,0.0
+Ahmedabad,Takshashila Air,1,25000000.0,15244.0,1640.0,3.0,0.0
+Ahmedabad,Someshwar Park 3,1,48000000.0,15094.0,3180.0,4.0,0.0
+Ahmedabad,Ambika Nagar Thaltej,1,53600000.0,14856.0,3608.0,4.0,0.0
+Ahmedabad,Panjara Pole,3,36500000.0,14811.0,2495.0,4.0,0.0
+Ahmedabad,Gulmohar,5,62000000.0,14384.0,4015.0,4.0,0.0
+Ahmedabad,Bodakdev,298,38400000.0,14247.0,2935.0,4.0,0.0
+Ahmedabad,Ambli,335,41000000.0,14153.0,3237.0,4.0,0.0
+Ahmedabad,Off Sindhubhavan Road,1,27500000.0,14031.0,1960.0,4.0,0.0
+Ahmedabad,Abhishek Society,1,46000000.0,13814.0,3330.0,4.0,0.0
+Ahmedabad,Shilaj Ambli,13,32500000.0,13783.0,2362.0,4.0,0.0
+Ahmedabad,Block B Suryapooja,2,32550000.0,13623.0,2390.0,4.0,0.0
+Ahmedabad,Thaltej,268,32000000.0,13565.0,2256.0,4.0,0.0
+Ahmedabad,Vastrapur Gam,1,12000000.0,13289.0,903.0,3.0,0.0
+Ahmedabad,Jay Ambe Nagar,3,15000000.0,13229.0,1820.0,3.0,0.0
+Ahmedabad,University Road,2,28200000.0,13216.0,2122.0,4.0,0.0
+Ahmedabad,Shivranjani,2,34700000.0,12817.0,2784.0,3.5,0.0
+Ahmedabad,Drive In Road,30,26200000.0,12720.0,2090.0,4.0,0.0
+Ahmedabad,Thaltej Shilaj Road,8,32300000.0,12678.0,2125.0,4.0,0.0
+Ahmedabad,Kameshwar Vihar Satellite,3,28100000.0,12489.0,2190.0,4.0,0.0
+Ahmedabad,Ratnakar Beumound,1,48000000.0,12308.0,3900.0,4.0,0.0
+Ahmedabad,Pooja Flats,1,6000000.0,12000.0,500.0,2.0,0.0
+Ahmedabad,Nehru Park,3,12500000.0,11985.0,1018.0,3.0,0.0
+Ahmedabad,Hebatpur,36,29800000.0,11809.0,2542.0,4.0,0.0
+Ahmedabad,Ullaria Road,1,35100000.0,11798.0,2975.0,5.0,0.0
+Ahmedabad,Nehru Nagar Ambawadi,14,19350000.0,11772.0,1577.0,3.5,0.0
+Ahmedabad,Anand Nagar Thaltej,5,31000000.0,11696.0,4169.0,4.0,0.0
+Ahmedabad,Satellite Road,5,30500000.0,11627.0,2262.0,4.0,0.0
+Ahmedabad,Redevelopment Society Investment Opportunity,1,5200000.0,11556.0,450.0,2.0,0.0
+Ahmedabad,Navrangpura Iswar Bhuvan,1,15200000.0,11472.0,1325.0,3.0,0.0
+Ahmedabad,Takshshila Elegna,1,12000000.0,11429.0,1050.0,3.0,0.0
+Ahmedabad,Takshashila School Road,1,12000000.0,11396.0,1053.0,3.0,0.0
+Ahmedabad,Prernatirth Derasar Road,2,20550000.0,11390.0,1600.0,3.0,0.0
+Ahmedabad,Shreepath Apartment,3,25000000.0,11251.0,2222.0,3.0,0.0
+Ahmedabad,Sector 7 South Bopal,2,12900000.0,11207.0,1128.0,3.5,0.0
+Ahmedabad,Vandematram Arcade,1,8790000.0,11187.0,786.0,2.0,0.0
+Ahmedabad,Sujata Flats Shahibaug,1,10000000.0,11111.0,900.0,3.0,0.0
+Ahmedabad,Science City,111,24800000.0,11068.0,2097.0,4.0,0.0
+Ahmedabad,Corporate Road,9,26000000.0,11064.0,1650.0,4.0,0.0
+Ahmedabad,Jodhpur,21,18500000.0,11038.0,1950.0,4.0,0.0
+Ahmedabad,100 Feet Road,1,33000000.0,11000.0,3000.0,3.0,0.0
+Ahmedabad,Sola,33,15500000.0,10996.0,2070.0,3.0,0.0
+Ahmedabad,Sahajanand Osice,1,7500000.0,10965.0,684.0,2.0,0.0
+Ahmedabad,Chimanlal Girdharlal Road,6,17500000.0,10840.0,1650.0,3.0,0.0
+Ahmedabad,Serene Appartments,1,38000000.0,10826.0,3510.0,4.0,0.0
+Ahmedabad,Godrej Garden City Eden,1,10000000.0,10753.0,930.0,3.0,0.0
+Ahmedabad,Star Hights,1,7800000.0,10700.0,729.0,2.0,0.0
+Ahmedabad,Gurukul Road,3,10500000.0,10606.0,1170.0,3.0,0.0
+Ahmedabad,Jodhpur Gam Road,2,15190000.0,10599.0,1294.0,2.5,0.0
+Ahmedabad,Sardar Patel Stadium Road,3,11000000.0,10534.0,1305.0,3.0,0.0
+Ahmedabad,Vasupujya Elegance,1,11000000.0,10476.0,1050.0,3.0,0.0
+Ahmedabad,Science City Road,16,20750000.0,10378.0,2182.0,3.0,0.0
+Ahmedabad,Rang Jyot Society Naranpura,1,10800000.0,10286.0,1050.0,3.0,0.0
+Ahmedabad,Sukh Shahitya Hight Naroda,1,4600000.0,10222.0,450.0,2.0,0.0
+Ahmedabad,Sindhu Bhavan Marg,42,34300000.0,10188.0,3280.0,4.0,0.0
+Ahmedabad,Rajlaxmi Appartment,1,6000000.0,10101.0,594.0,2.0,0.0
+Ahmedabad,Shittal Dharohar,1,13000000.0,10101.0,1287.0,3.0,0.0
+Ahmedabad,Indus Sbr,1,40000000.0,10083.0,3967.0,4.0,0.0
+Ahmedabad,Dholka,1,1000000.0,10000.0,100.0,3.0,0.0
+Ahmedabad,Sargam Vatika Nikol,1,13500000.0,10000.0,1350.0,3.0,0.0
+Ahmedabad,Vastrapur,53,14500000.0,10000.0,1885.0,3.0,0.0
+Ahmedabad,Gota Gam,10,12250000.0,9952.0,1296.0,3.0,0.0
+Ahmedabad,Bhakti Nagar Mahavir Nagar,1,11900000.0,9917.0,1200.0,3.0,0.0
+Ahmedabad,Anand Nagar Prahlad Nagar,21,15000000.0,9722.0,1575.0,3.0,0.0
+Ahmedabad,Kk Nagar Road,1,9500000.0,9694.0,980.0,3.0,0.0
+Ahmedabad,Jodhpur Village Road,1,11500000.0,9680.0,1188.0,3.0,0.0
+Ahmedabad,Narayan Nagar Society,1,12000000.0,9662.0,1242.0,3.0,0.0
+Ahmedabad,Dharmanagar Society,1,4000000.0,9524.0,420.0,1.0,0.0
+Ahmedabad,Ashok Vatika,2,55650000.0,9447.0,5888.0,4.0,0.0
+Ahmedabad,Sundar Nagar,2,12150000.0,9434.0,1270.0,3.0,0.0
+Ahmedabad,Chharodi,48,12800000.0,9396.0,2188.0,3.0,0.0
+Ahmedabad,Judges Bunglow Road,11,14500000.0,9396.0,1800.0,4.0,0.0
+Ahmedabad,Rajnagar Society Paldi,1,14200000.0,9392.0,1512.0,3.0,0.0
+Ahmedabad,Bopal Gam,1,7500000.0,9375.0,800.0,3.0,0.0
+Ahmedabad,Shilaj,180,26950000.0,9354.0,2268.0,4.0,0.0
+Ahmedabad,Shreejibapa Complex,1,4200000.0,9333.0,450.0,1.0,0.0
+Ahmedabad,Mukhyamantri Awas Yojana,1,4500000.0,9290.0,484.0,2.0,0.0
+Ahmedabad,Anupama Flat,1,7500000.0,9259.0,810.0,2.0,0.0
+Ahmedabad,Hiradhan City,1,10500000.0,9259.0,1134.0,3.0,0.0
+Ahmedabad,Ramdev Nagar,7,12500000.0,9259.0,1350.0,3.0,0.0
+Ahmedabad,Duffnala,1,23000000.0,9091.0,2530.0,4.0,0.0
+Ahmedabad,Krushnadham Apartment,1,6000000.0,9009.0,666.0,2.0,0.0
+Ahmedabad,Manekbaug,1,15000000.0,9009.0,1665.0,4.0,0.0
+Ahmedabad,Ramnagar,1,8000000.0,8979.0,891.0,3.0,0.0
+Ahmedabad,Hemvir Ambience Ambavadi,1,35100000.0,8966.0,3915.0,4.0,0.0
+Ahmedabad,Pious Parrisar,1,7600000.0,8941.0,850.0,3.0,0.0
+Ahmedabad,Shanti Nagar Usmanpura,3,11000000.0,8871.0,1240.0,3.0,0.0
+Ahmedabad,Satellite,182,27500000.0,8864.0,2305.0,4.0,0.0
+Ahmedabad,Gujarat College Ground,1,15000000.0,8824.0,1700.0,3.0,0.0
+Ahmedabad,Godrej Garden City Road,1,6250000.0,8815.0,709.0,3.0,0.0
+Ahmedabad,Shahibag,32,13250000.0,8809.0,1498.0,3.0,0.0
+Ahmedabad,Favorite Residency,1,10000000.0,8772.0,1140.0,3.0,0.0
+Ahmedabad,Girivar Society,1,13000000.0,8754.0,1485.0,4.0,0.0
+Ahmedabad,Balvatika,3,7000000.0,8750.0,882.0,3.0,0.0
+Ahmedabad,Shyamal,8,7330000.0,8703.0,1225.0,2.5,0.0
+Ahmedabad,Chittavan,5,10500000.0,8678.0,1210.0,3.0,0.0
+Ahmedabad,Off Sindhubhavan Thaltej,1,4200000.0,8671.0,484.0,2.0,0.0
+Ahmedabad,North Bopal,4,9350000.0,8614.0,902.0,2.5,0.0
+Ahmedabad,Danilimda,1,8500000.0,8500.0,1000.0,3.0,0.0
+Ahmedabad,Navrangpura,55,15000000.0,8497.0,1900.0,3.0,0.0
+Ahmedabad,Ashram Road Area,1,7200000.0,8471.0,850.0,2.0,0.0
+Ahmedabad,Vaishnodevi Circle,208,12950000.0,8439.0,1755.0,3.0,0.0
+Ahmedabad,Aaryan Gloria,4,8500000.0,8379.0,1208.0,2.5,0.0
+Ahmedabad,Prahlad Nagar,59,16000000.0,8351.0,2000.0,3.0,0.0
+Ahmedabad,Uma Flats,1,6000000.0,8333.0,720.0,1.0,0.0
+Ahmedabad,Vandemataram Icon,1,7500000.0,8333.0,900.0,2.0,0.0
+Ahmedabad,Ambawadi,42,15400000.0,8332.0,1870.0,3.0,0.0
+Ahmedabad,Iim,6,25500000.0,8316.0,2230.0,4.0,0.0
+Ahmedabad,Aastha Homes New Vasna,1,5800000.0,8286.0,700.0,2.0,0.0
+Ahmedabad,Tulsi Status,2,7800000.0,8254.0,904.0,2.5,0.0
+Ahmedabad,Vishwanath South West,1,16000000.0,8205.0,1950.0,3.0,0.0
+Ahmedabad,Gokul Nagar Makarba,2,16150000.0,8198.0,1948.0,3.5,0.0
+Ahmedabad,Ashtvinayk Resedency,1,3900000.0,8193.0,476.0,2.0,0.0
+Ahmedabad,Pritamnagar Society,1,9000000.0,8182.0,1100.0,3.0,0.0
+Ahmedabad,R City,1,9500000.0,8162.0,1164.0,3.0,0.0
+Ahmedabad,Shahibaug,3,16100000.0,8131.0,1980.0,3.0,0.0
+Ahmedabad,Ellisbridge,20,16550000.0,8104.0,2028.0,3.0,0.0
+Ahmedabad,Cg Road,1,10500000.0,8062.0,1302.0,3.0,0.0
+Ahmedabad,Chandra Nagar,2,5900000.0,8016.0,762.0,2.0,0.0
+Ahmedabad,Motera Koteshwar Road,1,10500000.0,7937.0,1323.0,3.0,0.0
+Ahmedabad,Niyant Apartment,1,10000000.0,7937.0,1260.0,3.0,0.0
+Ahmedabad,Jagatpur,77,6800000.0,7899.0,1070.0,3.0,0.0
+Ahmedabad,Shela,480,14500000.0,7861.0,1768.0,3.0,0.0
+Ahmedabad,Viva Elegance 2,1,5600000.0,7854.0,713.0,2.0,0.0
+Ahmedabad,Law Garden,5,15900000.0,7852.0,1575.0,3.0,0.0
+Ahmedabad,Manekbag Society,1,6000000.0,7843.0,765.0,2.0,0.0
+Ahmedabad,Neelgagan Apartment,1,9000000.0,7826.0,1150.0,3.0,0.0
+Ahmedabad,Vishala,2,6000000.0,7821.0,780.0,2.0,0.0
+Ahmedabad,Dafnala,1,12500000.0,7812.0,1600.0,4.0,0.0
+Ahmedabad,Sarkhej Gandhinagar Highway,98,12500000.0,7812.0,1800.0,3.0,0.0
+Ahmedabad,Aec Char Rasta,4,11000000.0,7805.0,1302.0,3.0,0.0
+Ahmedabad,Koteshwar,15,11500000.0,7783.0,1458.0,3.0,0.0
+Ahmedabad,Nilmani Society,1,40000000.0,7779.0,5142.0,4.0,0.0
+Ahmedabad,Sarkhej Okaf,2,9350000.0,7711.0,1164.0,2.5,0.0
+Ahmedabad,Vastral Road,2,3000000.0,7697.0,478.0,1.5,0.0
+Ahmedabad,Shantipura Circle,20,12500000.0,7627.0,1687.0,3.0,0.0
+Ahmedabad,Gurukul,17,10000000.0,7626.0,1300.0,3.0,0.0
+Ahmedabad,Zaveri Palash Homes,1,3250000.0,7558.0,430.0,1.0,0.0
+Ahmedabad,Shalimar Flat Shahibaug,1,8500000.0,7556.0,1125.0,3.0,0.0
+Ahmedabad,Taxshila Colonials Manav Mandir Bunglow,1,7000000.0,7551.0,927.0,2.0,0.0
+Ahmedabad,Ambica Nagar Odhav,1,6000000.0,7500.0,800.0,2.0,0.0
+Ahmedabad,Sabarmati,5,6000000.0,7500.0,787.0,2.0,0.0
+Ahmedabad,Swara Samanvay,1,12000000.0,7500.0,1600.0,3.0,0.0
+Ahmedabad,Opp: Iocl Pretol Pump Adalaj,1,3500000.0,7479.0,468.0,2.0,0.0
+Ahmedabad,Old High Court,1,6500000.0,7455.0,872.0,3.0,0.0
+Ahmedabad,Hariom Appartment Nava Wadaj,1,2600000.0,7407.0,351.0,1.0,0.0
+Ahmedabad,Sahibagh,1,17000000.0,7356.0,2311.0,3.0,0.0
+Ahmedabad,Shapur By Center,1,9900000.0,7333.0,1350.0,6.0,0.0
+Ahmedabad,Mahavir Nagar Society,2,8200000.0,7303.0,1116.0,3.0,0.0
+Ahmedabad,Bhadaj,19,14000000.0,7286.0,2104.0,3.0,0.0
+Ahmedabad,Tragad Road,8,5700000.0,7275.0,1122.0,2.5,0.0
+Ahmedabad,Jagabhai Park,1,6500000.0,7222.0,900.0,2.0,0.0
+Ahmedabad,No,1,13000000.0,7222.0,1800.0,3.0,0.0
+Ahmedabad,Pritam Nagar Paldi,1,6500000.0,7222.0,900.0,2.0,0.0
+Ahmedabad,Kalol,4,5350000.0,7217.0,700.0,1.5,0.0
+Ahmedabad,Maninagar West,4,7400000.0,7209.0,1025.0,2.5,0.0
+Ahmedabad,Ambawadi Bazar,3,12500000.0,7158.0,1710.0,3.0,0.0
+Ahmedabad,Bhudarpura,1,4500000.0,7143.0,630.0,2.0,0.0
+Ahmedabad,Khodiyar,6,7775000.0,7134.0,1217.0,3.0,0.0
+Ahmedabad,Jawaharchowk Maninagar,3,6200000.0,7133.0,936.0,2.0,0.0
+Ahmedabad,New Cg Road,12,6825000.0,7124.0,1066.0,2.5,0.0
+Ahmedabad,Gandhinagar,2,6700000.0,7113.0,976.0,2.5,0.0
+Ahmedabad,Khanpur Darwaza,1,6500000.0,7104.0,915.0,2.0,0.0
+Ahmedabad,Nityanand Apartment Pritam Nagar Ellisbridge,1,11500000.0,7099.0,1620.0,3.0,0.0
+Ahmedabad,Soham Avenue,1,7650000.0,7083.0,1080.0,2.0,0.0
+Ahmedabad,Nava Naroda Road,2,3750000.0,7081.0,578.0,2.5,0.0
+Ahmedabad,Paldi,58,11300000.0,7049.0,1440.0,3.0,0.0
+Ahmedabad,Swaminarayan Park Nava Vadaj,2,5460000.0,7045.0,775.0,2.0,0.0
+Ahmedabad,Ghuma Gam,1,7100000.0,7044.0,1008.0,3.0,0.0
+Ahmedabad,Ag Complex,1,10000000.0,7008.0,1427.0,2.0,0.0
+Ahmedabad,Bol,2,13000000.0,6979.0,7072.0,3.0,0.0
+Ahmedabad,Gulbai Tekra,12,16300000.0,6971.0,2065.0,3.0,0.0
+Ahmedabad,Sharanam 7,1,14100000.0,6963.0,2025.0,3.0,0.0
+Ahmedabad,Gota,243,10700000.0,6951.0,1379.0,3.0,0.0
+Ahmedabad,Dholera,1,3500000.0,6944.0,504.0,2.0,0.0
+Ahmedabad,Shukan City,1,5900000.0,6941.0,850.0,2.0,0.0
+Ahmedabad,Usmanpura,8,12200000.0,6928.0,1800.0,3.0,0.0
+Ahmedabad,Anik Appartment Near L J Commerce College Vastrapur,1,7800000.0,6903.0,1130.0,2.0,0.0
+Ahmedabad,Shashwat Apartment,1,9000000.0,6897.0,1305.0,3.0,0.0
+Ahmedabad,Makarba Road,4,10850000.0,6878.0,1632.0,3.0,0.0
+Ahmedabad,Sardar Patel Nagar Chamunda Nagar,1,2350000.0,6871.0,342.0,1.0,0.0
+Ahmedabad,Dimple Flats,1,16000000.0,6838.0,2340.0,3.0,0.0
+Ahmedabad,Malhar Flats,1,4300000.0,6825.0,630.0,2.0,0.0
+Ahmedabad,Bopal,306,8500000.0,6805.0,1435.0,3.0,0.0
+Ahmedabad,Rambaug Kankariya Road,1,6000000.0,6803.0,882.0,2.0,0.0
+Ahmedabad,United Amaltous,1,5100000.0,6800.0,750.0,2.0,0.0
+Ahmedabad,Ashram Road,4,6750000.0,6790.0,1270.0,2.5,0.0
+Ahmedabad,Status Sky,1,6600000.0,6790.0,972.0,3.0,0.0
+Ahmedabad,Neelkanth Apartment-2,1,7000000.0,6763.0,1035.0,2.0,0.0
+Ahmedabad,Bhaikakanagar,2,5050000.0,6734.0,758.0,1.5,0.0
+Ahmedabad,Ognaj,7,7700000.0,6687.0,1314.0,3.0,0.0
+Ahmedabad,Nursary Road,1,4500000.0,6667.0,675.0,2.0,0.0
+Ahmedabad,Shyamal Cross Road,9,6700000.0,6667.0,1089.0,2.0,0.0
+Ahmedabad,Naranpura,34,11050000.0,6654.0,1535.0,3.0,0.0
+Ahmedabad,Yashkamal Society,1,9300000.0,6624.0,1404.0,3.0,0.0
+Ahmedabad,Jupiter Tower,1,14500000.0,6591.0,2200.0,3.0,0.0
+Ahmedabad,Vaishali Twonship,1,2550000.0,6589.0,387.0,1.0,0.0
+Ahmedabad,Motera,53,7500000.0,6588.0,1134.0,3.0,0.0
+Ahmedabad,Near Gota Cross Road,1,4600000.0,6575.0,700.0,3.0,0.0
+Ahmedabad,Bopal Ghuma Road,5,7000000.0,6559.0,1273.0,2.0,0.0
+Ahmedabad,Maninagar Road,1,5500000.0,6548.0,840.0,2.0,0.0
+Ahmedabad,Vasant Nagar,2,5575000.0,6516.0,854.0,2.5,0.0
+Ahmedabad,Ramdevnagar Road,1,4200000.0,6481.0,648.0,1.0,0.0
+Ahmedabad,Safal Parishkaar 2,1,5600000.0,6481.0,864.0,2.0,0.0
+Ahmedabad,Godrej Garden City,6,6750000.0,6430.0,980.0,3.0,0.0
+Ahmedabad,Aarohi Club Road,3,7200000.0,6400.0,1500.0,3.0,0.0
+Ahmedabad,Sg Highway,1,23000000.0,6389.0,3600.0,4.0,0.0
+Ahmedabad,Vikas Gruh Road,2,7500000.0,6364.0,1170.0,2.5,0.0
+Ahmedabad,Sath Sangath Appartment,1,11000000.0,6351.0,1732.0,3.0,0.0
+Ahmedabad,Vishwakunj Society,1,6000000.0,6349.0,945.0,2.0,0.0
+Ahmedabad,The Atlantis 2,1,6600000.0,6346.0,1040.0,3.0,0.0
+Ahmedabad,Bhairavnath Road,4,6000000.0,6333.0,950.0,2.0,0.0
+Ahmedabad,Bakeri Sugam Vasna,1,3700000.0,6325.0,585.0,1.0,0.0
+Ahmedabad,Paradise Park,1,3900000.0,6280.0,621.0,1.0,0.0
+Ahmedabad,Atlantis Wave,1,4800000.0,6258.0,767.0,2.0,0.0
+Ahmedabad,Silver Star Cross Roads,1,4800000.0,6202.0,774.0,2.0,0.0
+Ahmedabad,Sulasa Residency,1,7500000.0,6173.0,1215.0,3.0,0.0
+Ahmedabad,Vasna,42,5300000.0,6148.0,852.0,2.0,0.0
+Ahmedabad,Chandlodiya Road,2,6050000.0,6143.0,1030.0,2.0,0.0
+Ahmedabad,Navarangpura,2,7450000.0,6139.0,1215.0,2.0,0.0
+Ahmedabad,Janta Nagar Chandkheda,2,6750000.0,6125.0,1076.0,2.5,0.0
+Ahmedabad,Ayojan Nagar,2,9250000.0,6111.0,1545.0,2.5,0.0
+Ahmedabad,Gamdi Road,1,2390000.0,6097.0,392.0,2.0,0.0
+Ahmedabad,Shyam Vihar Shahwadi,1,2100000.0,6097.0,344.0,1.0,0.0
+Ahmedabad,Old Wadaj,4,7700000.0,6086.0,1221.0,2.5,0.0
+Ahmedabad,Vasan,1,4900000.0,6049.0,810.0,2.0,0.0
+Ahmedabad,Rushabh Aparment,1,7500000.0,6039.0,1242.0,2.0,0.0
+Ahmedabad,Krishna Baug,1,5000000.0,6024.0,830.0,2.0,0.0
+Ahmedabad,Chanakyapuri,12,6550000.0,6021.0,1184.0,2.0,0.0
+Ahmedabad,Makarba,29,11100000.0,6000.0,1755.0,3.0,0.0
+Ahmedabad,Shruti Apartment,1,13600000.0,5996.0,2268.0,3.0,0.0
+Ahmedabad,Kankaria,8,6400000.0,5993.0,950.0,2.5,0.0
+Ahmedabad,Cp Nagar 2,1,6200000.0,5990.0,1035.0,2.0,0.0
+Ahmedabad,Old Dhor Bazar,1,7100000.0,5976.0,1188.0,3.0,0.0
+Ahmedabad,Bhagvat Enclave,1,4300000.0,5972.0,720.0,2.0,0.0
+Ahmedabad,Sunrise Park Flats,1,5500000.0,5933.0,927.0,2.0,0.0
+Ahmedabad,Old Vadaj,1,8000000.0,5926.0,1350.0,3.0,0.0
+Ahmedabad,Panchwati,1,16500000.0,5914.0,2790.0,4.0,0.0
+Ahmedabad,Sardar Patel Ring Road,43,8700000.0,5897.0,1286.0,3.0,0.0
+Ahmedabad,Narayan Nagar,1,4500000.0,5882.0,765.0,2.0,0.0
+Ahmedabad,Mahaveer Krupa Complex,1,5500000.0,5873.0,936.0,2.0,0.0
+Ahmedabad,Ranip,15,5200000.0,5860.0,817.0,2.0,0.0
+Ahmedabad,Sanand Sarkhej Road,1,4100000.0,5857.0,700.0,2.0,0.0
+Ahmedabad,Memnagar,28,8600000.0,5823.0,1551.0,3.0,0.0
+Ahmedabad,The Shubhgriha Society,1,1700000.0,5822.0,292.0,1.0,0.0
+Ahmedabad,Parshwanath Atlantis Park,1,5000000.0,5787.0,864.0,2.0,0.0
+Ahmedabad,Jagatpur Road,1,10000000.0,5780.0,1730.0,3.0,0.0
+Ahmedabad,Satnam Residency,1,7200000.0,5760.0,1250.0,3.0,0.0
+Ahmedabad,Gujarat Housing Board Sanand,1,2300000.0,5750.0,400.0,2.0,0.0
+Ahmedabad,Nava Vadaj,13,6500000.0,5714.0,1050.0,2.0,0.0
+Ahmedabad,Nirnay Nagar,11,5500000.0,5706.0,1080.0,2.0,0.0
+Ahmedabad,Vejalpur Road,2,6000000.0,5695.0,1120.0,2.5,0.0
+Ahmedabad,Sanathal,15,12500000.0,5686.0,1812.0,3.0,0.0
+Ahmedabad,Sanand,21,4400000.0,5685.0,900.0,2.0,0.0
+Ahmedabad,Vejalpur,2,4900000.0,5682.0,846.0,3.0,0.0
+Ahmedabad,Jain Nagar Paldi,1,12500000.0,5669.0,2205.0,3.0,0.0
+Ahmedabad,Rambagh,1,7200000.0,5647.0,1275.0,3.0,0.0
+Ahmedabad,Uttamnagar Maninagar,2,3750000.0,5627.0,670.0,1.5,0.0
+Ahmedabad,New Mani Nagar Narolgam,2,1650000.0,5625.0,585.0,1.5,0.0
+Ahmedabad,Bhairavnath,1,9500000.0,5588.0,1700.0,3.0,0.0
+Ahmedabad,Khokhra,18,4850000.0,5570.0,938.0,2.0,0.0
+Ahmedabad,Ghatlodiya,47,5300000.0,5556.0,990.0,2.0,0.0
+Ahmedabad,Keshav Nagar,4,4750000.0,5556.0,950.0,2.5,0.0
+Ahmedabad,Manekbaugh,1,10000000.0,5556.0,1800.0,3.0,0.0
+Ahmedabad,Maninagar,113,5100000.0,5556.0,990.0,2.0,0.0
+Ahmedabad,Mansi Cross Road,1,6000000.0,5556.0,1080.0,2.0,0.0
+Ahmedabad,Preranatirth,1,6000000.0,5556.0,1080.0,2.0,0.0
+Ahmedabad,Satvam Residency,1,6500000.0,5556.0,1170.0,2.0,0.0
+Ahmedabad,Shantivan,1,9250000.0,5556.0,1665.0,3.0,0.0
+Ahmedabad,Vir Savarkar Heights 3,1,5000000.0,5556.0,900.0,3.0,0.0
+Ahmedabad,Krishna Bungalows 1,2,8650000.0,5542.0,1544.0,2.5,0.0
+Ahmedabad,Anand Vihar,1,5500000.0,5500.0,1000.0,2.0,0.0
+Ahmedabad,Sarjan Tower,1,4200000.0,5490.0,765.0,2.0,0.0
+Ahmedabad,Isanpur Road,1,4000000.0,5479.0,730.0,2.0,0.0
+Ahmedabad,Shriniketan Tower,1,11300000.0,5459.0,2070.0,3.0,0.0
+Ahmedabad,Swaminarayan Park Nava Naroda,1,3000000.0,5455.0,550.0,1.0,0.0
+Ahmedabad,Khokhra Circle Parishkar Phase 2,1,3000000.0,5396.0,556.0,1.0,0.0
+Ahmedabad,Zundal,49,6400000.0,5395.0,1215.0,3.0,0.0
+Ahmedabad,Bopal Shilaj Road,1,4800000.0,5387.0,891.0,2.0,0.0
+Ahmedabad,Silicon Valley,1,8700000.0,5387.0,1615.0,3.0,0.0
+Ahmedabad,Hirabaug Railway Crossing,1,5000000.0,5342.0,936.0,2.0,0.0
+Ahmedabad,Sola Road,5,4800000.0,5333.0,1300.0,3.0,0.0
+Ahmedabad,Tragad,36,6400000.0,5315.0,1158.0,2.0,0.0
+Ahmedabad,Opposite Vastrapur Lake,1,5000000.0,5291.0,945.0,2.0,0.0
+Ahmedabad,Shrinand Nagar 4,1,4000000.0,5291.0,756.0,2.0,0.0
+Ahmedabad,Silver Pearls,1,5000000.0,5263.0,950.0,2.0,0.0
+Ahmedabad,Samvad Smanvay Near Traghad Under Pass Vaishnav Devi Viral,1,7800000.0,5253.0,1485.0,3.0,0.0
+Ahmedabad,Jay Shefali Apartment,1,4200000.0,5250.0,800.0,2.0,0.0
+Ahmedabad,Chandkheda,157,5600000.0,5249.0,1100.0,2.0,0.0
+Ahmedabad,Rajgarden Tower,1,8500000.0,5247.0,1620.0,3.0,0.0
+Ahmedabad,Cama Hotel,1,3300000.0,5238.0,630.0,1.0,0.0
+Ahmedabad,Aaditya Appartment New Cg Raod,1,4000000.0,5229.0,765.0,1.0,0.0
+Ahmedabad,Shrinandnagar Part 4 L Block 202,1,2400000.0,5229.0,459.0,1.0,0.0
+Ahmedabad,Aakash Metrocity,1,7500000.0,5208.0,1440.0,3.0,0.0
+Ahmedabad,Keshar Aalayam,1,5600000.0,5185.0,1080.0,2.0,0.0
+Ahmedabad,Samarpan Avenue,1,3500000.0,5185.0,675.0,1.0,0.0
+Ahmedabad,Bahai Centre,1,6200000.0,5180.0,1197.0,3.0,0.0
+Ahmedabad,Nr Vandematram Cross Road,3,6400000.0,5153.0,1215.0,2.0,0.0
+Ahmedabad,Cp Nagar 1,2,5750000.0,5146.0,1145.0,2.5,0.0
+Ahmedabad,Bilasiya,1,1800000.0,5143.0,350.0,1.0,0.0
+Ahmedabad,Rushabh Avenue,1,4600000.0,5111.0,900.0,2.0,0.0
+Ahmedabad,Juhapura,10,4175000.0,5077.0,813.0,2.5,0.0
+Ahmedabad,New Maninagar Road,1,4300000.0,5059.0,850.0,3.0,0.0
+Ahmedabad,Vastrapur Station Road,1,5000000.0,5051.0,990.0,2.0,0.0
+Ahmedabad,North Bopal Road,2,5150000.0,5024.0,1028.0,2.5,0.0
+Ahmedabad,Chankheda New C G Road,1,5000000.0,5000.0,1000.0,2.0,0.0
+Ahmedabad,Jivraj Park,55,4400000.0,5000.0,808.0,2.0,0.0
+Ahmedabad,Shrinand City 5,1,3600000.0,5000.0,720.0,2.0,0.0
+Ahmedabad,Neeldip Complex,1,4000000.0,4994.0,801.0,2.0,0.0
+Ahmedabad,Himalaya Zircon Ii,1,8000000.0,4966.0,1611.0,3.0,0.0
+Ahmedabad,Khokhara,1,5500000.0,4964.0,1108.0,2.0,0.0
+Ahmedabad,Jaldeep Icon 2,1,6500000.0,4962.0,1310.0,2.0,0.0
+Ahmedabad,New Ranip,46,4900000.0,4940.0,1012.0,2.0,0.0
+Ahmedabad,Ognaj Gota Road,1,4800000.0,4938.0,972.0,2.0,0.0
+Ahmedabad,Shrinandnagar Part 3,1,2500000.0,4873.0,513.0,1.0,0.0
+Ahmedabad,Panchtirth Appartment Gordhan Park Society,1,5700000.0,4872.0,1170.0,2.0,0.0
+Ahmedabad,Jawahar Chowk Uttamnagar,1,2800000.0,4861.0,576.0,1.0,0.0
+Ahmedabad,New Project Ready Pajeshon,1,4800000.0,4848.0,990.0,2.0,0.0
+Ahmedabad,N K Anantaya,1,12500000.0,4847.0,2579.0,3.0,0.0
+Ahmedabad,Nicol Gam,2,2850000.0,4847.0,560.0,1.5,0.0
+Ahmedabad,Tp 85,3,9000000.0,4843.0,1755.0,3.0,0.0
+Ahmedabad,Krishna Nagar Saijpur Bogha,6,3200000.0,4836.0,638.0,1.5,0.0
+Ahmedabad,Applewood Township,1,5500000.0,4825.0,1140.0,2.0,0.0
+Ahmedabad,Part 1 Vejalpur,1,4000000.0,4819.0,830.0,2.0,0.0
+Ahmedabad,Abhinav Colony,1,13000000.0,4815.0,2700.0,4.0,0.0
+Ahmedabad,Bakeri City,1,4800000.0,4800.0,1000.0,2.0,0.0
+Ahmedabad,Jayraj Flats,1,2400000.0,4800.0,500.0,1.0,0.0
+Ahmedabad,Mansi Flat 102 Opposite Dwarikadas Park Society Ambika Garden Ranip,1,2800000.0,4786.0,585.0,1.0,0.0
+Ahmedabad,Ghuma,36,5200000.0,4781.0,968.0,2.0,0.0
+Ahmedabad,Arjun Exotica,1,5800000.0,4774.0,1215.0,2.0,0.0
+Ahmedabad,Jashoda Nagar,3,4500000.0,4762.0,945.0,2.0,0.0
+Ahmedabad,Samarthya Premium,1,9000000.0,4762.0,1890.0,3.0,0.0
+Ahmedabad,Sardarnagar,3,6000000.0,4762.0,1584.0,3.0,0.0
+Ahmedabad,Bhat,2,21200000.0,4759.0,4455.0,4.0,0.0
+Ahmedabad,Kesar Alanta Chharodi,1,7000000.0,4714.0,1485.0,3.0,0.0
+Ahmedabad,Sardar Colony,2,4250000.0,4713.0,961.0,1.5,0.0
+Ahmedabad,Ghodasar,27,3800000.0,4708.0,850.0,2.0,0.0
+Ahmedabad,Bapashree Park,2,3800000.0,4707.0,856.0,1.5,0.0
+Ahmedabad,Maniyasha,1,2000000.0,4706.0,425.0,1.0,0.0
+Ahmedabad,Dharamlekh Residency,1,5500000.0,4701.0,1170.0,3.0,0.0
+Ahmedabad,Paras Nagar Isanpur,1,4900000.0,4693.0,1044.0,2.0,0.0
+Ahmedabad,Parsi Dungarvadi,1,3200000.0,4692.0,682.0,2.0,0.0
+Ahmedabad,Zalod,1,7500000.0,4688.0,1600.0,3.0,0.0
+Ahmedabad,Sarjan Towers,1,5900000.0,4683.0,1260.0,3.0,0.0
+Ahmedabad,Sp Ring Road,1,8000000.0,4681.0,1709.0,3.0,0.0
+Ahmedabad,Sahaj Solitaire,1,4500000.0,4673.0,963.0,2.0,0.0
+Ahmedabad,Chandlodiya,23,4500000.0,4667.0,900.0,2.0,0.0
+Ahmedabad,Thaltej Road,1,4500000.0,4630.0,972.0,2.0,0.0
+Ahmedabad,Ankur Chokadi,2,4750000.0,4616.0,1032.0,2.0,0.0
+Ahmedabad,Kk Nagar,1,6880000.0,4587.0,1500.0,3.0,0.0
+Ahmedabad,Shrinandnagar Part 4 You,1,2400000.0,4580.0,524.0,1.0,0.0
+Ahmedabad,Vijaynagar Naranpura,1,15000000.0,4545.0,3300.0,5.0,0.0
+Ahmedabad,Bindu Society,1,2200000.0,4542.0,484.0,1.0,0.0
+Ahmedabad,New Naroda,7,3970000.0,4509.0,891.0,2.0,0.0
+Ahmedabad,Sughad,3,4500000.0,4504.0,999.0,2.0,0.0
+Ahmedabad,Shivshakti Nagar Chandlodiya,1,4500000.0,4500.0,1000.0,2.0,0.0
+Ahmedabad,Jantagar,1,4000000.0,4489.0,891.0,2.0,0.0
+Ahmedabad,Godhavi,18,13350000.0,4469.0,1762.0,4.0,0.0
+Ahmedabad,Naroda Road,4,3850000.0,4454.0,920.0,2.0,0.0
+Ahmedabad,Chainpur,1,3400000.0,4444.0,765.0,1.0,0.0
+Ahmedabad,Dariyapur,1,4000000.0,4444.0,900.0,3.0,0.0
+Ahmedabad,Pipal,1,4000000.0,4444.0,900.0,2.0,0.0
+Ahmedabad,Sharma Corner Opp Dholeshwar Mahadev Temple Vishal Nagar Isanpur Road Isanpur,1,2800000.0,4444.0,630.0,1.0,0.0
+Ahmedabad,Shivkunj Residency,1,6000000.0,4444.0,1350.0,3.0,0.0
+Ahmedabad,Zundal Circle,1,4800000.0,4444.0,1080.0,2.0,0.0
+Ahmedabad,Pavan A Appartment,1,4500000.0,4425.0,1017.0,2.0,0.0
+Ahmedabad,132 Feet Ring Road,1,5500000.0,4400.0,1250.0,3.0,0.0
+Ahmedabad,Bopal Road,1,3550000.0,4383.0,810.0,2.0,0.0
+Ahmedabad,Nikol,84,4975000.0,4376.0,1192.0,2.0,0.0
+Ahmedabad,Rajarhat,1,5000000.0,4374.0,1143.0,2.0,0.0
+Ahmedabad,Lambha,3,4200000.0,4361.0,963.0,2.0,0.0
+Ahmedabad,Hariom Avenue Hansol,1,7000000.0,4321.0,1620.0,3.0,0.0
+Ahmedabad,Astavinayak Uptown,1,6600000.0,4314.0,1530.0,3.0,0.0
+Ahmedabad,Arya Arcade,1,2900000.0,4296.0,675.0,1.0,0.0
+Ahmedabad,Behrampura,5,4200000.0,4296.0,990.0,2.0,0.0
+Ahmedabad,Dev Hometown 4,1,4750000.0,4291.0,1107.0,2.0,0.0
+Ahmedabad,Pavan Complex,1,4500000.0,4274.0,1053.0,2.0,0.0
+Ahmedabad,Isanpur,10,4000000.0,4258.0,834.0,2.0,0.0
+Ahmedabad,Punitnagar Ghodasar,1,8100000.0,4252.0,1905.0,3.0,0.0
+Ahmedabad,Sarkhej,15,3990000.0,4250.0,990.0,2.0,0.0
+Ahmedabad,Shree S P Nirvana,1,7200000.0,4235.0,1700.0,3.0,0.0
+Ahmedabad,Old Vadej,1,3800000.0,4222.0,900.0,2.0,0.0
+Ahmedabad,Hansol,6,5750000.0,4198.0,1208.0,2.0,0.0
+Ahmedabad,Daskroi,1,2700000.0,4181.0,646.0,2.0,0.0
+Ahmedabad,Sp Nirvana,1,5200000.0,4177.0,1245.0,2.0,0.0
+Ahmedabad,Prahalad Nagher Satellite Road,1,7500000.0,4167.0,1800.0,3.0,0.0
+Ahmedabad,Nikol Naroda Road,10,3900000.0,4165.0,1098.0,2.0,0.0
+Ahmedabad,Shashwat Vinayak Vastral,1,2300000.0,4159.0,553.0,1.0,0.0
+Ahmedabad,Sarkari Tubewell Area,1,5200000.0,4127.0,1260.0,2.0,0.0
+Ahmedabad,Amraiwadi,11,3100000.0,4123.0,774.0,2.0,0.0
+Ahmedabad,Shukan Lotus,1,5000000.0,4115.0,1215.0,2.0,0.0
+Ahmedabad,Maniyasa,1,2400000.0,4103.0,585.0,1.0,0.0
+Ahmedabad,Jashodanagar,1,4500000.0,4098.0,1098.0,2.0,0.0
+Ahmedabad,Bhulabhai Park 1,1,2800000.0,4094.0,684.0,1.0,0.0
+Ahmedabad,Satya,1,4500000.0,4091.0,1100.0,2.0,0.0
+Ahmedabad,Kathwada,7,5500000.0,4074.0,930.0,3.0,0.0
+Ahmedabad,Shanidhya Flora New Ranip,1,4400000.0,4074.0,1080.0,2.0,0.0
+Ahmedabad,Shantiniketan Bapunagar,1,5500000.0,4074.0,1350.0,3.0,0.0
+Ahmedabad,Dehgam Road,1,4000000.0,4040.0,990.0,2.0,0.0
+Ahmedabad,Vinzol,11,2700000.0,4040.0,592.0,2.0,0.0
+Ahmedabad,Saurabh Apartment,1,1890000.0,4038.0,468.0,1.0,0.0
+Ahmedabad,Shrinand City-1,1,2000000.0,4000.0,500.0,1.0,0.0
+Ahmedabad,Vasana,1,4700000.0,4000.0,1175.0,2.0,0.0
+Ahmedabad,Shyam Villa 3,1,6000000.0,3992.0,1503.0,3.0,0.0
+Ahmedabad,Dev Manek 101 Nikol,1,4300000.0,3981.0,1080.0,2.0,0.0
+Ahmedabad,Nana Chiloda,21,4750000.0,3968.0,1295.0,2.0,0.0
+Ahmedabad,Mohanlal Co Op Society,1,3550000.0,3944.0,900.0,1.0,0.0
+Ahmedabad,Nana Chiloda Gam,1,3700000.0,3915.0,945.0,3.0,0.0
+Ahmedabad,Janta Nagar,1,4000000.0,3906.0,1024.0,2.0,0.0
+Ahmedabad,5,1,4000000.0,3899.0,1026.0,2.0,0.0
+Ahmedabad,Avani Square Manohar Villa Char Rasta,1,4000000.0,3899.0,1026.0,2.0,0.0
+Ahmedabad,Mahavir Status,1,6600000.0,3882.0,1700.0,3.0,0.0
+Ahmedabad,Chenpur Road,2,3685000.0,3881.0,914.0,1.5,0.0
+Ahmedabad,Kazipur Dariyapur,1,7500000.0,3871.0,1938.0,3.0,0.0
+Ahmedabad,Arihant Nagar Naroda,1,4000000.0,3865.0,1035.0,2.0,0.0
+Ahmedabad,Vadsar,1,2450000.0,3864.0,634.0,2.0,0.0
+Ahmedabad,Vastral,109,3600000.0,3850.0,914.0,2.0,0.0
+Ahmedabad,Jay Bhimnath Society,1,2800000.0,3836.0,730.0,1.0,0.0
+Ahmedabad,Jay Bhimnath Society Isanpur,1,2800000.0,3836.0,730.0,1.0,0.0
+Ahmedabad,Nirmit Flora Sanand,1,4500000.0,3814.0,1180.0,2.0,0.0
+Ahmedabad,Ghb,1,6600000.0,3800.0,1737.0,3.0,0.0
+Ahmedabad,Bhadwatnagar,1,2200000.0,3761.0,585.0,1.0,0.0
+Ahmedabad,Tata,1,1100000.0,3754.0,293.0,1.0,0.0
+Ahmedabad,Gst Crossing,1,4500000.0,3750.0,1200.0,2.0,0.0
+Ahmedabad,Parth Avenue Nava Naroda,1,4200000.0,3733.0,1125.0,2.0,0.0
+Ahmedabad,Maruti Haritage Part - 2,1,4600000.0,3731.0,1233.0,2.0,0.0
+Ahmedabad,Dambha,1,4700000.0,3730.0,1260.0,2.0,0.0
+Ahmedabad,Saraspur,8,2650000.0,3720.0,598.0,2.0,0.0
+Ahmedabad,Maniknath Nagar,1,4000000.0,3716.0,1076.0,2.0,0.0
+Ahmedabad,Kathwada Road,1,5500000.0,3667.0,1500.0,3.0,0.0
+Ahmedabad,Odhav,4,3750000.0,3651.0,1160.0,2.0,0.0
+Ahmedabad,Dharti Status Vastral,1,4200000.0,3590.0,1170.0,2.0,0.0
+Ahmedabad,Jamalpur,1,2100000.0,3590.0,585.0,1.0,0.0
+Ahmedabad,Khanpur,2,2450000.0,3581.0,688.0,1.5,0.0
+Ahmedabad,Naroda,82,3800000.0,3552.0,1035.0,2.0,0.0
+Ahmedabad,Nikol Odhav Road,1,4300000.0,3539.0,1215.0,2.0,0.0
+Ahmedabad,Kalupur,4,2550000.0,3506.0,715.0,1.5,0.0
+Ahmedabad,Meghaninagar,7,3400000.0,3500.0,1080.0,2.0,0.0
+Ahmedabad,Vitthal Nagar Tekra,1,2000000.0,3472.0,576.0,1.0,0.0
+Ahmedabad,Nava Naroda,40,3900000.0,3471.0,1076.0,2.0,0.0
+Ahmedabad,Singarwa,1,1680000.0,3457.0,486.0,1.0,0.0
+Ahmedabad,Divyarath Flats,1,3100000.0,3444.0,900.0,1.0,0.0
+Ahmedabad,New Maninagar,23,3800000.0,3434.0,1080.0,2.0,0.0
+Ahmedabad,Rudra Avenue Vastral,1,4000000.0,3419.0,1170.0,2.0,0.0
+Ahmedabad,Shastri Nagar,1,6800000.0,3400.0,2000.0,3.0,0.0
+Ahmedabad,Shahpur,4,2400000.0,3369.0,716.0,1.0,0.0
+Ahmedabad,Kaberi Bunglows,1,3850000.0,3368.0,1143.0,2.0,0.0
+Ahmedabad,Indiabulls Centrum,2,3100000.0,3348.0,929.0,2.0,0.0
+Ahmedabad,Vaishnodevi,2,11050000.0,3348.0,3300.0,4.0,0.0
+Ahmedabad,Pramukh Avenue,1,3300000.0,3303.0,999.0,2.0,0.0
+Ahmedabad,Samarth Avenue,1,4500000.0,3289.0,1368.0,2.0,0.0
+Ahmedabad,Burhani Park,1,2300000.0,3286.0,700.0,2.0,0.0
+Ahmedabad,Bapa Sitaram Chowk Road,1,3750000.0,3281.0,1143.0,2.0,0.0
+Ahmedabad,Ratanpura Gam,1,2700000.0,3261.0,828.0,1.0,0.0
+Ahmedabad,Narol,4,2750000.0,3241.0,819.0,2.0,0.0
+Ahmedabad,Hathijan,13,3500000.0,3210.0,700.0,2.0,0.0
+Ahmedabad,Jivan Pran Residency,1,3400000.0,3202.0,1062.0,2.0,0.0
+Ahmedabad,Bapunagar,14,2850000.0,3198.0,995.0,2.0,0.0
+Ahmedabad,Jivanpran Residency,1,3300000.0,3188.0,1035.0,2.0,0.0
+Ahmedabad,Saijpur Bogha,1,3800000.0,3175.0,1197.0,2.0,0.0
+Ahmedabad,Shrinand City 8,1,3000000.0,3175.0,945.0,2.0,0.0
+Ahmedabad,Muthia,1,3500000.0,3162.0,1107.0,2.0,0.0
+Ahmedabad,Changodar,9,2400000.0,3130.0,639.0,1.0,0.0
+Ahmedabad,Krishna Nagar,1,1550000.0,3112.0,498.0,1.0,0.0
+Ahmedabad,Govindwadi,1,4500000.0,3086.0,1458.0,2.0,0.0
+Ahmedabad,Shantipura,1,2150000.0,3071.0,700.0,1.0,0.0
+Ahmedabad,Sarangpur,1,2500000.0,3056.0,818.0,2.0,0.0
+Ahmedabad,Naroda Dehgam Road,1,3150000.0,3043.0,1035.0,2.0,0.0
+Ahmedabad,Moraiya,5,3400000.0,2975.0,1040.0,2.0,0.0
+Ahmedabad,Santinagar,2,2225000.0,2972.0,747.0,1.0,0.0
+Ahmedabad,Hatkeshwar,1,1200000.0,2963.0,405.0,1.0,0.0
+Ahmedabad,Satyam Appartment,1,3000000.0,2941.0,1020.0,2.0,0.0
+Ahmedabad,Shapers Swastik City Narolgam,1,1900000.0,2932.0,648.0,1.0,0.0
+Ahmedabad,Kuha,1,3500000.0,2917.0,1200.0,3.0,0.0
+Ahmedabad,Karnavati Apartment,1,3300000.0,2821.0,1170.0,2.0,0.0
+Ahmedabad,Kotarpur,1,2500000.0,2778.0,900.0,2.0,0.0
+Ahmedabad,New Vatva Road,2,2640000.0,2761.0,962.0,1.5,0.0
+Ahmedabad,Shreenath Hill,1,3500000.0,2734.0,1280.0,2.0,0.0
+Ahmedabad,Vatva,44,2050000.0,2635.0,760.0,2.0,0.0
+Ahmedabad,Near Hathijan Circle,1,6000000.0,2617.0,2293.0,3.0,0.0
+Ahmedabad,Thakkarbapanagar,1,1400000.0,2593.0,540.0,1.0,0.0
+Ahmedabad,Kasindra,1,2850000.0,2533.0,1125.0,2.0,0.0
+Ahmedabad,Narolgam,77,2400000.0,2513.0,810.0,2.0,0.0
+Ahmedabad,Narol Road,2,2650000.0,2384.0,1112.0,2.0,0.0
+Ahmedabad,Shrirampur,1,2400000.0,2319.0,1035.0,2.0,0.0
+Ahmedabad,Khadia,3,1300000.0,2222.0,720.0,1.0,0.0
+Ahmedabad,Bavla,1,1400000.0,2074.0,675.0,1.0,0.0
+Ahmedabad,Ahmedabad,1,1000000.0,2000.0,500.0,1.0,0.0
+Ahmedabad,Nandej,1,1600000.0,1998.0,801.0,1.0,0.0
+Ahmedabad,Kuber Nagar,1,1800000.0,1818.0,990.0,2.0,0.0
+Ahmedabad,Naiya Apartments,1,2300000.0,1762.0,1305.0,2.0,0.0
+Bangalore,Bannerghatta Road Jigani,1,58000000.0,58000.0,1000.0,2.0,1.0
+Bangalore,Kalkere,3,56000000.0,52093.0,1075.0,2.0,1.0
+Bangalore,Kaval Byrasandra,1,38000000.0,44706.0,850.0,1.0,1.0
+Bangalore,Hurulichikanahalli,1,38200000.0,35535.0,1075.0,3.0,1.0
+Bangalore,Btm Layout 2Nd Stage,1,29000000.0,29532.0,982.0,2.0,1.0
+Bangalore,Kammmanhalli,1,27500000.0,26673.0,1031.0,2.0,1.0
+Bangalore,Kr Puram Old Madras Road,1,23500000.0,24659.0,953.0,2.0,1.0
+Bangalore,Banashankari 5Th Stage,3,35500000.0,23667.0,1450.0,3.0,1.0
+Bangalore,Devarachikkana Halli,1,23500000.0,22994.0,1022.0,2.0,1.0
+Bangalore,Richmond Town,38,67750000.0,22759.0,2983.0,3.0,1.0
+Bangalore,T C Palya Main Road,1,20600000.0,18899.0,1090.0,2.0,1.0
+Bangalore,Sidedahalli,1,19800000.0,18333.0,1080.0,2.0,1.0
+Bangalore,Domlur,4,25900000.0,17963.0,1443.0,2.5,1.0
+Bangalore,Bannerughatta,2,24100000.0,17631.0,1494.0,2.5,1.0
+Bangalore,Hennagara,3,16000000.0,17426.0,1010.0,2.0,1.0
+Bangalore,Dodda Banaswadi,1,28000000.0,17073.0,1640.0,3.0,1.0
+Bangalore,Panathur Road,2,16146500.0,16034.0,1007.0,2.0,1.0
+Bangalore,Hosa Road Junction,5,16500000.0,15493.0,1060.0,2.0,1.0
+Bangalore,K P Main Road,1,15000000.0,14940.0,1004.0,2.0,1.0
+Bangalore,Sindhi Colony,1,28300000.0,14417.0,1963.0,3.0,1.0
+Bangalore,Padmanabha Nagar,2,19850000.0,14248.0,1394.0,3.0,1.0
+Bangalore,Koramangala,18,19400000.0,13814.0,1720.0,2.0,1.0
+Bangalore,Basavanagudi,5,47500000.0,13552.0,3381.0,4.0,1.0
+Bangalore,7Th Phase Jp Nagar,1,18700000.0,12467.0,1500.0,3.0,1.0
+Bangalore,Hsr Layout,8,15150000.0,10780.0,1296.0,3.0,1.0
+Bangalore,Volagerekallahalli,1,9350000.0,10772.0,868.0,2.0,1.0
+Bangalore,Jp Nagar Phase 6,9,32000000.0,10313.0,3103.0,3.0,1.0
+Bangalore,Drvishnuvardhan Road,4,15000000.0,10237.0,1425.0,3.0,1.0
+Bangalore,Hosakerehalli,2,11500000.0,10044.0,1145.0,2.0,1.0
+Bangalore,Hoskote,3,12000000.0,9812.0,1223.0,2.0,1.0
+Bangalore,Bangalore Road,2,11600000.0,9736.0,1180.0,2.0,1.0
+Bangalore,Jp Nagar Phase 4,42,25150000.0,9495.0,3097.0,4.0,1.0
+Bangalore,Chandra Layout Extension,2,13250000.0,9464.0,1400.0,3.0,1.0
+Bangalore,Bennigana Halli,2,13000000.0,9167.0,1350.0,2.5,1.0
+Bangalore,Byrathi,2,13248000.0,9121.0,1401.0,2.0,1.0
+Bangalore,Indira Nagar,5,18800000.0,9082.0,2070.0,3.0,1.0
+Bangalore,Rmv,3,27000000.0,9000.0,2700.0,3.0,1.0
+Bangalore,Btm Layout,6,15600000.0,8985.0,1740.0,3.0,1.0
+Bangalore,Chamrajpet,2,13750000.0,8951.0,1685.0,2.5,1.0
+Bangalore,Jalahalli West,1,12800000.0,8852.0,1446.0,3.0,1.0
+Bangalore,Nirman Layout,1,7500000.0,8824.0,850.0,2.0,1.0
+Bangalore,Bannerghatta,2,6700000.0,8797.0,779.0,1.5,1.0
+Bangalore,Medaralli,1,10500000.0,8750.0,1200.0,3.0,1.0
+Bangalore,Sahakar Nagar,28,14150000.0,8748.0,1768.0,3.0,1.0
+Bangalore,Konanakunte,82,11750000.0,8746.0,1240.0,3.0,1.0
+Bangalore,Rajajinagar,48,26050000.0,8717.0,2580.0,3.0,1.0
+Bangalore,Sanjaynagar,4,12850000.0,8559.0,1500.0,2.5,1.0
+Bangalore,Adugodi,13,9000000.0,8310.0,1445.0,2.0,1.0
+Bangalore,Bengaluru Kanakapura Road,1,10900000.0,8140.0,1339.0,2.0,1.0
+Bangalore,Bellandur,103,9579000.0,8061.0,1352.0,3.0,1.0
+Bangalore,Rmv Extension Stage 2,2,12000000.0,7992.0,1450.0,2.5,1.0
+Bangalore,Cv Raman Nagar,13,14300000.0,7986.0,1788.0,3.0,1.0
+Bangalore,Brookefield,15,8400000.0,7946.0,1204.0,3.0,1.0
+Bangalore,Ramagondanahalli,4,9600000.0,7879.0,1236.0,2.5,1.0
+Bangalore,Bilekahalli,18,15100000.0,7812.0,2368.0,3.0,1.0
+Bangalore,Channasandra Layout,4,7429500.0,7783.0,920.0,2.0,1.0
+Bangalore,Yerthiganahalli,1,9799000.0,7692.0,1274.0,2.0,1.0
+Bangalore,Annapurneshwari Nagar,2,8550000.0,7632.0,1125.0,1.0,1.0
+Bangalore,Jayanagar,14,10850000.0,7628.0,1632.0,3.0,1.0
+Bangalore,Koppa Begur Road,24,6769000.0,7620.0,874.0,2.0,1.0
+Bangalore,Hosur Main Road,4,8350000.0,7585.0,1048.0,2.0,1.0
+Bangalore,Hosa Road Electronic City,4,7996500.0,7526.0,1050.0,2.0,1.0
+Bangalore,Marathahalli,21,11900000.0,7447.0,1693.0,3.0,1.0
+Bangalore,Near Peenya Industrial Area,15,11200000.0,7353.0,1821.0,3.0,1.0
+Bangalore,Anjanapura Township,2,5050000.0,7298.0,692.0,3.0,1.0
+Bangalore,Maruthi Sevanagar,2,3149500.0,7279.0,432.0,1.0,1.0
+Bangalore,Banashankari Stage Iii,1,7950000.0,7227.0,1100.0,2.0,1.0
+Bangalore,Hulimavu,23,20400000.0,7224.0,2916.0,3.0,1.0
+Bangalore,Jp Nagar,1,7840000.0,7127.0,1100.0,2.0,1.0
+Bangalore,Jp Nagar 8Th Phase,1,8300000.0,7094.0,1170.0,2.0,1.0
+Bangalore,Dasarahalli On Tumkur Road,22,8219000.0,7092.0,1182.0,2.0,1.0
+Bangalore,Hebbal,73,12700000.0,7009.0,3125.0,3.0,1.0
+Bangalore,Jp Nagar Phase 2,2,22700000.0,7006.0,3240.0,3.0,1.0
+Bangalore,Kpc Layout,11,13000000.0,6990.0,1917.0,3.0,1.0
+Bangalore,Banashankari,65,9324000.0,6986.0,2130.0,3.0,1.0
+Bangalore,Kodigehalli,24,9825500.0,6959.0,1520.0,2.5,1.0
+Bangalore,Hosa Road,38,9059000.0,6908.0,1450.0,3.0,1.0
+Bangalore,Chandapura Anekal Road,20,6117500.0,6906.0,942.0,2.0,1.0
+Bangalore,Muneshwara Nagar,12,8471000.0,6900.0,1218.0,3.0,1.0
+Bangalore,Hebbal Kempapura,1,7250000.0,6840.0,1060.0,2.0,1.0
+Bangalore,Kogilu,16,11950000.0,6798.0,1622.0,2.5,1.0
+Bangalore,Hennagara Main Road,2,5903500.0,6775.0,898.0,1.5,1.0
+Bangalore,Nayandahalli,10,11300000.0,6703.0,1630.0,3.0,1.0
+Bangalore,R.K. Hegde Nagar,3,8120000.0,6689.0,1245.0,3.0,1.0
+Bangalore,Ags Layout Arehalli,6,7664000.0,6588.0,1110.0,2.0,1.0
+Bangalore,Kudlu Gate,8,6940500.0,6548.0,1130.0,2.0,1.0
+Bangalore,Sarjapur Road Till Wipro,16,14300000.0,6512.0,2012.0,3.0,1.0
+Bangalore,Narayanapura,1,8206999.0,6447.0,1273.0,2.0,1.0
+Bangalore,Kodipalya,1,5800000.0,6444.0,900.0,2.0,1.0
+Bangalore,Kudlu,17,11800000.0,6378.0,1250.0,3.0,1.0
+Bangalore,Kumaraswamy Layout,144,10400000.0,6375.0,1441.0,3.0,1.0
+Bangalore,Lingarajapuram,10,6506500.0,6366.0,1232.0,2.0,1.0
+Bangalore,Anekal City,90,4941500.0,6355.0,950.0,2.0,1.0
+Bangalore,Yeshwantpur,51,11500000.0,6319.0,1680.0,3.0,1.0
+Bangalore,Bommanahalli,33,9277000.0,6318.0,1345.0,3.0,1.0
+Bangalore,Talaghattapura,96,8405500.0,6296.0,1416.0,2.0,1.0
+Bangalore,Budigere,2,8152500.0,6258.0,1362.0,2.5,1.0
+Bangalore,Chandapura,37,5364000.0,6239.0,875.0,2.0,1.0
+Bangalore,Chikkagubbi On Hennur Main Road,18,8566000.0,6234.0,1424.0,3.0,1.0
+Bangalore,Vasanth Nagar,6,8950000.0,6233.0,1425.0,2.0,1.0
+Bangalore,Pattanagere,3,6800000.0,6210.0,1140.0,2.0,1.0
+Bangalore,Narayanapura On Hennur Main Road,112,9582500.0,6207.0,1486.0,3.0,1.0
+Bangalore,Cox Town,1,9410000.0,6199.0,1518.0,3.0,1.0
+Bangalore,Harlur,123,10100000.0,6196.0,1510.0,3.0,1.0
+Bangalore,Tc Palya Road,2,7840000.0,6186.0,1174.0,2.0,1.0
+Bangalore,Junnasandra,21,11200000.0,6074.0,1862.0,3.0,1.0
+Bangalore,Subramanyapura,34,8890000.0,6063.0,1398.0,3.0,1.0
+Bangalore,Kuvempu Layout On Hennur Main Road,4,11300000.0,6059.0,1865.0,3.0,1.0
+Bangalore,Pattanagere Main Road,4,7450000.0,6056.0,1360.0,3.0,1.0
+Bangalore,Wheeler Road Extension,2,5752000.0,6007.0,963.0,2.0,1.0
+Bangalore,Dwaraka Nagar,1,8400000.0,6000.0,1400.0,3.0,1.0
+Bangalore,Sarjapur Road Wipro To Railway Crossing,67,8045999.0,5995.0,1484.0,3.0,1.0
+Bangalore,Bendre Nagar,1,6250000.0,5952.0,1050.0,2.0,1.0
+Bangalore,5Th Phase,11,7498999.0,5944.0,1185.0,2.0,1.0
+Bangalore,Lingadheeranahalli,5,7400000.0,5873.0,1260.0,2.0,1.0
+Bangalore,Itpl,72,10850000.0,5846.0,1910.0,3.0,1.0
+Bangalore,Kalyan Nagar,53,7009999.0,5832.0,1205.0,2.0,1.0
+Bangalore,Gunjur Balagere Road,1,6879000.0,5830.0,1180.0,2.0,1.0
+Bangalore,Jp Nagar Phase 7,49,13200000.0,5823.0,2289.0,3.0,1.0
+Bangalore,Kanakapura,10,7800000.0,5823.0,1358.0,2.5,1.0
+Bangalore,Horamavu Banjara Lyout,3,6200000.0,5822.0,1280.0,2.0,1.0
+Bangalore,Kumbalgodu,42,8296000.0,5801.0,1082.0,2.0,1.0
+Bangalore,Mysore Road,2,5850000.0,5792.0,982.0,2.5,1.0
+Bangalore,Sri Krishna Garden Layout,5,6625000.0,5765.0,1200.0,2.0,1.0
+Bangalore,Jakkur,50,7606000.0,5759.0,1270.0,2.0,1.0
+Bangalore,8Th Phase Jp Nagar,8,6400000.0,5744.0,1111.0,2.0,1.0
+Bangalore,Kathriguppe,1,6603000.0,5742.0,1150.0,2.0,1.0
+Bangalore,Kenchena Halli Road,4,8400000.0,5697.0,1475.0,3.0,1.0
+Bangalore,Rajarajeshwari Nagar,28,8110000.0,5656.0,1432.0,3.0,1.0
+Bangalore,Residential Flat Uttarahalli Hobli,2,6512500.0,5643.0,1154.0,2.0,1.0
+Bangalore,Uttarahalli Road,4,7194000.0,5628.0,1278.0,2.5,1.0
+Bangalore,Kartik Nagar,1,9324000.0,5587.0,1669.0,3.0,1.0
+Bangalore,Benson Town,1,4237000.0,5575.0,760.0,1.0,1.0
+Bangalore,Shivaji Nagar,1,14000000.0,5575.0,2511.0,3.0,1.0
+Bangalore,Ullal Uppanagar,1,6959999.0,5568.0,1250.0,2.0,1.0
+Bangalore,Jp Nagar Phase 9,21,9385000.0,5562.0,1595.0,3.0,1.0
+Bangalore,Manyata Tech Park Nagawara,22,4153500.0,5552.0,746.0,2.0,1.0
+Bangalore,Jalahalli,33,8800000.0,5550.0,1475.0,3.0,1.0
+Bangalore,Kadugondanahalli,3,7350000.0,5524.0,1110.0,2.0,1.0
+Bangalore,Nelamangala,37,6188000.0,5503.0,966.0,2.0,1.0
+Bangalore,Kr Puram Bhattarahalli,6,6585000.0,5473.0,1068.0,2.0,1.0
+Bangalore,Carmelaram,33,6201000.0,5471.0,1233.0,2.0,1.0
+Bangalore,Poornapragna Housing Society Layout,21,7840000.0,5407.0,1450.0,3.0,1.0
+Bangalore,Uttarahalli Main Road,31,7208000.0,5407.0,1400.0,3.0,1.0
+Bangalore,Jp Nagar Phase 5,11,6200000.0,5391.0,1180.0,2.0,1.0
+Bangalore,Nagarbhavi,27,7756999.0,5373.0,1318.0,3.0,1.0
+Bangalore,Richards Town,1,5256000.0,5363.0,980.0,2.0,1.0
+Bangalore,Telecom Layout Thanisandra,8,4498500.0,5341.0,771.0,2.0,1.0
+Bangalore,R T Nagar,2,6100000.0,5326.0,1090.0,2.0,1.0
+Bangalore,Manayata Tech Park,3,4054000.0,5316.0,759.0,2.0,1.0
+Bangalore,Begur,173,7180000.0,5308.0,1350.0,2.0,1.0
+Bangalore,Kengeri,42,7245500.0,5299.0,1154.0,3.0,1.0
+Bangalore,Varthur,133,7000000.0,5292.0,1216.0,2.0,1.0
+Bangalore,Hallehalli,4,5941000.0,5290.0,1032.0,2.0,1.0
+Bangalore,Ashwathkatte Road,1,10800000.0,5286.0,2043.0,3.0,1.0
+Bangalore,Jp Nagar Phase 3,43,7263000.0,5252.0,1383.0,3.0,1.0
+Bangalore,6Th Phase Jp Nagar,1,7840000.0,5227.0,1500.0,3.0,1.0
+Bangalore,Anjanapura,38,7829500.0,5220.0,1496.0,3.0,1.0
+Bangalore,Ms Ramaiah North City Manayata Tech Park,3,3800000.0,5220.0,728.0,2.0,1.0
+Bangalore,Kadugodi,39,8411000.0,5218.0,1550.0,3.0,1.0
+Bangalore,Uttarahalli Hobli,10,7025000.0,5205.0,1302.0,2.0,1.0
+Bangalore,Off Bannerghatta Road,3,7227000.0,5200.0,1660.0,3.0,1.0
+Bangalore,Bikasipura,2,7000000.0,5186.0,1350.0,1.0,1.0
+Bangalore,Badamanavarthekaval,2,6442500.0,5184.0,1260.0,2.0,1.0
+Bangalore,Residential Flatuttarahalli Hobli,1,5975000.0,5178.0,1154.0,2.0,1.0
+Bangalore,Yelahanka,119,7300000.0,5163.0,1450.0,3.0,1.0
+Bangalore,Kannur On Thanisandra Main Road,43,7356000.0,5161.0,1199.0,2.0,1.0
+Bangalore,Hbr Layout,12,5634000.0,5148.0,1049.0,2.0,1.0
+Bangalore,Rajarajeswari Nagar,2,5948500.0,5104.0,1222.0,2.5,1.0
+Bangalore,Thanisandra,34,7236000.0,5100.0,1544.0,3.0,1.0
+Bangalore,Avalahalli Off Sarjapur Road,51,6711000.0,5084.0,1268.0,2.0,1.0
+Bangalore,Budigere Cross,56,6183000.0,5079.0,1225.0,2.0,1.0
+Bangalore,Cooke Town,6,8150000.0,5054.0,1838.0,3.0,1.0
+Bangalore,Hennur,43,7326000.0,5025.0,1266.0,2.0,1.0
+Bangalore,Amruthahalli,1,5599000.0,4999.0,1120.0,2.0,1.0
+Bangalore,Electronic City Phase 2,179,7581000.0,4991.0,1470.0,3.0,1.0
+Bangalore,Doddanekundi,17,6437000.0,4989.0,1325.0,2.0,1.0
+Bangalore,Hennur Road,17,7000000.0,4971.0,1482.0,3.0,1.0
+Bangalore,Kanakapura Road Beyond Nice Ring Road,56,7325000.0,4967.0,1302.0,2.0,1.0
+Bangalore,5Th Stage Beml Layout,4,7324000.0,4958.0,1475.0,3.0,1.0
+Bangalore,Kammanahalli,26,6511000.0,4948.0,1325.0,2.0,1.0
+Bangalore,Gottigere,33,6419000.0,4928.0,1299.0,2.0,1.0
+Bangalore,Nandini Layout,5,8120000.0,4921.0,1650.0,2.0,1.0
+Bangalore,Jp Nagar Phase 8,61,6600000.0,4900.0,1200.0,2.0,1.0
+Bangalore,Ramamurthy Nagar,41,6133000.0,4880.0,1198.0,2.0,1.0
+Bangalore,Rr Nagar Main Road,9,5913000.0,4840.0,1200.0,2.0,1.0
+Bangalore,Kasavanahalli,83,8100000.0,4824.0,1500.0,3.0,1.0
+Bangalore,Banaswadi,27,6531999.0,4799.0,1160.0,2.0,1.0
+Bangalore,Padmanabhanagar,1,5500000.0,4783.0,1150.0,2.0,1.0
+Bangalore,Horamavu,82,5139500.0,4747.0,1100.0,2.0,1.0
+Bangalore,Kannamangala,20,8278500.0,4731.0,1542.0,3.0,1.0
+Bangalore,Whitefield Hope Farm Junction,91,7429000.0,4709.0,1596.0,3.0,1.0
+Bangalore,Kothanur,5,5500000.0,4701.0,1250.0,2.0,1.0
+Bangalore,Hal,1,5229000.0,4690.0,1115.0,2.0,1.0
+Bangalore,Aecs Layout A Block Singasandra,3,5500000.0,4681.0,1175.0,2.0,1.0
+Bangalore,Jaibharath Nagar,2,5122500.0,4651.0,1102.0,2.0,1.0
+Bangalore,Battarahalli,5,5200000.0,4647.0,1119.0,2.0,1.0
+Bangalore,Devanahalli,50,5262500.0,4625.0,1090.0,2.0,1.0
+Bangalore,J. P. Nagar,9,6900000.0,4603.0,1800.0,3.0,1.0
+Bangalore,Rr Nagar,145,6126000.0,4593.0,1306.0,2.0,1.0
+Bangalore,Poorna Pragna Layout,15,6150000.0,4590.0,1450.0,3.0,1.0
+Bangalore,Jp Nagar Phase 1,31,14700000.0,4585.0,2620.0,3.0,1.0
+Bangalore,K. Chudahalli,1,4850000.0,4575.0,1060.0,2.0,1.0
+Bangalore,Vidyaranyapura,5,6100000.0,4519.0,1350.0,2.0,1.0
+Bangalore,Chikkalasandra,13,6000000.0,4500.0,1150.0,2.0,1.0
+Bangalore,Mallasandra,1,6021000.0,4497.0,1339.0,2.0,1.0
+Bangalore,Basaveswarnagar,20,5332000.0,4469.0,1158.0,2.0,1.0
+Bangalore,Raja Rajeshwari Nagar 5Th Stage,23,5700000.0,4423.0,1360.0,3.0,1.0
+Bangalore,Bagaluru,8,5601500.0,4412.0,1415.0,2.5,1.0
+Bangalore,Sampangiram Nagar,5,6600000.0,4400.0,2000.0,3.0,1.0
+Bangalore,Abbigere,15,4000000.0,4396.0,910.0,2.0,1.0
+Bangalore,Akshayanagar,8,5621500.0,4382.0,1000.0,2.0,1.0
+Bangalore,Bannerghatta Main Road,1,4320000.0,4320.0,1000.0,2.0,1.0
+Bangalore,Bharath Housing Society Layout,3,6250000.0,4310.0,1450.0,3.0,1.0
+Bangalore,Babusabpalya,4,4845000.0,4289.0,1190.0,2.0,1.0
+Bangalore,Begur Road,5,4479000.0,4241.0,955.0,2.0,1.0
+Bangalore,Doddaballapur,6,5307500.0,4233.0,1411.0,3.0,1.0
+Bangalore,Sarjapura Attibele Road,72,4858000.0,4231.0,1084.0,2.0,1.0
+Bangalore,Ideal Homes Co Operative Housing Society,2,5350000.0,4208.0,1217.0,2.5,1.0
+Bangalore,Armane Nagar,3,6626000.0,4194.0,1580.0,3.0,1.0
+Bangalore,Nri Layout,2,4989000.0,4158.0,1200.0,3.0,1.0
+Bangalore,Sanjay Nagar,1,13500000.0,4154.0,3250.0,4.0,1.0
+Bangalore,Electronic City Phase 1,120,4852000.0,4149.0,1152.0,2.0,1.0
+Bangalore,Thanisandra Main Road,17,3335000.0,4125.0,783.0,2.0,1.0
+Bangalore,Krishnarajapura,110,4862000.0,4116.0,1196.0,2.0,1.0
+Bangalore,Poornaprajna Layout,8,6168000.0,4112.0,1475.0,3.0,1.0
+Bangalore,Anagalapura Near Hennur Main Road,24,4472000.0,4100.0,1095.0,2.0,1.0
+Bangalore,Bagalur,9,4450000.0,4083.0,1155.0,2.0,1.0
+Bangalore,Electronics City,11,4099000.0,4038.0,1015.0,2.0,1.0
+Bangalore,Kadugodi Industrial Area,2,4900000.0,4033.0,1215.0,2.0,1.0
+Bangalore,Kachanayakanahalli,1,4057000.0,4017.0,1010.0,2.0,1.0
+Bangalore,Bommasandra,88,4115000.0,4012.0,1010.0,2.0,1.0
+Bangalore,Beml Layout 5Th Stage,15,6015000.0,4010.0,1450.0,3.0,1.0
+Bangalore,Nagavara,1,6094000.0,3970.0,1535.0,2.0,1.0
+Bangalore,Dasarahalli,2,5554500.0,3968.0,1400.0,3.0,1.0
+Bangalore,K C Krishna Reddy Layout,1,4400000.0,3932.0,1119.0,2.0,1.0
+Bangalore,Beml Layout,4,5046000.0,3919.0,1290.0,3.0,1.0
+Bangalore,Chikkanayakanahalli At Off Sarjapur,3,5856000.0,3904.0,1157.0,3.0,1.0
+Bangalore,Electronic City Phase I,1,3859000.0,3840.0,1005.0,2.0,1.0
+Bangalore,Attibele,132,3859000.0,3836.0,924.0,3.0,1.0
+Bangalore,5Th Stage Raja Rajeshwari Nagar,5,5160000.0,3774.0,1360.0,3.0,1.0
+Bangalore,Ramanjaneyanagar,2,4525000.0,3763.0,1292.0,2.5,1.0
+Bangalore,Sarjapur Attibele,12,4762500.0,3759.0,940.0,3.0,1.0
+Bangalore,Kambipura,1,4163000.0,3750.0,1110.0,3.0,1.0
+Bangalore,Poornapragna Housing Society L,2,5336000.0,3731.0,1425.0,3.0,1.0
+Bangalore,Nagasandra,1,8012000.0,3642.0,2200.0,3.0,1.0
+Bangalore,Sarjapur,88,4943500.0,3599.0,1182.0,2.0,1.0
+Bangalore,Bileshivale,1,8200000.0,3557.0,2305.0,3.0,1.0
+Bangalore,Basapura Main Road,1,3744000.0,3532.0,1060.0,2.0,1.0
+Bangalore,Hennur Main Road,3,4100000.0,3504.0,1400.0,3.0,1.0
+Bangalore,Singasandra,17,4322000.0,3500.0,1184.0,2.0,1.0
+Bangalore,Uttarahalli,54,5337000.0,3500.0,1508.0,3.0,1.0
+Bangalore,Frazer Town,8,10000000.0,3469.0,2588.0,3.0,1.0
+Bangalore,Babusa Palya,14,4652500.0,3443.0,1408.0,2.0,1.0
+Bangalore,Vijaya Bank Layout,1,4100000.0,3383.0,1212.0,2.0,1.0
+Bangalore,Kaggadasapura,9,4500000.0,3333.0,1170.0,2.0,1.0
+Bangalore,Kodihalli On Old Airport Road,3,9600000.0,3288.0,3039.0,4.0,1.0
+Bangalore,Munnekollal,2,3818000.0,3249.0,1188.0,2.5,1.0
+Bangalore,Kogilu Road Near Yelahanka,16,3663500.0,3182.0,1096.0,2.0,1.0
+Bangalore,Ombr Layout,1,5812000.0,3159.0,1840.0,3.0,1.0
+Bangalore,Whitefield,10,8850000.0,3138.0,3606.0,4.0,1.0
+Bangalore,Narayanaghatta,20,3260500.0,2989.0,1106.0,2.0,1.0
+Bangalore,Sarjapur Road,21,5352000.0,2974.0,2730.0,4.0,1.0
+Bangalore,Bellari Road,1,3869000.0,2953.0,1310.0,2.0,1.0
+Bangalore,Murugesh Palya,1,5200000.0,2921.0,1780.0,2.0,1.0
+Bangalore,Epip Zone,1,7500000.0,2901.0,2585.0,3.0,1.0
+Bangalore,Sanjeevini Nagar,1,5146000.0,2859.0,1800.0,3.0,1.0
+Bangalore,Off Cunningham Road,1,7687000.0,2832.0,2714.0,4.0,1.0
+Bangalore,Jigani,23,3735000.0,2800.0,1096.0,2.0,1.0
+Bangalore,Ananth Nagar,1,4100000.0,2799.0,1465.0,3.0,1.0
+Bangalore,Kumaraswamy Layout Vittal Nagar,1,2848000.0,2792.0,1020.0,2.0,1.0
+Bangalore,Marsur,13,3913000.0,2780.0,1115.0,2.0,1.0
+Bangalore,Yelahanka New Town,1,3182000.0,2767.0,1150.0,2.0,1.0
+Bangalore,Gubbalala Main Road,1,4133000.0,2755.0,1500.0,3.0,1.0
+Bangalore,Infantry Road,1,5256000.0,2697.0,1949.0,3.0,1.0
+Bangalore,Sompura Gate,1,3946000.0,2690.0,1467.0,3.0,1.0
+Bangalore,Ulsoor,6,6850000.0,2660.0,3450.0,4.0,1.0
+Bangalore,Bagaluru Near Yelahanka,9,5273000.0,2633.0,1859.0,3.0,1.0
+Bangalore,Ashoka Road,1,4600000.0,2556.0,1800.0,3.0,1.0
+Bangalore,Nagawara,4,5625000.0,2506.0,2354.0,3.0,1.0
+Bangalore,Isro Layout,1,3100000.0,2480.0,1250.0,3.0,1.0
+Bangalore,Kadathanamale,1,3484000.0,2469.0,1411.0,3.0,1.0
+Bangalore,Hbr Layout 4Th Block,1,2900000.0,2387.0,1215.0,2.0,1.0
+Bangalore,Sompura,1,2600000.0,2385.0,1090.0,2.0,1.0
+Bangalore,Whitefield Road,1,7263000.0,2270.0,3200.0,4.0,1.0
+Bangalore,Vasanthapura Main Road,1,3045000.0,2175.0,1400.0,3.0,1.0
+Bangalore,Seegehalli Road,1,2800000.0,2121.0,1320.0,2.0,1.0
+Bangalore,Rt Nager,1,3100000.0,2095.0,1480.0,2.0,1.0
+Bangalore,Hegde Nagar,1,4320000.0,1998.0,2162.0,3.0,1.0
+Bangalore,White Field,2,5885000.0,1935.0,3250.0,3.5,1.0
+Bangalore,Kundalahalli,2,5000000.0,1905.0,2625.0,3.0,1.0
+Bangalore,Malleswaram,3,7965000.0,1784.0,2475.0,4.0,1.0
+Bangalore,Cv Raman Nagar Kaggadasapura,1,3800000.0,1767.0,2150.0,3.0,1.0
+Bangalore,Krishna Garden Road,1,2288000.0,1682.0,1360.0,3.0,1.0
+Bangalore,Bhoopasandra,1,5000000.0,1667.0,3000.0,2.0,1.0
+Bangalore,Mahadevapura,2,4299500.0,1615.0,3159.0,4.0,1.0
+Bangalore,Rmv 2Nd Stage,3,3801000.0,1372.0,2770.0,3.0,1.0
+Bangalore,Lavelle Road,1,8500000.0,1232.0,6900.0,4.0,1.0
+Bangalore,Geddalahalli,1,4133000.0,1172.0,3525.0,4.0,1.0
+Bangalore,Domlur Layout,1,2288000.0,1040.0,2200.0,3.0,1.0
+Bangalore,Sadashiva Nagar,4,3610000.0,906.0,3625.0,3.0,1.0
+Bangalore,Ashok Nagar,2,3918000.0,560.0,7000.0,4.0,1.0
+Chennai,Shenoy Nagar,1,30500000.0,43571.0,700.0,2.0,1.0
+Chennai,Tharapakkam,1,23600000.0,28297.0,834.0,1.0,1.0
+Chennai,Teynampet,2,61500000.0,22327.0,2725.0,4.0,1.0
+Chennai,Royapettah,8,12050000.0,19167.0,1100.0,2.0,1.0
+Chennai,Mangadu,1,17000000.0,18579.0,915.0,2.0,1.0
+Chennai,Purasaiwakkam,1,39000000.0,17727.0,2200.0,4.0,1.0
+Chennai,Raja Annamalai Puram,36,43950000.0,16049.0,2600.0,3.0,1.0
+Chennai,Besant Nagar,2,21150000.0,15526.0,1375.0,2.5,1.0
+Chennai,Kuthambakkam,3,6150000.0,14771.0,550.0,1.0,1.0
+Chennai,Purasawalkam,3,11000000.0,13793.0,1450.0,3.0,1.0
+Chennai,Mogappair East,4,19100000.0,13051.0,1524.0,3.0,1.0
+Chennai,Anakaputhur,6,9200000.0,12717.0,826.0,2.0,1.0
+Chennai,Cit Nagar,1,20000000.0,12698.0,1575.0,3.0,1.0
+Chennai,Kilpauk,15,17800000.0,12678.0,1404.0,3.0,1.0
+Chennai,Arumbakkam,2,26293000.0,12567.0,1710.0,2.5,1.0
+Chennai,Aminjikarai,5,19700000.0,12460.0,1503.0,2.0,1.0
+Chennai,Gopalapuram,5,20000000.0,12258.0,1560.0,3.0,1.0
+Chennai,Bakthavatchalapuram,2,6686500.0,11961.0,558.0,1.0,1.0
+Chennai,Irandankattalai,1,14000000.0,11523.0,1215.0,2.0,1.0
+Chennai,Thiruvanmiyur,52,18650000.0,11494.0,1871.0,3.0,1.0
+Chennai,Tiruporur Near Kelambakkam,2,10411500.0,11489.0,1008.0,2.5,1.0
+Chennai,Egmore,28,22750000.0,11382.0,1656.0,3.0,1.0
+Chennai,Ashok Nagar,1,7250000.0,11240.0,645.0,2.0,1.0
+Chennai,Alwarpet,26,22050000.0,11195.0,2438.0,3.0,1.0
+Chennai,K K Nagar,2,13900000.0,11090.0,1252.0,2.5,1.0
+Chennai,Saidapet,12,15800000.0,10948.0,1547.0,2.5,1.0
+Chennai,Vettuvankani,2,17329000.0,10831.0,1600.0,3.0,1.0
+Chennai,Gerugambakkam,3,8981000.0,10616.0,910.0,2.0,1.0
+Chennai,Vadapalani,76,14900000.0,10553.0,1429.0,3.0,1.0
+Chennai,Chetpet,8,19500000.0,10435.0,2429.0,3.0,1.0
+Chennai,T Nagar,22,11000000.0,10197.0,1603.0,3.0,1.0
+Chennai,Anna Nagar,55,15000000.0,9968.0,1375.0,3.0,1.0
+Chennai,Chikkarayapuram,1,9500000.0,9744.0,975.0,2.0,1.0
+Chennai,West Mambalam,3,10200000.0,9662.0,720.0,2.0,1.0
+Chennai,Nehrunagar,2,10250000.0,9365.0,1155.0,2.5,1.0
+Chennai,Kodambakkam,8,8050000.0,8928.0,950.0,2.0,1.0
+Chennai,Injambakkam,1,11399999.0,8837.0,1290.0,2.0,1.0
+Chennai,Padi,2,13525500.0,8753.0,1477.0,3.0,1.0
+Chennai,Alandur,3,13300000.0,8743.0,1018.0,2.0,1.0
+Chennai,Choolaimedu,11,5775000.0,8499.0,849.0,2.0,1.0
+Chennai,Thoraipakkam,13,7600000.0,8475.0,1020.0,2.0,1.0
+Chennai,Nanganallur,7,10300000.0,8374.0,1230.0,3.0,1.0
+Chennai,Koyambedu,12,5509000.0,8335.0,779.0,2.0,1.0
+Chennai,Annanagar West,6,12850000.0,8270.0,1548.0,3.0,1.0
+Chennai,Keelma Nagar,1,4438000.0,8143.0,545.0,1.0,1.0
+Chennai,Nandanam,1,8500000.0,7727.0,1100.0,2.0,1.0
+Chennai,Mappedu,2,7924000.0,7639.0,1045.0,2.0,1.0
+Chennai,Vanagaram,10,6800000.0,7552.0,1005.0,2.0,1.0
+Chennai,Adyar,32,11500000.0,7532.0,1826.0,3.0,1.0
+Chennai,Adambakkam,14,7340499.0,7362.0,976.0,2.0,1.0
+Chennai,Jamalia,1,4800000.0,7306.0,657.0,2.0,1.0
+Chennai,Thiruneermalai,1,5243000.0,7182.0,730.0,2.0,1.0
+Chennai,Tambaram Sanatoruim,12,6865500.0,7101.0,1005.0,2.0,1.0
+Chennai,Perungudi,38,8489500.0,7061.0,1198.0,2.0,1.0
+Chennai,Serapanacheri,1,5500000.0,7051.0,780.0,2.0,1.0
+Chennai,Nungambakkam,42,17000000.0,6980.0,2144.0,3.0,1.0
+Chennai,Vengambakkam,4,5852500.0,6955.0,1055.0,2.5,1.0
+Chennai,Thirumudivakkam,1,14000000.0,6938.0,2018.0,3.0,1.0
+Chennai,Egatoor,3,9000000.0,6934.0,1295.0,2.0,1.0
+Chennai,Ponneri,5,7068000.0,6829.0,1214.0,2.0,1.0
+Chennai,Triplicane,3,4635000.0,6766.0,685.0,2.0,1.0
+Chennai,Perambur,14,6410500.0,6721.0,885.0,2.0,1.0
+Chennai,Adhanur,2,4975000.0,6616.0,752.0,2.0,1.0
+Chennai,Thiruvidandhai,3,23400000.0,6500.0,3600.0,4.0,1.0
+Chennai,Velachery,53,6480000.0,6500.0,1149.0,2.0,1.0
+Chennai,West Tambaram,8,4939000.0,6500.0,936.0,2.0,1.0
+Chennai,Tondiarpet,2,10884500.0,6498.0,1675.0,3.0,1.0
+Chennai,Korattur,45,6948000.0,6436.0,1300.0,3.0,1.0
+Chennai,Kolathur,43,7113000.0,6433.0,1355.0,2.0,1.0
+Chennai,Kotturpuram,8,8950000.0,6402.0,1722.0,3.0,1.0
+Chennai,Karapakkam,134,8426000.0,6252.0,1358.0,3.0,1.0
+Chennai,Thoraipakkam Omr,98,9821500.0,6250.0,1550.0,3.0,1.0
+Chennai,Moolakadai,3,8118000.0,6240.0,1301.0,3.0,1.0
+Chennai,Mogappair,99,7900000.0,6230.0,1295.0,3.0,1.0
+Chennai,Annamalai Colony,8,7046500.0,6188.0,1128.0,2.0,1.0
+Chennai,Madipakkam,88,6014000.0,6176.0,945.0,2.0,1.0
+Chennai,Velappanchavadi,20,8672500.0,6176.0,1358.0,3.0,1.0
+Chennai,Shanthi Nagar,1,7000000.0,6167.0,1135.0,3.0,1.0
+Chennai,East Tambaram,19,5889000.0,6104.0,954.0,2.0,1.0
+Chennai,Iyappanthangal,121,6909999.0,5994.0,1166.0,2.0,1.0
+Chennai,Semmancheri,7,6400000.0,5893.0,1070.0,2.0,1.0
+Chennai,Valasaravakkam,19,7983000.0,5856.0,1165.0,2.0,1.0
+Chennai,Porur,75,6286000.0,5842.0,1100.0,2.0,1.0
+Chennai,Agaramthen,3,3650000.0,5821.0,627.0,1.0,1.0
+Chennai,Chromepet,55,5460000.0,5800.0,945.0,2.0,1.0
+Chennai,Manapakkam,27,6333000.0,5800.0,1092.0,2.0,1.0
+Chennai,Villivakkam,3,7200000.0,5800.0,1330.0,2.0,1.0
+Chennai,Mylapore,3,11000000.0,5795.0,1751.0,3.0,1.0
+Chennai,Gst Road,1,5444000.0,5761.0,945.0,2.0,1.0
+Chennai,Kilkattalai,48,5325000.0,5760.0,930.0,2.0,1.0
+Chennai,Chitlapakkam,6,6139000.0,5759.0,1038.0,3.0,1.0
+Chennai,Gowrivakkam,11,5267000.0,5719.0,974.0,2.0,1.0
+Chennai,Moolacheri,41,4891000.0,5638.0,612.0,2.0,1.0
+Chennai,Pallavaram,46,5517000.0,5631.0,1168.0,2.0,1.0
+Chennai,Chengalpattu,3,7252000.0,5600.0,1300.0,2.0,1.0
+Chennai,Nenmeli,1,7195999.0,5600.0,1285.0,3.0,1.0
+Chennai,200 Feet Radial Road,1,5285000.0,5593.0,945.0,2.0,1.0
+Chennai,Maduravoyal,33,6500000.0,5588.0,1045.0,2.0,1.0
+Chennai,Kovilambakkam,67,5200000.0,5582.0,920.0,2.0,1.0
+Chennai,Sholinganallur,155,7820999.0,5568.0,1623.0,3.0,1.0
+Chennai,Peerakankaranai,12,6050000.0,5542.0,1080.0,2.0,1.0
+Chennai,Manikandan Nagar,20,4982000.0,5500.0,874.0,2.0,1.0
+Chennai,Tambaram West,45,4950000.0,5475.0,930.0,2.0,1.0
+Chennai,Royapuram,1,6360000.0,5459.0,1165.0,2.0,1.0
+Chennai,Ambattur,123,4999000.0,5437.0,872.0,2.0,1.0
+Chennai,Iyyappanthangal,29,5600000.0,5408.0,1125.0,2.0,1.0
+Chennai,Pazavanthangal,2,4550000.0,5373.0,808.0,1.5,1.0
+Chennai,Nandambakkam,6,7108500.0,5303.0,1222.0,2.5,1.0
+Chennai,Navallur,116,6611000.0,5300.0,1504.0,3.0,1.0
+Chennai,Ponniammanmedu,1,5088000.0,5300.0,960.0,2.0,1.0
+Chennai,Rajakilpakkam,25,6011000.0,5299.0,960.0,2.0,1.0
+Chennai,Sunnambu Kolathur S Kolathur,41,5200000.0,5287.0,970.0,2.0,1.0
+Chennai,Ramapuram,3,8675000.0,5286.0,1641.0,3.0,1.0
+Chennai,Ramavaram,1,8675000.0,5286.0,1641.0,3.0,1.0
+Chennai,Periyapanicheri,6,4381500.0,5281.0,830.0,2.0,1.0
+Chennai,Irumbuliyur,2,2875000.0,5227.0,550.0,1.0,1.0
+Chennai,Ullagaram,22,4185500.0,5211.0,895.0,2.0,1.0
+Chennai,Medavakkam,200,4921000.0,5201.0,926.0,2.0,1.0
+Chennai,Guindy,16,8550000.0,5158.0,1850.0,3.0,1.0
+Chennai,Pozhichalur,29,4492000.0,5155.0,786.0,2.0,1.0
+Chennai,Pallikaranai,85,6645999.0,5064.0,1255.0,2.0,1.0
+Chennai,Madambakkam,67,5116000.0,5000.0,980.0,2.0,1.0
+Chennai,Pammal,91,4455000.0,5000.0,806.0,2.0,1.0
+Chennai,Ayapakkam,12,5698000.0,4982.0,1191.0,3.0,1.0
+Chennai,Mambakkam,2,5350000.0,4976.0,1076.0,2.0,1.0
+Chennai,Ekkatuthangal,2,5500000.0,4967.0,1270.0,2.5,1.0
+Chennai,Selaiyur,110,4820500.0,4962.0,931.0,2.0,1.0
+Chennai,Kovur,60,5640000.0,4952.0,934.0,2.0,1.0
+Chennai,Kolapakkam,58,4776000.0,4950.0,984.0,2.0,1.0
+Chennai,Kattupakkam,22,5032000.0,4892.0,956.0,2.0,1.0
+Chennai,Kundrathur,23,5050000.0,4816.0,909.0,2.0,1.0
+Chennai,Perumbakkam,91,5480000.0,4808.0,967.0,2.0,1.0
+Chennai,Annanagar,1,6336000.0,4800.0,1320.0,3.0,1.0
+Chennai,Sembakkam,28,4785000.0,4800.0,972.0,2.0,1.0
+Chennai,Vellakkal,8,4596000.0,4800.0,868.0,2.0,1.0
+Chennai,Nanmangalam,129,4108000.0,4799.0,867.0,2.0,1.0
+Chennai,Thiruverkadu,53,4200000.0,4757.0,638.0,1.0,1.0
+Chennai,Madhavaram,16,5855000.0,4750.0,1308.0,2.0,1.0
+Chennai,Virugambakkam,14,5450000.0,4746.0,1537.0,3.0,1.0
+Chennai,Kanathur Reddikuppam,26,7905500.0,4716.0,1502.0,3.0,1.0
+Chennai,Puzhal,5,6791000.0,4700.0,1445.0,3.0,1.0
+Chennai,Mevalurkuppam,15,4636000.0,4667.0,1150.0,2.0,1.0
+Chennai,Tiruvottiyur,15,2725000.0,4648.0,586.0,1.0,1.0
+Chennai,Kil Ayanambakkam,3,5500000.0,4542.0,1211.0,3.0,1.0
+Chennai,Mugalivakkam,35,4468000.0,4500.0,1010.0,2.0,1.0
+Chennai,Ayanambakkam,43,4667000.0,4495.0,1040.0,2.0,1.0
+Chennai,Tnhb,1,3800000.0,4471.0,850.0,2.0,1.0
+Chennai,Poonamallee,52,6670000.0,4448.0,1244.0,2.0,1.0
+Chennai,Thirumullaivoyal,3,4000000.0,4444.0,830.0,2.0,1.0
+Chennai,Thalambur,41,5116000.0,4318.0,1151.0,2.0,1.0
+Chennai,Thatchoor,2,3700000.0,4297.0,858.0,2.0,1.0
+Chennai,Omr Road,2,4672000.0,4257.0,1108.0,2.0,1.0
+Chennai,Singaperumal Koil,15,4000000.0,4238.0,624.0,1.0,1.0
+Chennai,Vandalur,20,4250000.0,4235.0,1108.0,2.0,1.0
+Chennai,Avadi,94,3711000.0,4230.0,810.0,2.0,1.0
+Chennai,Kumananchavadi,3,3865000.0,4224.0,915.0,2.0,1.0
+Chennai,Thaiyur,4,5054500.0,4204.0,1070.0,2.0,1.0
+Chennai,Perungalathur,50,3565000.0,4198.0,808.0,2.0,1.0
+Chennai,Siruseri,6,5348500.0,4166.0,1395.0,2.0,1.0
+Chennai,Guduvancheri,39,4226000.0,4149.0,947.0,2.0,1.0
+Chennai,Kattankulathur,14,4231500.0,4120.0,996.0,2.0,1.0
+Chennai,Chembarambakkam,1,4900000.0,4104.0,1194.0,2.0,1.0
+Chennai,Kelambakkam,60,5060500.0,4101.0,1119.0,2.0,1.0
+Chennai,Sithalapakkam,19,4485000.0,4100.0,1035.0,2.0,1.0
+Chennai,Maraimalai Nagar,19,4384000.0,4094.0,1089.0,2.0,1.0
+Chennai,Ottiyambakkam,1,5100000.0,4080.0,1250.0,3.0,1.0
+Chennai,Manali,1,3900000.0,3955.0,986.0,2.0,1.0
+Chennai,Kottivakkam,7,6200000.0,3875.0,1400.0,3.0,1.0
+Chennai,Tambaram East,1,2999000.0,3870.0,775.0,2.0,1.0
+Chennai,Palavakkam,5,5400000.0,3857.0,1400.0,3.0,1.0
+Chennai,Anna Nagar East,1,5200000.0,3852.0,1350.0,3.0,1.0
+Chennai,Cholambedu,7,3051000.0,3849.0,756.0,2.0,1.0
+Chennai,Mudichur,3,2850000.0,3800.0,750.0,1.0,1.0
+Chennai,Egattur,1,4004000.0,3784.0,1058.0,2.0,1.0
+Chennai,Vengaivasal,12,3439500.0,3727.0,986.0,2.0,1.0
+Chennai,Urapakkam,8,3100000.0,3720.0,827.0,2.0,1.0
+Chennai,Padur,62,5759000.0,3685.0,1380.0,3.0,1.0
+Chennai,Thirumazhisai,2,2782500.0,3500.0,795.0,2.0,1.0
+Chennai,Pudupakkam,1,4950000.0,3363.0,1472.0,3.0,1.0
+Chennai,Pallikaranai Vgp Shanti Nagar,1,5500000.0,3235.0,1700.0,3.0,1.0
+Chennai,Abiramapuram,1,6704000.0,2895.0,2316.0,3.0,1.0
+Chennai,Mannivakkam,1,3135000.0,2850.0,1100.0,3.0,1.0
+Chennai,Ambattur Industrial Estate,3,4000000.0,2616.0,1529.0,3.0,1.0
+Chennai,Mahindra World City,8,5668500.0,2595.0,2084.0,3.5,1.0
+Chennai,Ayanavaram,1,3790999.0,1447.0,2620.0,3.0,1.0
+Delhi,Devli,1,354099999.0,505857.0,700.0,2.0,1.0
+Delhi,Sangam Vihar,1,220000000.0,376068.0,585.0,2.0,1.0
+Delhi,Malviya Nagar,1,225400000.0,180320.0,1250.0,2.0,1.0
+Delhi,Inderpuri,1,150000000.0,166667.0,900.0,2.0,1.0
+Delhi,Sunder Nagar,1,854599999.0,163999.0,5211.0,5.0,1.0
+Delhi,Sector 53,1,360000000.0,150000.0,2400.0,4.0,1.0
+Delhi,Cd Block Dakshini Pitampura,1,35900000.0,149583.0,240.0,1.0,1.0
+Delhi,Mansarovar Garden,1,500000000.0,144509.0,3460.0,4.0,1.0
+Delhi,Dwarka New Delhi 110075,1,355600000.0,142240.0,2500.0,4.0,1.0
+Delhi,Block Wb Ganesh Nagar Ii,1,300000000.0,125000.0,2400.0,3.0,1.0
+Delhi,Karampura,5,170000000.0,122567.0,1435.0,3.0,1.0
+Delhi,Sector 6 Rohini,2,123250000.0,102708.0,1200.0,2.0,1.0
+Delhi,Shivalik,3,174500000.0,95826.0,1821.0,3.0,1.0
+Delhi,Green Park,3,60000000.0,94937.0,1200.0,3.0,1.0
+Delhi,Jogabai Extension New,2,71750000.0,93271.0,878.0,2.5,1.0
+Delhi,Om Enclave Mithapur Extension,4,56750000.0,91966.0,450.0,2.0,1.0
+Delhi,Shalimar Bagh,2,143250000.0,90625.0,1260.0,2.5,1.0
+Delhi,Duggal Colony,1,84100000.0,88526.0,950.0,3.0,1.0
+Delhi,Azadpur,1,100000000.0,76923.0,1300.0,2.0,1.0
+Delhi,Janakpuri,1,65000000.0,65000.0,1000.0,2.0,1.0
+Delhi,Dwarka Road,1,90000000.0,64286.0,1400.0,3.0,1.0
+Delhi,92 Sector 22 Road,1,21000000.0,51597.0,407.0,2.0,1.0
+Delhi,Joshi Road,1,60000000.0,50000.0,1200.0,2.0,1.0
+Delhi,Connaught Place,2,87600000.0,48437.0,1970.0,3.0,1.0
+Delhi,Dharampura,1,50000000.0,45208.0,1106.0,2.0,1.0
+Delhi,Residential Flatshakurbasti,1,22500000.0,40036.0,562.0,2.0,1.0
+Delhi,Gagan Vihar,1,43500000.0,38058.0,1143.0,3.0,1.0
+Delhi,Khanpur Deoli,2,27750000.0,37222.0,712.0,2.0,1.0
+Delhi,F Block,1,18500000.0,37000.0,500.0,1.0,1.0
+Delhi,Chhatarpur Extension,1,16200000.0,36000.0,450.0,2.0,1.0
+Delhi,Mathura Road Sarita Vihar,2,18000000.0,34884.0,516.0,1.0,1.0
+Delhi,Siri Fort,1,65000000.0,33333.0,1950.0,3.0,1.0
+Delhi,Jor Bagh,4,50000000.0,31697.0,1876.0,3.0,1.0
+Delhi,Sector 108,1,47000000.0,31544.0,1490.0,3.0,1.0
+Delhi,78 Sector 6 Road,2,20250000.0,29678.0,833.0,2.0,1.0
+Delhi,Cvd Line,10,54750000.0,29415.0,1635.0,2.5,1.0
+Delhi,Paryavaran Complex,4,31750000.0,29140.0,950.0,2.0,1.0
+Delhi,Pratap Nagar,2,14400000.0,26797.0,1424.0,2.0,1.0
+Delhi,Sector 23,2,48250000.0,25706.0,1675.0,3.5,1.0
+Delhi,Anand Vihar,1,17500000.0,24306.0,720.0,2.0,1.0
+Delhi,Vijay Nagar,1,23800000.0,23752.0,1002.0,2.0,1.0
+Delhi,Mbs Nagar Block Wz,3,21000000.0,23333.0,900.0,3.0,1.0
+Delhi,Abul Fazal Enclave Jamia Nagar,2,14450000.0,23101.0,698.0,2.5,1.0
+Delhi,Prithviraj Road,1,285400000.0,22737.0,12552.0,8.0,1.0
+Delhi,West Enclave,1,24000000.0,21818.0,1100.0,3.0,1.0
+Delhi,Raju Parak Extension,1,17400000.0,21750.0,800.0,3.0,1.0
+Delhi,Pocket 12,1,19000000.0,21111.0,900.0,3.0,1.0
+Delhi,Krishna Park Jawahar Park,2,12250000.0,20596.0,691.0,2.0,1.0
+Delhi,Lajpat Nagar Iv,1,18500000.0,20556.0,900.0,2.0,1.0
+Delhi,Block C4H,1,23000000.0,20444.0,1125.0,3.0,1.0
+Delhi,Block E,1,45000000.0,20000.0,2250.0,4.0,1.0
+Delhi,1 Lane Johri Farm,1,18800000.0,19894.0,945.0,3.0,1.0
+Delhi,Ip Extension,3,9500000.0,19615.0,1125.0,3.0,1.0
+Delhi,Munirka Vihar,2,23100000.0,19566.0,1203.0,2.0,1.0
+Delhi,Azad Apartments,2,24000000.0,19417.0,1225.0,3.0,1.0
+Delhi,Sadulajab,2,11475000.0,19125.0,600.0,1.0,1.0
+Delhi,Masjid Moth,2,21000000.0,19091.0,1100.0,3.0,1.0
+Delhi,Ghitorni,3,20000000.0,18100.0,1420.0,3.0,1.0
+Delhi,Karkardooma,5,10000000.0,18056.0,720.0,2.0,1.0
+Delhi,Vasant Kunj Marg,2,10500000.0,17857.0,630.0,1.0,1.0
+Delhi,Block C,6,17500000.0,17802.0,1125.0,3.0,1.0
+Delhi,Mathura Road,1,35000000.0,17500.0,2000.0,4.0,1.0
+Delhi,Sheikh Sarai Phase2 New,8,12880000.0,17196.0,725.0,2.0,1.0
+Delhi,Dlf Phase 5,2,89250000.0,16771.0,4182.0,4.5,1.0
+Delhi,Dwarka Sector 13,1,30000000.0,16667.0,1800.0,3.0,1.0
+Delhi,Kailash Colony,1,18000000.0,16364.0,1100.0,2.0,1.0
+Delhi,Pushpanjali Enclave,1,6500000.0,16250.0,400.0,2.0,1.0
+Delhi,Ali Gaon,2,30000000.0,16192.0,2050.0,3.0,1.0
+Delhi,Block F,2,22750000.0,16056.0,1462.0,3.0,1.0
+Delhi,Molar Band Extension,1,7200000.0,16000.0,450.0,2.0,1.0
+Delhi,Sector-D Vasant Kunj,1,22500000.0,15517.0,1450.0,3.0,1.0
+Delhi,Block D,2,15250000.0,15500.0,1012.0,2.5,1.0
+Delhi,Sarvodaya Enclave,4,3300000.0,15471.0,215.0,1.0,1.0
+Delhi,Sector 14 Dwarka,3,13500000.0,15385.0,450.0,1.0,1.0
+Delhi,Sector24,1,13000000.0,15294.0,850.0,2.0,1.0
+Delhi,Faridabad Gurgaon Road,1,9000000.0,15000.0,600.0,2.0,1.0
+Delhi,Road Number 1,3,25000000.0,14706.0,1700.0,2.0,1.0
+Delhi,Block Gh5,1,11000000.0,14667.0,750.0,3.0,1.0
+Delhi,Meera Bagh,1,16000000.0,14545.0,1100.0,3.0,1.0
+Delhi,Mall Road,2,7850000.0,14500.0,800.0,1.5,1.0
+Delhi,Anarkali Colony,1,20000000.0,14430.0,1386.0,3.0,1.0
+Delhi,Chhattarpur Enclave Phase1,1,17000000.0,14167.0,1200.0,4.0,1.0
+Delhi,Mayur Vihar Phase 2,1,11800000.0,13882.0,850.0,1.0,1.0
+Delhi,Alaknanda Gangotri Enclave,3,13500000.0,13500.0,1000.0,2.0,1.0
+Delhi,Greater Kailash Enclave 1,2,22000000.0,13333.0,1650.0,3.0,1.0
+Delhi,Sector 9 Rohini,9,15500000.0,13333.0,1300.0,3.0,1.0
+Delhi,Sector 26 Dwarka,3,5500000.0,13253.0,415.0,1.0,1.0
+Delhi,Sector 4 Rohini,2,17750000.0,13177.0,1100.0,3.0,1.0
+Delhi,Anand Niketan,2,10750000.0,13106.0,1169.0,2.0,1.0
+Delhi,Model Town,12,26600000.0,13077.0,2450.0,3.0,1.0
+Delhi,Rohini Sector 9,21,13700000.0,13048.0,1000.0,2.0,1.0
+Delhi,Vasant Kunj,219,18500000.0,13043.0,1400.0,3.0,1.0
+Delhi,Alaknanda,69,17500000.0,12897.0,1350.0,3.0,1.0
+Delhi,East Of Kailash,3,18500000.0,12847.0,1440.0,3.0,1.0
+Delhi,Batla House Jamia Nagar,2,13000000.0,12500.0,1035.0,3.0,1.0
+Delhi,Kalkaji Extension,1,10000000.0,12500.0,800.0,3.0,1.0
+Delhi,Kalkaji,21,16500000.0,12392.0,1250.0,3.0,1.0
+Delhi,Nirman Vihar,3,17500000.0,12346.0,1442.0,3.0,1.0
+Delhi,Block H,2,11250000.0,12278.0,940.0,2.5,1.0
+Delhi,Chittaranjan Park,14,15250000.0,12236.0,1150.0,3.0,1.0
+Delhi,Swasthya Vihar,1,5500000.0,12222.0,450.0,2.0,1.0
+Delhi,Shakti Nagar,5,20000000.0,12217.0,1827.0,3.0,1.0
+Delhi,Civil Lines,6,27400000.0,12033.0,2560.0,3.0,1.0
+Delhi,Sector-14 Rohini,3,15000000.0,12000.0,1250.0,3.0,1.0
+Delhi,Sector 13 Rohini,25,12500000.0,11667.0,1000.0,2.0,1.0
+Delhi,Bharthal,1,8700000.0,11600.0,750.0,1.0,1.0
+Delhi,Sarita Vihar,58,13500000.0,11591.0,587.0,1.0,1.0
+Delhi,Saket,36,20250000.0,11350.0,1800.0,3.0,1.0
+Delhi,Lajpat Nagar,5,20000000.0,11111.0,1800.0,2.0,1.0
+Delhi,Lajpat Nagar Iii,2,14950000.0,11110.0,1275.0,2.5,1.0
+Delhi,Sahibabad,1,30000000.0,10893.0,2754.0,4.0,1.0
+Delhi,Sector-7 Rohini,1,19400000.0,10778.0,1800.0,3.0,1.0
+Delhi,Block Uu Uttari Pitampura,1,4500000.0,10714.0,420.0,2.0,1.0
+Delhi,Sheikh Sarai,9,13500000.0,10667.0,1125.0,2.0,1.0
+Delhi,I P Extension Patparganj,3,15400000.0,10606.0,1650.0,3.0,1.0
+Delhi,Mayur Vihar,15,10000000.0,10526.0,1100.0,2.0,1.0
+Delhi,Pratap Vihar,1,30000000.0,10526.0,2850.0,2.0,1.0
+Delhi,Pocket3 Sector24,1,16800000.0,10500.0,1600.0,4.0,1.0
+Delhi,New Friends Colony,1,22000000.0,10476.0,2100.0,4.0,1.0
+Delhi,Sector 18B Dwarka,1,10400000.0,10400.0,1000.0,2.0,1.0
+Delhi,Dwarka Sec 6,1,18500000.0,10278.0,1800.0,3.0,1.0
+Delhi,Sector 25 Rohini,1,18500000.0,10278.0,1800.0,4.0,1.0
+Delhi,Krishna Nagar,5,13200000.0,10204.0,1044.0,2.0,1.0
+Delhi,Bamnoli Sector 28 Dwarka,1,6200000.0,10000.0,620.0,2.0,1.0
+Delhi,Kmp Expressway,3,12000000.0,10000.0,405.0,2.0,1.0
+Delhi,Malka Ganj,3,20000000.0,10000.0,1000.0,2.0,1.0
+Delhi,Paschim Vihar,38,10000000.0,10000.0,1100.0,3.0,1.0
+Delhi,Sector 17 Dwarka,10,11000000.0,10000.0,1000.0,2.0,1.0
+Delhi,Siddharth Enclave,1,22000000.0,10000.0,2200.0,4.0,1.0
+Delhi,Sector-18 Dwarka,28,18250000.0,9891.0,2000.0,3.0,1.0
+Delhi,Nanak Heri Village,1,16800000.0,9819.0,1711.0,3.0,1.0
+Delhi,Dlf Golf Course,1,18000000.0,9730.0,1850.0,3.0,1.0
+Delhi,Sector 16B Dwarka,1,17500000.0,9722.0,1800.0,2.0,1.0
+Delhi,Sector 22 Dwarka,59,16000000.0,9706.0,1700.0,3.0,1.0
+Delhi,Sector-8 Rohini,1,15000000.0,9671.0,1551.0,2.0,1.0
+Delhi,Mg Road Ghitorni,1,42300000.0,9666.0,4376.0,4.0,1.0
+Delhi,Jasola,25,11700000.0,9565.0,1250.0,3.0,1.0
+Delhi,Mayur Vihar Ii,11,11000000.0,9474.0,1050.0,2.0,1.0
+Delhi,Rohini Sector 24,12,9000000.0,9332.0,832.0,3.0,1.0
+Delhi,Saidabad,1,6500000.0,9286.0,700.0,2.0,1.0
+Delhi,Block 18,1,16700000.0,9278.0,1800.0,3.0,1.0
+Delhi,Ashok Vihar,1,4600000.0,9200.0,500.0,1.0,1.0
+Delhi,Dwarka More,37,17000000.0,9184.0,2070.0,3.0,1.0
+Delhi,Patparganj,5,17000000.0,9164.0,1855.0,3.0,1.0
+Delhi,Vikaspuri,4,12750000.0,9105.0,1650.0,4.0,1.0
+Delhi,Sector 15 Rohini,7,8000000.0,9091.0,850.0,2.0,1.0
+Delhi,Param Puri,4,11250000.0,9072.0,1225.0,2.0,1.0
+Delhi,86 Sector 21 Road,1,17500000.0,9067.0,1930.0,3.0,1.0
+Delhi,South Extension 2,2,11900000.0,9063.0,1275.0,2.5,1.0
+Delhi,Sector 11 Dwarka,77,17500000.0,9062.0,2000.0,3.0,1.0
+Delhi,Sector 4 Dwarka,75,16500000.0,9062.0,1800.0,3.0,1.0
+Delhi,Delhi,59,12000000.0,9038.0,1200.0,3.0,1.0
+Delhi,Pitampura,29,11500000.0,9000.0,1350.0,3.0,1.0
+Delhi,Sector 10,1,17500000.0,8974.0,1950.0,4.0,1.0
+Delhi,Sector 23B Dwarka,2,17000000.0,8947.0,1900.0,3.0,1.0
+Delhi,Shastri Nagar,10,5350000.0,8944.0,575.0,2.5,1.0
+Delhi,Kalkaji Govindpuri,1,10700000.0,8917.0,1200.0,2.0,1.0
+Delhi,Pontoon Bridge,1,8900000.0,8900.0,1000.0,2.0,1.0
+Delhi,Palam,13,16000000.0,8889.0,1800.0,3.0,1.0
+Delhi,Sector 19 Dwarka,69,15500000.0,8889.0,1900.0,3.0,1.0
+Delhi,Sector 10 Dwarka,74,15500000.0,8882.0,1800.0,3.0,1.0
+Delhi,West End,18,9750000.0,8864.0,1100.0,3.0,1.0
+Delhi,Sector 6 Dwarka,101,15800000.0,8846.0,1800.0,3.0,1.0
+Delhi,Gulmohar Enclave,1,15900000.0,8833.0,1800.0,4.0,1.0
+Delhi,Sector 7 Dwarka,40,15650000.0,8810.0,1800.0,3.0,1.0
+Delhi,Rana Pratap Bagh,1,3500000.0,8750.0,400.0,2.0,1.0
+Delhi,Mayur Vihar Iii,1,4800000.0,8727.0,550.0,1.0,1.0
+Delhi,Defence Colony,1,23500000.0,8704.0,2700.0,4.0,1.0
+Delhi,Sector 5 Dwarka,47,15500000.0,8684.0,1800.0,3.0,1.0
+Delhi,Sector 21 Dwarka,1,13000000.0,8667.0,1500.0,3.0,1.0
+Delhi,Pochanpur Colony,2,15950000.0,8649.0,1850.0,3.0,1.0
+Delhi,Zakir Nagar,2,6500000.0,8649.0,855.0,3.0,1.0
+Delhi,Sidhartha Nagar,1,9500000.0,8636.0,1100.0,2.0,1.0
+Delhi,Sector 13 Dwarka,43,15500000.0,8611.0,1800.0,3.0,1.0
+Delhi,Sector 23 Dwarka,33,14800000.0,8571.0,1600.0,3.0,1.0
+Delhi,Sector 2 Dwarka,33,15800000.0,8533.0,1800.0,3.0,1.0
+Delhi,Sector 3 Dwarka,29,14500000.0,8400.0,1750.0,3.0,1.0
+Delhi,Sector 12 Dwarka,72,15550000.0,8381.0,1800.0,3.0,1.0
+Delhi,Rohini Extension,1,11500000.0,8364.0,1375.0,3.0,1.0
+Delhi,Chanakya Puri,3,23000000.0,8333.0,2000.0,2.0,1.0
+Delhi,Hauz Khas Enclave,1,10000000.0,8306.0,1204.0,2.0,1.0
+Delhi,3 Dwarka Sector 9 Road,1,4300000.0,8301.0,518.0,2.0,1.0
+Delhi,Sector 4,5,14100000.0,8294.0,1240.0,2.0,1.0
+Delhi,Badarpur,10,4200000.0,8140.0,516.0,1.0,1.0
+Delhi,Sector 9 Dwarka,39,15600000.0,8118.0,1800.0,3.0,1.0
+Delhi,Sector 21 Dwarka New,1,16200000.0,8100.0,2000.0,4.0,1.0
+Delhi,Gurgaon Delhi Expressway,6,13350000.0,8074.0,2003.0,3.0,1.0
+Delhi,Aurungzeb Road,1,56000000.0,8029.0,6975.0,4.0,1.0
+Delhi,Sector 18A Dwarka,15,14600000.0,8000.0,1900.0,3.0,1.0
+Delhi,South Anarkali,1,3600000.0,8000.0,450.0,1.0,1.0
+Delhi,Jasola Vihar Sector 8 Road,12,4150000.0,7895.0,550.0,1.0,1.0
+Delhi,Vikas Puri,13,7500000.0,7878.0,1000.0,2.0,1.0
+Delhi,Dwarka Sector3,2,15250000.0,7790.0,2000.0,3.5,1.0
+Delhi,Hastsal,2,3500000.0,7778.0,450.0,1.0,1.0
+Delhi,Sector 19B,1,14800000.0,7773.0,1904.0,3.0,1.0
+Delhi,Phase 2 Chattarpur Enclave,1,15000000.0,7752.0,1935.0,2.0,1.0
+Delhi,Shanti Park Dwarka,12,14500000.0,7711.0,1843.0,3.0,1.0
+Delhi,Shakti Vihar School Road,2,34350000.0,7628.0,4502.0,5.0,1.0
+Delhi,Kundli,10,13300000.0,7620.0,1527.0,3.0,1.0
+Delhi,Sector 24 Rohini,42,5700000.0,7606.0,775.0,2.5,1.0
+Delhi,75 Sector 22 Road,1,13000000.0,7506.0,1732.0,3.0,1.0
+Delhi,Khari Baoli Road,1,14200000.0,7454.0,1905.0,3.0,1.0
+Delhi,Sector 8 Dwarka,7,14600000.0,7300.0,2000.0,3.0,1.0
+Delhi,Shaheen Bagh Jamia Nagar,6,4350000.0,7265.0,1170.0,3.0,1.0
+Delhi,Tagore Garden Extension,1,13000000.0,7222.0,1800.0,3.0,1.0
+Delhi,Sector 20 Rohini,5,8000000.0,7083.0,1200.0,3.0,1.0
+Delhi,Sector 23 Rohini,28,6950000.0,7067.0,1062.0,3.0,1.0
+Delhi,Punjabi Bagh,12,18250000.0,6957.0,2160.0,3.0,1.0
+Delhi,Budh Vihar,3,6000000.0,6875.0,900.0,3.0,1.0
+Delhi,Okhla,16,9250000.0,6835.0,1395.0,3.0,1.0
+Delhi,10 Sector Dwarka,1,12000000.0,6667.0,1800.0,3.0,1.0
+Delhi,Sector 22 Rohini,19,8000000.0,6667.0,1100.0,3.0,1.0
+Delhi,Roop Nagar,12,9650000.0,6587.0,2375.0,4.0,1.0
+Delhi,South,5,3500000.0,6500.0,3000.0,2.0,1.0
+Delhi,Lalita Park,1,4200000.0,6462.0,650.0,2.0,1.0
+Delhi,Mehrauli,6,6099500.0,6458.0,950.0,2.0,1.0
+Delhi,Om Vihar,22,10250000.0,6440.0,1362.0,2.0,1.0
+Delhi,Sector 1 Dwarka,2,12700000.0,6400.0,1730.0,3.5,1.0
+Delhi,Mandi House,1,8000000.0,6349.0,1260.0,1.0,1.0
+Delhi,Park End,1,6000000.0,6349.0,945.0,3.0,1.0
+Delhi,Babarpur,3,3800000.0,6235.0,650.0,2.0,1.0
+Delhi,Residential Flatrajouri Garden,1,12500000.0,6188.0,2020.0,3.0,1.0
+Delhi,Sewak Park,3,5500000.0,6173.0,900.0,3.0,1.0
+Delhi,Sector 33 Rohini,2,7450000.0,6157.0,1210.0,2.0,1.0
+Delhi,Greater Kailash Ii,4,13500000.0,6136.0,2320.0,3.5,1.0
+Delhi,Nasirpur,1,5500000.0,6111.0,900.0,3.0,1.0
+Delhi,Khirki Extension,1,2500000.0,6098.0,410.0,1.0,1.0
+Delhi,Karol Bagh,3,5600000.0,6056.0,549.0,2.0,1.0
+Delhi,Om Nagar,58,9000000.0,6005.0,1305.0,2.0,1.0
+Delhi,Ramesh Nagar,1,2400000.0,6000.0,400.0,1.0,1.0
+Delhi,Shahdara,10,6100000.0,5978.0,1125.0,3.0,1.0
+Delhi,Mahavir Enclave,25,3800000.0,5944.0,700.0,2.0,1.0
+Delhi,Geetanjali Enclave,1,18000000.0,5764.0,3123.0,4.0,1.0
+Delhi,Greater Kailash 1,5,11200000.0,5750.0,1125.0,2.0,1.0
+Delhi,Vasundhara Enclave,6,8850000.0,5710.0,1550.0,3.0,1.0
+Delhi,85 Sector 22 Road,1,9000000.0,5678.0,1585.0,3.0,1.0
+Delhi,Neb Sarai,6,4249500.0,5666.0,750.0,2.0,1.0
+Delhi,Block Sd,1,7500000.0,5556.0,1350.0,3.0,1.0
+Delhi,Sector 28 Rohini,1,2500000.0,5556.0,450.0,1.0,1.0
+Delhi,Sainik Farms,14,14850000.0,5510.0,1050.0,3.0,1.0
+Delhi,Rama Park,3,5211000.0,5462.0,909.0,3.0,1.0
+Delhi,Vasant Vihar,5,8200000.0,5417.0,1800.0,4.0,1.0
+Delhi,Vijay Mandal Enclave,1,6500000.0,5417.0,1200.0,2.0,1.0
+Delhi,Sector 14 Rohini,1,13500000.0,5400.0,2500.0,4.0,1.0
+Delhi,Kamla Nagar,17,12500000.0,5383.0,1872.0,2.0,1.0
+Delhi,75 Noida Road,1,14600000.0,5358.0,2725.0,4.0,1.0
+Delhi,New Ashok Nagar Block E,1,7500000.0,5357.0,1400.0,4.0,1.0
+Delhi,Mansa Ram Park,32,3500000.0,5340.0,675.0,3.0,1.0
+Delhi,Dashrath Puri,3,2400000.0,5333.0,450.0,1.0,1.0
+Delhi,Matiala,8,2850000.0,5333.0,495.0,2.0,1.0
+Delhi,Nawada,28,4200000.0,5306.0,792.0,3.0,1.0
+Delhi,Sector 8 Dwarka Block B,1,10000000.0,5263.0,1900.0,3.0,1.0
+Delhi,West Sagarpur,2,2800000.0,5250.0,525.0,1.5,1.0
+Delhi,Dlf Farms,2,7650000.0,5241.0,1508.0,3.0,1.0
+Delhi,West Punjabi Bagh,28,3782500.0,5225.0,772.0,3.0,1.0
+Delhi,Munirka,12,4925000.0,5152.0,1125.0,2.0,1.0
+Delhi,Hari Nagar,36,3950000.0,5125.0,805.0,2.0,1.0
+Delhi,Block A,3,9200000.0,5111.0,1800.0,3.0,1.0
+Delhi,Shakurbasti,1,2868000.0,5103.0,562.0,2.0,1.0
+Delhi,Dwarka Mor,298,3850000.0,5102.0,765.0,3.0,1.0
+Delhi,Madhu Vihar,4,2750000.0,5093.0,540.0,2.0,1.0
+Delhi,Preet Vihar,12,6000000.0,5058.0,1298.0,3.0,1.0
+Delhi,Mayur Vihar 2 Phase,1,4500000.0,5000.0,900.0,2.0,1.0
+Delhi,Nawada Extension,1,2700000.0,5000.0,540.0,2.0,1.0
+Delhi,Vishal Enclave,3,8200000.0,4970.0,1650.0,3.0,1.0
+Delhi,Mundka,9,3800000.0,4967.0,765.0,2.0,1.0
+Delhi,Bindapur,35,3500000.0,4923.0,720.0,3.0,1.0
+Delhi,Mayur Vihar Phase 1,9,3200000.0,4923.0,800.0,3.0,1.0
+Delhi,Uttam Nagar,372,3520500.0,4863.0,750.0,3.0,1.0
+Delhi,Burari,81,3400000.0,4762.0,750.0,2.0,1.0
+Delhi,New Ashok Nagar,35,3000000.0,4615.0,650.0,2.0,1.0
+Delhi,Som Vihar,1,6900000.0,4600.0,1500.0,3.0,1.0
+Delhi,59 Sector 22 Road,1,13000000.0,4466.0,2911.0,3.0,1.0
+Delhi,Hauz Khas,9,6900000.0,4409.0,1600.0,3.0,1.0
+Delhi,Govindpuri,21,2500000.0,4357.0,585.0,2.0,1.0
+Delhi,Dabri,2,3900000.0,4333.0,900.0,3.0,1.0
+Delhi,Jamia Nagar,33,3000000.0,4327.0,750.0,3.0,1.0
+Delhi,Katwaria Sarai,2,2500000.0,4311.0,600.0,2.0,1.0
+Delhi,Khanpur,3,3200000.0,4267.0,750.0,2.0,1.0
+Delhi,Sultanpur,1,3200000.0,4267.0,750.0,2.0,1.0
+Delhi,Chattarpur,54,5200000.0,4249.0,1275.0,3.0,1.0
+Delhi,Bharat Vihar,22,2800000.0,4192.0,665.0,2.0,1.0
+Delhi,Delhi Meerut Expressway,29,5712000.0,4157.0,1415.0,2.0,1.0
+Delhi,Transit Camp,1,3700000.0,4111.0,900.0,3.0,1.0
+Delhi,Naraina Vihar,1,4100000.0,4100.0,1000.0,2.0,1.0
+Delhi,Safdarjung Enclave,5,18000000.0,4030.0,5211.0,4.0,1.0
+Delhi,Kaushambi,1,5233000.0,4025.0,1300.0,3.0,1.0
+Delhi,Dwarka Sector 12,1,9000000.0,4000.0,2250.0,4.0,1.0
+Delhi,Moti Nagar,8,12400000.0,3985.0,3250.0,4.0,1.0
+Delhi,79 Sector 23 Road,1,6500000.0,3846.0,1690.0,3.0,1.0
+Delhi,Greater Kailash,82,9500000.0,3823.0,1876.0,3.0,1.0
+Delhi,Mahipalpur,3,2800000.0,3750.0,800.0,2.0,1.0
+Delhi,Pratap Khand,1,6800000.0,3726.0,1825.0,3.0,1.0
+Delhi,Sector 112,1,6600000.0,3597.0,1835.0,3.0,1.0
+Delhi,Rajpur,2,2725000.0,3586.0,760.0,2.0,1.0
+Delhi,Shankar Vihar,1,5000000.0,3569.0,1401.0,3.0,1.0
+Delhi,Pitampura Vaishali,3,7000000.0,3556.0,2000.0,4.0,1.0
+Delhi,Rajouri Garden,5,6900000.0,3450.0,2000.0,3.0,1.0
+Delhi,Sector 37 Rohini,1,6400000.0,3413.0,1875.0,3.0,1.0
+Delhi,Vaishali,3,8900000.0,3372.0,1076.0,3.0,1.0
+Delhi,Panchsheel Park,2,19000000.0,3298.0,5872.0,4.5,1.0
+Delhi,New Manglapuri,1,2451000.0,3268.0,750.0,2.0,1.0
+Delhi,Munirka Marg,1,4000000.0,3200.0,1250.0,3.0,1.0
+Delhi,77 Sector 6 Road,2,4700000.0,3127.0,1432.0,2.5,1.0
+Delhi,Naraina,1,2500000.0,3125.0,800.0,2.0,1.0
+Delhi,Press Enclave,1,4000000.0,3077.0,1300.0,3.0,1.0
+Delhi,Faridabad Road,1,2200000.0,3014.0,730.0,2.0,1.0
+Delhi,Dwarka 11 Sector,1,5500000.0,2973.0,1850.0,3.0,1.0
+Delhi,Residential Flatvasant Vihar,1,10800000.0,2959.0,3650.0,3.0,1.0
+Delhi,82 Sector 22 Road,1,6500000.0,2941.0,2210.0,3.0,1.0
+Delhi,Ansal Satbari,1,3500000.0,2914.0,1201.0,2.0,1.0
+Delhi,Nanak Pura,1,3000000.0,2874.0,1044.0,2.0,1.0
+Delhi,Noida,342,2389500.0,2821.0,800.0,2.0,1.0
+Delhi,Residential Flatseelampur,1,3100000.0,2756.0,1125.0,2.0,1.0
+Delhi,Tigri,1,6500000.0,2754.0,2360.0,3.0,1.0
+Delhi,Kundli Manesar Palwal Expressway,2,7350000.0,2722.0,2700.0,4.0,1.0
+Delhi,Anand Lok,2,5475000.0,2712.0,2200.0,2.5,1.0
+Delhi,Noida Road,26,2285000.0,2693.0,900.0,2.5,1.0
+Delhi,47 Sector 22 Road,2,8300000.0,2558.0,2840.0,3.5,1.0
+Delhi,Sushant Lok Phase 1 Barakhamba,1,4600000.0,2556.0,1800.0,2.0,1.0
+Delhi,Sector 1A Dwarka,1,3400000.0,2429.0,1400.0,3.0,1.0
+Delhi,North Campus,3,6000000.0,2400.0,1160.0,2.0,1.0
+Delhi,48 Sector 22 Road,1,6500000.0,2294.0,2833.0,3.0,1.0
+Delhi,Meenakshi Garden,1,5712000.0,2180.0,2620.0,2.0,1.0
+Delhi,Aurobindo Marg,1,9000000.0,2093.0,4300.0,4.0,1.0
+Delhi,Rajpur Road,1,3200000.0,1684.0,1900.0,3.0,1.0
+Delhi,South Extension Part 1,1,4500000.0,1642.0,2741.0,3.0,1.0
+Delhi,Kirti Nagar,1,2951000.0,1639.0,1800.0,3.0,1.0
+Delhi,Panchsheel Enclave,1,8500000.0,1631.0,5211.0,4.0,1.0
+Delhi,Rohini Sector 16,1,2300000.0,1586.0,1450.0,3.0,1.0
+Delhi,Sector C Vasant Kunj,1,2500000.0,1562.0,1600.0,4.0,1.0
+Delhi,Sector 62,1,2530000.0,1268.0,1996.0,3.0,1.0
+Delhi,Golf Links,1,3600000.0,1067.0,3375.0,6.0,1.0
+Delhi,Ashram New,1,2200000.0,1000.0,2200.0,4.0,1.0
+Delhi,Westend,1,2499000.0,1000.0,2500.0,5.0,1.0
+Delhi,Green Park Extension,1,5200000.0,702.0,7411.0,5.0,1.0
+Delhi,72 Sector 23 Road,1,2500000.0,649.0,3850.0,4.0,1.0
+Delhi,R.K. Puram,2,3377500.0,614.0,5500.0,4.0,1.0
+Delhi,Okhla Village,1,4000000.0,571.0,7000.0,4.0,1.0
+Hyderabad,Janachaitanya Colony,1,15500000.0,14352.0,1080.0,2.0,1.0
+Hyderabad,Abids,1,28000000.0,13951.0,2007.0,5.0,1.0
+Hyderabad,Saket,1,19500000.0,13929.0,1400.0,2.0,1.0
+Hyderabad,Boiguda,1,59600000.0,11462.0,5200.0,3.0,1.0
+Hyderabad,Jubilee Hills,30,23500000.0,10744.0,2725.0,3.0,1.0
+Hyderabad,Banjara Hills Road Number 12,1,23000000.0,10743.0,2141.0,3.0,1.0
+Hyderabad,Banjara Hills,40,28850000.0,9823.0,2953.0,3.0,1.0
+Hyderabad,Film Nagar,2,37350000.0,9744.0,3812.0,3.5,1.0
+Hyderabad,Madhapur,31,27000000.0,9012.0,3015.0,3.0,1.0
+Hyderabad,Whitefields,1,38700000.0,8958.0,4320.0,4.0,1.0
+Hyderabad,Vidyanagar Adikmet,1,14000000.0,8663.0,1616.0,3.0,1.0
+Hyderabad,Nandagiri Hills,1,22100000.0,8500.0,2600.0,3.0,1.0
+Hyderabad,Dilsukh Nagar,2,14995500.0,8114.0,2022.0,3.0,1.0
+Hyderabad,Chikkadapally,1,15400000.0,8084.0,1905.0,3.0,1.0
+Hyderabad,Basheer Bagh,1,27000000.0,8060.0,3350.0,4.0,1.0
+Hyderabad,Sanath Nagar,18,12950000.0,8006.0,1528.0,3.0,1.0
+Hyderabad,Adda Gutta,1,40000000.0,8000.0,5000.0,3.0,1.0
+Hyderabad,Hitech City,59,17000000.0,7918.0,2160.0,3.0,1.0
+Hyderabad,Somajiguda,9,27100000.0,7484.0,3200.0,3.0,1.0
+Hyderabad,Ashok Nagar,8,11250000.0,7462.0,1445.0,3.0,1.0
+Hyderabad,Begumpet,18,11150000.0,7188.0,1548.0,3.0,1.0
+Hyderabad,Domalguda Road,1,15000000.0,6977.0,2150.0,3.0,1.0
+Hyderabad,Shaikpet,13,14500000.0,6971.0,1990.0,3.0,1.0
+Hyderabad,Sri Nagar Colony,7,10200000.0,6924.0,1575.0,3.0,1.0
+Hyderabad,Gachibowli,70,12550000.0,6917.0,1900.0,3.0,1.0
+Hyderabad,Raidurgam,1,11500000.0,6907.0,1665.0,3.0,1.0
+Hyderabad,Nanakramguda,44,14200000.0,6898.0,2032.0,3.0,1.0
+Hyderabad,Padma Colony,1,6500000.0,6842.0,950.0,2.0,1.0
+Hyderabad,East Marredpally,13,8599000.0,6744.0,1400.0,2.0,1.0
+Hyderabad,Domalguda,3,12500000.0,6579.0,1900.0,3.0,1.0
+Hyderabad,Venkat Nagar Colony,1,10800000.0,6448.0,1675.0,3.0,1.0
+Hyderabad,Kukatpally,110,9500000.0,6446.0,1441.0,3.0,1.0
+Hyderabad,Moosapet,7,8800000.0,6412.0,1560.0,2.0,1.0
+Hyderabad,Kokapeta Village,1,13400000.0,6381.0,2100.0,3.0,1.0
+Hyderabad,Gopanpally,5,8500000.0,6377.0,1600.0,3.0,1.0
+Hyderabad,Kokapet,49,10900000.0,6361.0,1735.0,3.0,1.0
+Hyderabad,Kavuri Hills,1,26000000.0,6265.0,4150.0,4.0,1.0
+Hyderabad,Idpl Colony,1,10900000.0,6211.0,1755.0,3.0,1.0
+Hyderabad,Kondapur,121,10500000.0,6192.0,1681.0,3.0,1.0
+Hyderabad,Khajaguda Nanakramguda Road,2,9800000.0,6136.0,1588.0,3.0,1.0
+Hyderabad,Gurramguda,1,7584999.0,6068.0,1250.0,2.0,1.0
+Hyderabad,Himayat Nagar,6,11000000.0,6061.0,1830.0,3.0,1.0
+Hyderabad,Appa Junction,18,8899000.0,6044.0,1411.0,2.0,1.0
+Hyderabad,Kothaguda,5,13500000.0,6037.0,2813.0,3.0,1.0
+Hyderabad,Srisailam Highway,1,18000000.0,6034.0,2983.0,4.0,1.0
+Hyderabad,Amberpet,3,7000000.0,6016.0,1150.0,2.0,1.0
+Hyderabad,Matrusri Nagar,1,6786000.0,5800.0,1170.0,2.0,1.0
+Hyderabad,Kphb,4,6250000.0,5786.0,1075.0,2.0,1.0
+Hyderabad,Vivekananda Nagar Colony,1,8700000.0,5762.0,1510.0,3.0,1.0
+Hyderabad,Hafeezpet,4,6549500.0,5760.0,1133.0,2.0,1.0
+Hyderabad,Nallagandla Gachibowli,32,8748500.0,5749.0,1665.0,3.0,1.0
+Hyderabad,Darga Khaliz Khan,5,8000000.0,5747.0,1392.0,2.0,1.0
+Hyderabad,New Nallakunta,3,8000000.0,5714.0,1400.0,2.0,1.0
+Hyderabad,Narsingi,36,10000000.0,5670.0,1672.0,3.0,1.0
+Hyderabad,Rajendra Nagar,5,6290000.0,5667.0,1250.0,3.0,1.0
+Hyderabad,Mayuri Nagar,1,6500000.0,5652.0,1150.0,2.0,1.0
+Hyderabad,Kondakal,1,7500000.0,5639.0,1330.0,3.0,1.0
+Hyderabad,Tellapurosman Nagar Road,5,10500000.0,5577.0,1880.0,3.0,1.0
+Hyderabad,Barkatpura,3,8500000.0,5519.0,1540.0,3.0,1.0
+Hyderabad,Dd Colony,2,11250000.0,5512.0,2050.0,3.0,1.0
+Hyderabad,Alind Employees Colony,1,5654000.0,5500.0,1028.0,2.0,1.0
+Hyderabad,Chaitanyapuri,7,9300000.0,5500.0,1691.0,3.0,1.0
+Hyderabad,Gandipet,10,11100000.0,5500.0,2032.0,3.0,1.0
+Hyderabad,Jntu,1,8525000.0,5500.0,1550.0,3.0,1.0
+Hyderabad,West Marredpally,15,12000000.0,5500.0,1822.0,3.0,1.0
+Hyderabad,Rajbhavan Road Somajiguda,1,12500000.0,5435.0,2300.0,3.0,1.0
+Hyderabad,Tellapur,33,9900000.0,5396.0,1874.0,3.0,1.0
+Hyderabad,Central Excise Colony,2,8500000.0,5378.0,1575.0,3.0,1.0
+Hyderabad,Nallakunta,12,5775000.0,5350.0,1250.0,3.0,1.0
+Hyderabad,Nallagandla Road,1,6500000.0,5328.0,1220.0,2.0,1.0
+Hyderabad,Rhoda Mistri Nagar,1,6233000.0,5327.0,1170.0,2.0,1.0
+Hyderabad,Habsiguda,7,8500000.0,5312.0,1630.0,3.0,1.0
+Hyderabad,Moti Nagar,1,9800000.0,5297.0,1850.0,4.0,1.0
+Hyderabad,Hmt Hills,1,5500000.0,5238.0,1050.0,2.0,1.0
+Hyderabad,Miyapur,64,8585500.0,5206.0,1297.0,2.0,1.0
+Hyderabad,Whitefield,1,10900000.0,5190.0,2100.0,3.0,1.0
+Hyderabad,Hitex Road,1,8000000.0,5161.0,1550.0,3.0,1.0
+Hyderabad,Tirumalgiri,2,5850000.0,5139.0,1140.0,2.0,1.0
+Hyderabad,Neknampur,2,7999000.0,5104.0,1572.0,3.0,1.0
+Hyderabad,Nrsa Colony,1,5600000.0,5091.0,1100.0,2.0,1.0
+Hyderabad,Hyder Nagar,4,5015000.0,5089.0,1050.0,2.0,1.0
+Hyderabad,Saroornagar,5,4788000.0,5059.0,1040.0,2.0,1.0
+Hyderabad,Hyderabad,1,5200000.0,5049.0,1030.0,2.0,1.0
+Hyderabad,Panchavati Colony Manikonda,1,6000000.0,5046.0,1189.0,2.0,1.0
+Hyderabad,D D Colony,1,6300000.0,5040.0,1250.0,3.0,1.0
+Hyderabad,Chandanagar,16,8023000.0,5023.0,1522.0,2.5,1.0
+Hyderabad,Masab Tank,4,5450000.0,5020.0,1235.0,2.5,1.0
+Hyderabad,Aushapur,1,7500000.0,5000.0,1500.0,3.0,1.0
+Hyderabad,Balanagar,17,7550000.0,5000.0,1610.0,3.0,1.0
+Hyderabad,Kachiguda,5,4000000.0,5000.0,1000.0,2.0,1.0
+Hyderabad,Padmarao Nagar,3,5500000.0,5000.0,1100.0,3.0,1.0
+Hyderabad,Tarnaka,9,7000000.0,5000.0,1471.0,3.0,1.0
+Hyderabad,Gajulramaram Kukatpally,12,6230500.0,4998.0,1620.0,3.0,1.0
+Hyderabad,Hastinapur,1,8000000.0,4969.0,1610.0,3.0,1.0
+Hyderabad,New Maruthi Nagar,1,5200000.0,4952.0,1050.0,2.0,1.0
+Hyderabad,Chinthal Basthi,1,4700000.0,4947.0,950.0,2.0,1.0
+Hyderabad,Bandlaguda Jagir,13,7900000.0,4944.0,1775.0,3.0,1.0
+Hyderabad,Serilingampally,15,8150000.0,4939.0,1650.0,3.0,1.0
+Hyderabad,Shamshabad,1,17500000.0,4930.0,3550.0,3.0,1.0
+Hyderabad,Zamistanpur,3,6800000.0,4902.0,1320.0,3.0,1.0
+Hyderabad,Appa Junction Peerancheru,28,8204500.0,4900.0,1576.0,3.0,1.0
+Hyderabad,Mansoorabad,1,8000000.0,4878.0,1640.0,3.0,1.0
+Hyderabad,Alkapur Township,2,6850000.0,4871.0,1416.0,3.5,1.0
+Hyderabad,Chititra Medchal,1,5000000.0,4831.0,1035.0,2.0,1.0
+Hyderabad,Nacharam,17,5600000.0,4828.0,1100.0,2.0,1.0
+Hyderabad,Dr A S Rao Nagar Rd,1,4800000.0,4800.0,1000.0,2.0,1.0
+Hyderabad,Gopal Nagar,1,6000000.0,4800.0,1250.0,2.0,1.0
+Hyderabad,Karmanghat,3,6000000.0,4800.0,1250.0,2.0,1.0
+Hyderabad,Kothapet,1,6000000.0,4800.0,1250.0,2.0,1.0
+Hyderabad,Vanasthalipuram,2,6993000.0,4799.0,1448.0,3.0,1.0
+Hyderabad,Manikonda,104,7483500.0,4792.0,1600.0,3.0,1.0
+Hyderabad,Bagh Amberpet,3,5500000.0,4783.0,2100.0,3.0,1.0
+Hyderabad,Baghlingampally,1,5500000.0,4783.0,1150.0,2.0,1.0
+Hyderabad,Malkajgiri,13,6000000.0,4688.0,1200.0,2.0,1.0
+Hyderabad,Picket,1,8500000.0,4665.0,1822.0,3.0,1.0
+Hyderabad,Ramachandra Puram,2,4825000.0,4595.0,1050.0,2.0,1.0
+Hyderabad,Boduppal,7,5300000.0,4545.0,1100.0,2.0,1.0
+Hyderabad,Kompally,16,5800000.0,4545.0,1312.0,2.0,1.0
+Hyderabad,Sikh Village,1,9000000.0,4545.0,1980.0,3.0,1.0
+Hyderabad,Madhura Nagar,1,4200000.0,4511.0,931.0,2.0,1.0
+Hyderabad,Tolichowki,1,7065000.0,4500.0,1570.0,2.0,1.0
+Hyderabad,Uppalguda,3,7222000.0,4500.0,1605.0,3.0,1.0
+Hyderabad,Uppal Kalan,5,5500000.0,4455.0,1320.0,2.0,1.0
+Hyderabad,Ameerpet,1,8000000.0,4444.0,1800.0,3.0,1.0
+Hyderabad,Kismatpur,1,5000000.0,4444.0,1125.0,4.0,1.0
+Hyderabad,Lb Nagar,14,5550000.0,4425.0,1198.0,2.0,1.0
+Hyderabad,Alapathi Nagar,1,7500000.0,4412.0,1700.0,3.0,1.0
+Hyderabad,Gajularamaram,33,5256000.0,4381.0,1180.0,2.0,1.0
+Hyderabad,Quthbullapur,1,5900000.0,4370.0,1350.0,3.0,1.0
+Hyderabad,Tilak Nagar,2,5325000.0,4339.0,1268.0,2.5,1.0
+Hyderabad,Mailardevpally,1,5900000.0,4338.0,1360.0,3.0,1.0
+Hyderabad,Murad Nagar,1,4200000.0,4330.0,970.0,2.0,1.0
+Hyderabad,Attapur,13,7500000.0,4299.0,1470.0,3.0,1.0
+Hyderabad,Madhavaram Nagar Colony,1,4500000.0,4286.0,1050.0,2.0,1.0
+Hyderabad,Happy Homes Colony,1,6000000.0,4280.0,1402.0,3.0,1.0
+Hyderabad,Safilguda,2,4000000.0,4273.0,940.0,2.0,1.0
+Hyderabad,Suchitra,6,5426000.0,4267.0,1228.0,2.0,1.0
+Hyderabad,Lakdikapul,1,5600000.0,4226.0,1325.0,3.0,1.0
+Hyderabad,Mallapur,15,5500000.0,4211.0,1190.0,2.0,1.0
+Hyderabad,Toli Chowki,11,4700000.0,4211.0,1250.0,2.0,1.0
+Hyderabad,Moula Ali,5,4800000.0,4200.0,810.0,2.0,1.0
+Hyderabad,Puppalaguda,39,7100000.0,4200.0,1560.0,3.0,1.0
+Hyderabad,Almasguda,1,4800000.0,4174.0,1150.0,2.0,1.0
+Hyderabad,Miyapur Hmt Swarnapuri Colony,1,2500000.0,4167.0,600.0,1.0,1.0
+Hyderabad,Sainikpuri,7,5500000.0,4167.0,1200.0,3.0,1.0
+Hyderabad,Mettuguda,1,5400000.0,4154.0,1300.0,3.0,1.0
+Hyderabad,Cherlapalli,1,6300000.0,4137.0,1523.0,2.0,1.0
+Hyderabad,Chintalakunta,1,3500000.0,4118.0,850.0,2.0,1.0
+Hyderabad,Methodist Colony,1,3500000.0,4118.0,850.0,2.0,1.0
+Hyderabad,Secunderabad Railway Station Road,1,6500000.0,4114.0,1580.0,2.0,1.0
+Hyderabad,Sun City Padmasri Estates,1,5500000.0,4074.0,1350.0,3.0,1.0
+Hyderabad,Santoshnagar,1,4700000.0,4052.0,1160.0,3.0,1.0
+Hyderabad,Qutub Shahi Tombs,3,4500000.0,4050.0,1100.0,3.0,1.0
+Hyderabad,Pragathi Nagar,6,4500000.0,4044.0,1124.0,2.0,1.0
+Hyderabad,Narayanguda,1,6500000.0,4010.0,1621.0,3.0,1.0
+Hyderabad,Pragathi Nagar Kukatpally,18,5050000.0,4007.0,1195.0,2.0,1.0
+Hyderabad,Alwal,16,5385000.0,4000.0,1298.0,2.0,1.0
+Hyderabad,Aminpur,9,4400000.0,4000.0,1150.0,2.0,1.0
+Hyderabad,Bk Guda Road,3,4200000.0,4000.0,1050.0,2.0,1.0
+Hyderabad,Ecil,7,5720000.0,4000.0,1430.0,3.0,1.0
+Hyderabad,Ecil Cross Road,4,5500000.0,4000.0,1375.0,2.5,1.0
+Hyderabad,Ecil Main Road,6,5046500.0,4000.0,1200.0,2.0,1.0
+Hyderabad,Kushaiguda,4,4016000.0,4000.0,1004.0,2.0,1.0
+Hyderabad,Mehdipatnam,9,4200000.0,4000.0,1050.0,2.0,1.0
+Hyderabad,Residential Flat Machavaram,1,6500000.0,4000.0,1625.0,3.0,1.0
+Hyderabad,Uppal,7,4216000.0,4000.0,1060.0,2.0,1.0
+Hyderabad,As Rao Nagar,7,5700000.0,3984.0,1230.0,3.0,1.0
+Hyderabad,Bowenpally,2,4150000.0,3984.0,1040.0,2.0,1.0
+Hyderabad,Ameenpur,1,4582000.0,3950.0,1160.0,2.0,1.0
+Hyderabad,Hydershakote,1,5800000.0,3946.0,1470.0,2.0,1.0
+Hyderabad,Sun City,3,5800000.0,3946.0,1500.0,3.0,1.0
+Hyderabad,Bachupally,24,4758000.0,3900.0,1200.0,2.0,1.0
+Hyderabad,Medchal,3,4008000.0,3886.0,1050.0,2.0,1.0
+Hyderabad,Nizampet,72,4600000.0,3884.0,1163.0,2.0,1.0
+Hyderabad,Miyapur Bachupally Road,2,6000000.0,3874.0,1585.0,3.0,1.0
+Hyderabad,Whisper Valley,3,4650000.0,3870.0,1200.0,2.0,1.0
+Hyderabad,Old Alwal,1,5500000.0,3860.0,1425.0,3.0,1.0
+Hyderabad,Ghansi Bazaar,1,3500000.0,3850.0,909.0,3.0,1.0
+Hyderabad,Ramnagar Gundu,3,5000000.0,3846.0,1280.0,3.0,1.0
+Hyderabad,Balaji Hills Colony Venkatraya Nagar,1,4600000.0,3833.0,1200.0,2.0,1.0
+Hyderabad,Old Nallakunta,1,2300000.0,3833.0,600.0,1.0,1.0
+Hyderabad,Pragathi Nagar Road,2,4850000.0,3830.0,1258.0,2.5,1.0
+Hyderabad,Balapur,1,4200000.0,3818.0,1100.0,2.0,1.0
+Hyderabad,Chintradripet,1,3800000.0,3800.0,1000.0,2.0,1.0
+Hyderabad,West Venkatapuram,1,5700000.0,3800.0,1500.0,3.0,1.0
+Hyderabad,Bolarum,5,5050000.0,3783.0,1365.0,3.0,1.0
+Hyderabad,Nagole,16,5500000.0,3725.0,1375.0,3.0,1.0
+Hyderabad,Usman Nagar,1,4000000.0,3721.0,1075.0,2.0,1.0
+Hyderabad,Nizampet Road,2,4250000.0,3706.0,1145.0,2.0,1.0
+Hyderabad,Bachupaly Road Miyapur,1,4403000.0,3700.0,1190.0,2.0,1.0
+Hyderabad,Yapral,6,4440000.0,3700.0,1200.0,2.5,1.0
+Hyderabad,Macha Bolarum,1,4800000.0,3692.0,1300.0,2.0,1.0
+Hyderabad,Arvind Nagar Colony,1,3500000.0,3646.0,960.0,3.0,1.0
+Hyderabad,Trimalgherry,3,4500000.0,3636.0,1100.0,2.0,1.0
+Hyderabad,Chandrayangutta,1,5600000.0,3611.0,1551.0,3.0,1.0
+Hyderabad,Bachupally Road,11,4236000.0,3605.0,1175.0,2.0,1.0
+Hyderabad,Bk Guda Internal Road,3,2850000.0,3600.0,1000.0,2.0,1.0
+Hyderabad,Pragati Nagar,3,3800000.0,3600.0,1139.0,2.0,1.0
+Hyderabad,Dullapally,1,3675000.0,3500.0,1050.0,2.0,1.0
+Hyderabad,Kollur Road,19,4300000.0,3500.0,1245.0,2.0,1.0
+Hyderabad,Neredmet,1,3500000.0,3500.0,1000.0,2.0,1.0
+Hyderabad,Rakshapuram,1,3500000.0,3500.0,1000.0,3.0,1.0
+Hyderabad,Karimnagar,1,3500000.0,3483.0,1005.0,2.0,1.0
+Hyderabad,Pocharam,1,6600000.0,3483.0,1895.0,3.0,1.0
+Hyderabad,Paramount Colony Toli Chowki,1,3300000.0,3474.0,950.0,2.0,1.0
+Hyderabad,Krcr Colony Road,2,3881000.0,3450.0,1125.0,2.0,1.0
+Hyderabad,Ambedkar Nagar,1,3400000.0,3400.0,1000.0,2.0,1.0
+Hyderabad,Allwyn Colony,3,3900000.0,3391.0,1150.0,2.0,1.0
+Hyderabad,Lingampalli,2,3900000.0,3391.0,1150.0,2.0,1.0
+Hyderabad,Madinaguda,10,5500000.0,3391.0,1240.0,2.0,1.0
+Hyderabad,Shankarpalli,1,3900000.0,3391.0,1150.0,2.0,1.0
+Hyderabad,Kistareddypet,2,3999500.0,3333.0,1200.0,2.0,1.0
+Hyderabad,Shadnagar,3,3900000.0,3333.0,1200.0,2.0,1.0
+Hyderabad,Bongloor,1,3927000.0,3300.0,1190.0,2.0,1.0
+Hyderabad,Manneguda,1,4276000.0,3299.0,1296.0,2.0,1.0
+Hyderabad,Bhel,2,3850000.0,3276.0,1166.0,2.5,1.0
+Hyderabad,Kowkur,1,4000000.0,3252.0,1230.0,2.0,1.0
+Hyderabad,Beeramguda,28,3500000.0,3233.0,1080.0,2.0,1.0
+Hyderabad,Dammaiguda,4,4050000.0,3211.0,1275.0,2.5,1.0
+Hyderabad,Chintalmet,1,3850000.0,3208.0,1200.0,2.0,1.0
+Hyderabad,Hakimpet,1,2700000.0,3176.0,850.0,2.0,1.0
+Hyderabad,Krishna Reddy Pet,15,3300000.0,3158.0,1045.0,2.0,1.0
+Hyderabad,Mallampet,7,3900000.0,3086.0,1105.0,2.0,1.0
+Hyderabad,Patancheru Shankarpalli Road,5,4650000.0,3077.0,1450.0,3.0,1.0
+Hyderabad,Ring Road,1,2900000.0,3053.0,950.0,2.0,1.0
+Hyderabad,Kollur,3,4228000.0,3003.0,1400.0,3.0,1.0
+Hyderabad,Khizra Enclave,1,4000000.0,2963.0,1350.0,3.0,1.0
+Hyderabad,Meerpet,1,3200000.0,2963.0,1080.0,2.0,1.0
+Hyderabad,Old Bowenpally,3,4000000.0,2963.0,1350.0,3.0,1.0
+Hyderabad,Beeramguda Road,1,3500000.0,2917.0,1200.0,2.0,1.0
+Hyderabad,Paradise Circle,1,5500000.0,2915.0,1887.0,2.0,1.0
+Hyderabad,Pati,9,4450000.0,2909.0,1475.0,3.0,1.0
+Hyderabad,Kapra,5,3800000.0,2857.0,1197.0,2.0,1.0
+Hyderabad,Muthangi,2,3425000.0,2850.0,1212.0,2.5,1.0
+Hyderabad,Patancheru,13,3250000.0,2815.0,1300.0,2.0,1.0
+Hyderabad,Ktr Colony,1,2700000.0,2687.0,1005.0,2.0,1.0
+Hyderabad,Bollaram,2,4100000.0,2650.0,1535.0,3.0,1.0
+Hyderabad,Tukkuguda Airport View Point Road,2,2849000.0,2499.0,1140.0,2.0,1.0
+Hyderabad,Isnapur,1,3200000.0,2462.0,1300.0,3.0,1.0
+Hyderabad,Financial District,2,2793000.0,2450.0,1128.0,2.0,1.0
+Hyderabad,Adibatla,13,2536000.0,2300.0,1050.0,2.0,1.0
+Hyderabad,Sangeet Nagar,1,5999000.0,2222.0,2700.0,2.0,1.0
+Hyderabad,Jhangir Pet,1,2014000.0,2000.0,1007.0,2.0,1.0
+Kolkata,Bedia Danga Kasba,1,47500000.0,59375.0,800.0,2.0,1.0
+Kolkata,Mahamayatala,2,37975000.0,49923.0,925.0,2.5,1.0
+Kolkata,Kalipark,1,31200000.0,46567.0,670.0,2.0,1.0
+Kolkata,Selimpur Lane,2,24500000.0,37487.0,700.0,2.0,1.0
+Kolkata,Mohisbathan,1,37500000.0,36337.0,1032.0,2.0,1.0
+Kolkata,Baguiati Hela Battala,1,28500000.0,30811.0,925.0,2.0,1.0
+Kolkata,Murali,2,25000000.0,27778.0,900.0,2.0,1.0
+Kolkata,Sector Ii Salt Lake,1,30000000.0,26087.0,1150.0,3.0,1.0
+Kolkata,Badu Road,1,24000000.0,24267.0,989.0,2.0,1.0
+Kolkata,Residential Independent House Jadavpur,1,20000000.0,23529.0,850.0,2.0,1.0
+Kolkata,Prince Anwar Shah Rd,6,31200000.0,20013.0,1299.0,2.5,1.0
+Kolkata,Karunamoyee,1,30500000.0,19062.0,1600.0,4.0,1.0
+Kolkata,Kestopur,1,14500000.0,18125.0,800.0,2.0,1.0
+Kolkata,Vip Road,1,15000000.0,17442.0,860.0,2.0,1.0
+Kolkata,Salkia,2,17789000.0,13975.0,1175.0,2.5,1.0
+Kolkata,Bablatala,1,16800000.0,13953.0,1204.0,3.0,1.0
+Kolkata,Belghoria Expressway,8,9435500.0,12550.0,904.0,2.0,1.0
+Kolkata,Bansdroni Metro Station Road,2,9800000.0,11833.0,835.0,2.0,1.0
+Kolkata,Kalitala Road,3,10000000.0,11325.0,1265.0,3.0,1.0
+Kolkata,Kamalgachhi More,1,11800000.0,11249.0,1049.0,3.0,1.0
+Kolkata,Chatterjee Bagan,1,8970000.0,10939.0,820.0,3.0,1.0
+Kolkata,Ballygunge Place East,1,14500000.0,10538.0,1376.0,3.0,1.0
+Kolkata,Airport Area,1,8043000.0,10445.0,770.0,2.0,1.0
+Kolkata,Babu Bagan,2,7300000.0,9995.0,691.0,2.0,1.0
+Kolkata,Chingrighata,4,8200000.0,9801.0,825.0,2.0,1.0
+Kolkata,Rash Behari Avenue Connector,1,14100000.0,9792.0,1440.0,3.0,1.0
+Kolkata,New Ballygunge,1,5300000.0,9636.0,550.0,1.0,1.0
+Kolkata,Baruipur,3,7600000.0,9268.0,785.0,2.0,1.0
+Kolkata,Durganagar,1,7295999.0,9247.0,789.0,2.0,1.0
+Kolkata,Golf Green,1,7700000.0,9059.0,850.0,2.0,1.0
+Kolkata,Liluah,3,7000000.0,8940.0,783.0,2.0,1.0
+Kolkata,Sonali Park,1,12500000.0,8929.0,1400.0,3.0,1.0
+Kolkata,Kadamtala Dakshinpara Road,1,6191000.0,8844.0,700.0,2.0,1.0
+Kolkata,New Barrackpore,2,7036000.0,8689.0,822.0,2.0,1.0
+Kolkata,Joginder Garden Lane,1,10500000.0,8578.0,1224.0,3.0,1.0
+Kolkata,Ramlal Bazaar,1,8500000.0,8500.0,1000.0,2.0,1.0
+Kolkata,Bankra,1,15600000.0,8478.0,1840.0,2.0,1.0
+Kolkata,Sahid Khudiram Metro Station Road,1,8000000.0,8421.0,950.0,2.0,1.0
+Kolkata,Thakurpukur,4,5850000.0,8406.0,724.0,2.0,1.0
+Kolkata,Mominpore,7,10800000.0,8224.0,1782.0,3.0,1.0
+Kolkata,Dum Dum Cantonment,7,6800000.0,8000.0,850.0,2.0,1.0
+Kolkata,College Square,3,11500000.0,7857.0,1400.0,3.0,1.0
+Kolkata,Diamond Park,1,11000000.0,7857.0,1400.0,3.0,1.0
+Kolkata,Madurdaha Near Ruby Hospital On Em Bypass,6,10444000.0,7848.0,1310.0,3.0,1.0
+Kolkata,Mission Pally,1,6555000.0,7694.0,852.0,2.0,1.0
+Kolkata,Dumdum Italgacha,2,5864000.0,7610.0,838.0,2.0,1.0
+Kolkata,Akra,1,7500000.0,7500.0,1000.0,2.0,1.0
+Kolkata,Selimpur Road,1,10000000.0,7407.0,1350.0,3.0,1.0
+Kolkata,Sinthi,5,5500000.0,7393.0,1285.0,2.0,1.0
+Kolkata,Purba Putiary,5,6100000.0,7134.0,780.0,2.0,1.0
+Kolkata,Panchpota,4,8338000.0,7081.0,1239.0,3.0,1.0
+Kolkata,Acharya Jagadish Chandra Bose Road,1,6000000.0,7059.0,850.0,2.0,1.0
+Kolkata,New Ballygung Road,2,5627500.0,7018.0,820.0,2.0,1.0
+Kolkata,Raghunathpur,2,5575000.0,6969.0,800.0,2.0,1.0
+Kolkata,New Town Rajarhat Action Area 3,2,13250000.0,6919.0,1915.0,4.0,1.0
+Kolkata,Bow Bazaar,5,5380000.0,6897.0,780.0,2.0,1.0
+Kolkata,Nandi Bagan,1,6552000.0,6897.0,950.0,2.0,1.0
+Kolkata,Khasmallik,5,5600000.0,6871.0,851.0,3.0,1.0
+Kolkata,Kudghat Bridge,1,5400000.0,6750.0,800.0,2.0,1.0
+Kolkata,Wood Street,3,10100000.0,6733.0,1800.0,3.0,1.0
+Kolkata,Jodthbhim Newtown,1,6327000.0,6709.0,943.0,2.0,1.0
+Kolkata,Bijoygarh,6,4913000.0,6636.0,700.0,2.0,1.0
+Kolkata,Boral Main Road,1,4942000.0,6589.0,750.0,2.0,1.0
+Kolkata,Lake Gardens,20,6300000.0,6587.0,950.0,2.0,1.0
+Kolkata,Brahmapur Road,9,5000000.0,6533.0,800.0,2.0,1.0
+Kolkata,Dhakuria Station Road,10,5382000.0,6525.0,875.0,2.0,1.0
+Kolkata,Sodepur B T Road,1,7030000.0,6485.0,1084.0,3.0,1.0
+Kolkata,Beniapukur,6,11484000.0,6429.0,1875.0,3.0,1.0
+Kolkata,Rishra,10,6490500.0,6337.0,1013.0,2.5,1.0
+Kolkata,N S C Bose Road,2,6155000.0,6282.0,1185.0,2.5,1.0
+Kolkata,Sapuipara,1,5650000.0,6278.0,900.0,2.0,1.0
+Kolkata,Jagadishpur,2,7100000.0,6252.0,1153.0,2.5,1.0
+Kolkata,Action Area Ii Newtown,2,9655500.0,6226.0,1551.0,3.0,1.0
+Kolkata,Ramchandrapur,3,4637000.0,6224.0,745.0,2.0,1.0
+Kolkata,Selimpur,3,5895000.0,6205.0,950.0,2.0,1.0
+Kolkata,Kamarhati On Bt Road,6,5722500.0,6118.0,978.0,2.0,1.0
+Kolkata,Em Bypass South East,4,7812500.0,6113.0,1278.0,3.0,1.0
+Kolkata,Baghajatin,10,5500000.0,6103.0,810.0,2.0,1.0
+Kolkata,Park Circus,6,5722000.0,6058.0,972.0,2.5,1.0
+Kolkata,Kalikapur,22,6271500.0,6038.0,1390.0,3.0,1.0
+Kolkata,Tagore Park Road,1,4500000.0,6000.0,750.0,2.0,1.0
+Kolkata,Nabapally,1,4200000.0,5957.0,705.0,2.0,1.0
+Kolkata,Haltu,40,5400000.0,5941.0,841.0,2.0,1.0
+Kolkata,Dum Dum Park,7,8176000.0,5925.0,1380.0,3.0,1.0
+Kolkata,Gariahat,12,9500000.0,5922.0,1700.0,3.0,1.0
+Kolkata,Phool Bagan,4,6500000.0,5916.0,1099.0,2.5,1.0
+Kolkata,Kalikapur Gitangali Park,3,6500000.0,5909.0,1100.0,3.0,1.0
+Kolkata,Ganguly Para,1,4301000.0,5908.0,728.0,2.0,1.0
+Kolkata,Bt Road Titagarh,4,4745000.0,5840.0,967.0,2.0,1.0
+Kolkata,Lohar Bridge,1,3500000.0,5833.0,600.0,2.0,1.0
+Kolkata,East Kolkata Township,10,5950000.0,5827.0,1205.0,3.0,1.0
+Kolkata,Chotto Chandpur,2,6750000.0,5790.0,1393.0,3.0,1.0
+Kolkata,Moore Avenue,1,5500000.0,5789.0,950.0,2.0,1.0
+Kolkata,Prafulla Kanan,2,4374000.0,5755.0,760.0,2.0,1.0
+Kolkata,Ghosh Para,1,6600000.0,5739.0,1150.0,3.0,1.0
+Kolkata,Ariadaha,5,6661000.0,5734.0,1059.0,2.0,1.0
+Kolkata,Kamdahari,4,4110000.0,5718.0,762.0,2.0,1.0
+Kolkata,Noapara,2,5503000.0,5714.0,963.0,2.0,1.0
+Kolkata,Nager Bazar,3,4800000.0,5680.0,845.0,2.0,1.0
+Kolkata,Santoshpur,16,3884000.0,5671.0,1202.0,2.5,1.0
+Kolkata,Pancha Sayar,3,6800000.0,5667.0,1200.0,2.0,1.0
+Kolkata,Park Circus Road,1,5330000.0,5664.0,941.0,3.0,1.0
+Kolkata,Nazir Bagan,2,3925000.0,5660.0,695.0,2.0,1.0
+Kolkata,Ashok Nagar,9,6100000.0,5643.0,750.0,2.0,1.0
+Kolkata,Rajarhat Chowmatha,5,7200000.0,5643.0,1259.0,3.0,1.0
+Kolkata,Atabagan,1,5640000.0,5640.0,1000.0,3.0,1.0
+Kolkata,Jatragachi Flyover,1,5339000.0,5620.0,950.0,2.0,1.0
+Kolkata,Beckbagan,1,7000000.0,5600.0,1250.0,3.0,1.0
+Kolkata,Bonhooghly On Bt Road,2,6157500.0,5560.0,1284.0,2.5,1.0
+Kolkata,Ramlal Bazar,3,3300000.0,5556.0,850.0,2.0,1.0
+Kolkata,Kalighat,24,8700000.0,5514.0,1652.0,3.0,1.0
+Kolkata,Bramhapur,15,4800000.0,5512.0,804.0,2.0,1.0
+Kolkata,New Town Action Area Ii,3,7500000.0,5429.0,1160.0,3.0,1.0
+Kolkata,Rajpur,14,5054500.0,5424.0,1021.0,2.0,1.0
+Kolkata,Birati,15,4256000.0,5414.0,990.0,2.0,1.0
+Kolkata,Rash Behari Avenue,1,4200000.0,5385.0,780.0,2.0,1.0
+Kolkata,Gitanjali Metro Station Road,2,3962500.0,5361.0,1090.0,2.5,1.0
+Kolkata,Nayabad Daspara,1,4500000.0,5332.0,844.0,2.0,1.0
+Kolkata,Ward No 113,7,4500000.0,5330.0,760.0,2.0,1.0
+Kolkata,Baguihati,9,5000000.0,5303.0,1185.0,3.0,1.0
+Kolkata,Kasba,93,5572000.0,5225.0,1210.0,3.0,1.0
+Kolkata,Mankundu,15,5500000.0,5204.0,962.0,3.0,1.0
+Kolkata,Paschim Putiary,16,4800000.0,5173.0,858.0,2.0,1.0
+Kolkata,Barrackpore,13,4600000.0,5148.0,1080.0,3.0,1.0
+Kolkata,Action Area Iib Newtown,1,7445000.0,5134.0,1450.0,3.0,1.0
+Kolkata,Konnagar,55,4916000.0,5102.0,1013.0,2.0,1.0
+Kolkata,Topsia Road,10,5797000.0,5085.0,1624.0,3.0,1.0
+Kolkata,Dharmatala Road,1,3700000.0,5082.0,728.0,2.0,1.0
+Kolkata,R B Connector,2,5748500.0,5074.0,1190.0,2.5,1.0
+Kolkata,Budge Budge,13,4250000.0,5056.0,712.0,2.0,1.0
+Kolkata,Kamalgazi Flyover,2,6150000.0,5056.0,1230.0,3.0,1.0
+Kolkata,Behala Chowrasta,6,4724500.0,5054.0,1097.0,2.5,1.0
+Kolkata,Shibpur,2,7000000.0,5024.0,1390.0,3.0,1.0
+Kolkata,Harinavi,2,5700000.0,5022.0,1135.0,3.0,1.0
+Kolkata,Baguiati,28,3983500.0,5000.0,890.0,2.0,1.0
+Kolkata,Ultadanga,29,5500000.0,5000.0,1021.0,2.0,1.0
+Kolkata,Durgapur,12,7068500.0,4990.0,1199.0,2.0,1.0
+Kolkata,Narendrapur,183,5800000.0,4981.0,954.0,2.0,1.0
+Kolkata,Madurdaha,24,5241500.0,4948.0,1088.0,3.0,1.0
+Kolkata,Rahara,2,4421000.0,4928.0,898.0,2.0,1.0
+Kolkata,Naktala Road,8,6032500.0,4904.0,1580.0,3.0,1.0
+Kolkata,Purbalok,2,4307500.0,4865.0,910.0,2.0,1.0
+Kolkata,Sarsuna,20,4200000.0,4821.0,800.0,2.0,1.0
+Kolkata,Dakshineswar,8,3780000.0,4819.0,990.0,2.0,1.0
+Kolkata,Tagore Park,28,4700000.0,4818.0,902.0,2.0,1.0
+Kolkata,Regent Park,7,3850000.0,4812.0,870.0,3.0,1.0
+Kolkata,Behala,227,4761000.0,4804.0,978.0,2.0,1.0
+Kolkata,International Airport,23,4601000.0,4790.0,950.0,2.0,1.0
+Kolkata,Madurdaha Hussainpur,51,8000000.0,4790.0,1954.0,3.0,1.0
+Kolkata,Rajbari,1,3800000.0,4786.0,794.0,2.0,1.0
+Kolkata,Jadavpur,14,4530000.0,4780.0,1100.0,3.0,1.0
+Kolkata,Tiljala,76,4546000.0,4780.0,1030.0,3.0,1.0
+Kolkata,Fartabad,2,3477000.0,4776.0,728.0,2.0,1.0
+Kolkata,Bangur,8,7271500.0,4760.0,1163.0,2.5,1.0
+Kolkata,Paschim Barisha,8,4927000.0,4743.0,1100.0,3.0,1.0
+Kolkata,Maniktala,19,6650000.0,4739.0,1138.0,3.0,1.0
+Kolkata,Eastend Park Kalikapur,1,3500000.0,4730.0,740.0,2.0,1.0
+Kolkata,Anandapur,8,5109000.0,4728.0,1250.0,3.0,1.0
+Kolkata,Vip Nagar,1,4000000.0,4706.0,850.0,2.0,1.0
+Kolkata,Panihati,1,5400000.0,4696.0,1150.0,3.0,1.0
+Kolkata,Dum Dum Metro,3,3922999.0,4680.0,812.0,2.0,1.0
+Kolkata,Netaji Nagar,20,4390000.0,4667.0,900.0,2.0,1.0
+Kolkata,Shyamnagar,8,6625000.0,4659.0,1500.0,3.0,1.0
+Kolkata,Barisha Purba Para Road,60,3750000.0,4645.0,800.0,2.0,1.0
+Kolkata,Tollygunge,199,6500000.0,4620.0,1350.0,3.0,1.0
+Kolkata,Nsc Bose Road Mahamaya Tala Garia,3,3450000.0,4600.0,800.0,2.0,1.0
+Kolkata,Shalimar,4,4695000.0,4587.0,944.0,3.0,1.0
+Kolkata,Chinar Park,17,4350000.0,4571.0,1130.0,3.0,1.0
+Kolkata,Madhyamgram,195,4600000.0,4569.0,1017.0,2.0,1.0
+Kolkata,Kabardanga,1,3627000.0,4534.0,800.0,2.0,1.0
+Kolkata,Salt Lake City,77,5335000.0,4531.0,1421.0,3.0,1.0
+Kolkata,Sodepur,95,4500000.0,4529.0,992.0,2.0,1.0
+Kolkata,Hussainpur,34,5500000.0,4518.0,1196.0,3.0,1.0
+Kolkata,Lake Town,44,5600000.0,4491.0,1154.0,3.0,1.0
+Kolkata,Howrah,273,4923000.0,4480.0,1110.0,3.0,1.0
+Kolkata,Cossipore,9,7000000.0,4473.0,1565.0,4.0,1.0
+Kolkata,Baranagar,21,4600000.0,4466.0,1152.0,3.0,1.0
+Kolkata,New Shakuntala Park,1,4000000.0,4444.0,900.0,2.0,1.0
+Kolkata,Prince Anwar Shah Connector,20,4500000.0,4444.0,975.0,2.0,1.0
+Kolkata,Parnashree,5,4900000.0,4417.0,1000.0,3.0,1.0
+Kolkata,Roy Bahadur Road,1,5490000.0,4406.0,1246.0,3.0,1.0
+Kolkata,Howrah Railway Station,5,8650000.0,4394.0,1650.0,3.0,1.0
+Kolkata,Pratapaditya Road,1,4600000.0,4381.0,1050.0,2.0,1.0
+Kolkata,Salt Lake Sec Iii,3,3168000.0,4370.0,825.0,2.0,1.0
+Kolkata,Fartabad Road,2,4100000.0,4339.0,929.0,2.0,1.0
+Kolkata,Picnic Garden,12,7450000.0,4335.0,1305.0,3.0,1.0
+Kolkata,Mukundapur,122,7175000.0,4333.0,1406.0,3.0,1.0
+Kolkata,Keshtopur,172,3993000.0,4310.0,947.0,2.0,1.0
+Kolkata,Biren Roy Road,22,4398500.0,4289.0,1120.0,2.0,1.0
+Kolkata,Chandannagar,20,3550000.0,4277.0,850.0,2.0,1.0
+Kolkata,Kamalgazi,12,4075000.0,4275.0,975.0,2.0,1.0
+Kolkata,Bansdroni,64,3800000.0,4273.0,950.0,2.0,1.0
+Kolkata,Bondal Gate,1,3843000.0,4270.0,900.0,2.0,1.0
+Kolkata,Dhakuria,26,3731000.0,4268.0,875.0,2.0,1.0
+Kolkata,Rajarhat,403,4500000.0,4253.0,1043.0,3.0,1.0
+Kolkata,Garia,297,4600000.0,4245.0,1110.0,3.0,1.0
+Kolkata,Biren Roy Road West,1,4167000.0,4243.0,982.0,2.0,1.0
+Kolkata,New Town,686,5593500.0,4243.0,1336.0,3.0,1.0
+Kolkata,New Alipore Road,2,6910000.0,4239.0,1630.0,3.0,1.0
+Kolkata,Kaikhali,36,4664500.0,4235.0,1092.0,3.0,1.0
+Kolkata,Kasba Siemens,1,4051000.0,4220.0,960.0,2.0,1.0
+Kolkata,North Dumdum,19,4000000.0,4217.0,977.0,2.0,1.0
+Kolkata,Jessore Road,20,3965000.0,4215.0,952.0,2.0,1.0
+Kolkata,Patuli,30,3700000.0,4201.0,968.0,2.0,1.0
+Kolkata,Kavi Nazrul Metro Station Road,1,3693000.0,4187.0,882.0,2.0,1.0
+Kolkata,Nayabad,57,4200000.0,4148.0,980.0,3.0,1.0
+Kolkata,Buroshibtalla,2,5718000.0,4133.0,1332.0,2.5,1.0
+Kolkata,Khardah,22,3650000.0,4104.0,820.0,2.0,1.0
+Kolkata,Dum Dum,296,5311500.0,4047.0,1303.0,3.0,1.0
+Kolkata,Boral,4,3600000.0,4044.0,905.0,2.0,1.0
+Kolkata,Parui Mauza,3,4000000.0,4032.0,992.0,2.0,1.0
+Kolkata,New Town Rajarhat,2,5643000.0,3955.0,1429.0,3.0,1.0
+Kolkata,Ichapur,1,5594000.0,3939.0,1420.0,3.0,1.0
+Kolkata,Tangra,359,5370000.0,3928.0,1451.0,3.0,1.0
+Kolkata,Uttarpara Kotrung,58,4479500.0,3910.0,1064.0,3.0,1.0
+Kolkata,Mission Palli Road,3,4149000.0,3899.0,1064.0,3.0,1.0
+Kolkata,Camac Street,1,6227000.0,3892.0,1600.0,3.0,1.0
+Kolkata,Southern Avenue,3,7300000.0,3846.0,1480.0,3.0,1.0
+Kolkata,Garfa,6,4316000.0,3832.0,1232.0,3.0,1.0
+Kolkata,Kutighat,2,4149500.0,3823.0,1130.0,3.0,1.0
+Kolkata,Naktala,12,4513500.0,3798.0,1270.0,3.0,1.0
+Kolkata,Bangur Avenue,1,3032000.0,3795.0,799.0,2.0,1.0
+Kolkata,South Dum Dum,14,4030000.0,3789.0,1126.0,3.0,1.0
+Kolkata,Rajpur Sonarpur,4,3523000.0,3768.0,935.0,2.0,1.0
+Kolkata,Park Street Area,5,8800000.0,3762.0,2100.0,3.0,1.0
+Kolkata,New Alipore,85,4800000.0,3734.0,1501.0,3.0,1.0
+Kolkata,Jorabagan,6,7723000.0,3733.0,1678.0,3.0,1.0
+Kolkata,Jodhpur Park,15,4600000.0,3720.0,1300.0,3.0,1.0
+Kolkata,Botanical Garden Area,2,3297500.0,3713.0,888.0,3.0,1.0
+Kolkata,Swiss Park,4,4060500.0,3711.0,1210.0,2.0,1.0
+Kolkata,Ganguly Bagan,10,3950000.0,3704.0,1185.0,3.0,1.0
+Kolkata,Sarada Pally,4,2650000.0,3688.0,712.0,2.5,1.0
+Kolkata,Kustia,3,4000000.0,3636.0,1553.0,3.0,1.0
+Kolkata,Belghoria,26,4321500.0,3616.0,1156.0,3.0,1.0
+Kolkata,Bally Khal,1,3264000.0,3587.0,910.0,2.0,1.0
+Kolkata,Bhatenda,4,3569000.0,3529.0,933.0,2.0,1.0
+Kolkata,Joka,34,3781500.0,3523.0,1126.0,2.5,1.0
+Kolkata,Hooghly Chinsurah,11,2673000.0,3522.0,817.0,2.0,1.0
+Kolkata,Sector Iv Salt Lake,1,2638000.0,3517.0,750.0,2.0,1.0
+Kolkata,Bhawanipur,22,5300000.0,3505.0,1647.0,3.0,1.0
+Kolkata,Mali Panchghara,2,4724500.0,3500.0,1350.0,4.0,1.0
+Kolkata,New Barrackpur,1,3500000.0,3500.0,1000.0,2.0,1.0
+Kolkata,Nayabad Main Road,3,4344000.0,3478.0,1117.0,2.0,1.0
+Kolkata,Sulekha,2,2950000.0,3471.0,850.0,2.0,1.0
+Kolkata,Chkravarti Para,2,3137500.0,3467.0,918.0,2.5,1.0
+Kolkata,Airport,10,3458500.0,3462.0,972.0,2.0,1.0
+Kolkata,Reekjoyoni,2,3046500.0,3457.0,880.0,2.0,1.0
+Kolkata,Satchashipara,1,5150000.0,3433.0,1500.0,3.0,1.0
+Kolkata,Ruby Hosp Main Road,2,2518500.0,3425.0,780.0,2.0,1.0
+Kolkata,Sonarpur,121,4039000.0,3400.0,1071.0,3.0,1.0
+Kolkata,Maheshtala,30,4200000.0,3397.0,1341.0,3.0,1.0
+Kolkata,Adarshapally Surjaysen Nagar,1,3088000.0,3386.0,912.0,2.0,1.0
+Kolkata,Jodhpur Gardens,2,2760500.0,3248.0,850.0,2.0,1.0
+Kolkata,Kankurgachi Main Road,1,7100000.0,3227.0,2200.0,4.0,1.0
+Kolkata,Action Area I,2,3825000.0,3222.0,1216.0,2.5,1.0
+Kolkata,Entally,9,4788000.0,3218.0,1455.0,3.0,1.0
+Kolkata,Dunlop,3,4435000.0,3123.0,1420.0,3.0,1.0
+Kolkata,Elgin,11,5706000.0,3112.0,2410.0,4.0,1.0
+Kolkata,Beliaghata,7,3018000.0,3072.0,1870.0,3.0,1.0
+Kolkata,Garia Rathtala,1,3600000.0,3066.0,1174.0,3.0,1.0
+Kolkata,Kamardanga,6,3600000.0,3059.0,1200.0,2.0,1.0
+Kolkata,Kudgat,1,3011000.0,3011.0,1000.0,3.0,1.0
+Kolkata,Barisha,6,2763500.0,2984.0,930.0,2.0,1.0
+Kolkata,N S C Bose Road Narendrapur,20,3227500.0,2961.0,1087.0,3.0,1.0
+Kolkata,Ripon Street,1,2934000.0,2934.0,1000.0,3.0,1.0
+Kolkata,Action Area I Newtown,8,3900000.0,2926.0,1450.0,3.0,1.0
+Kolkata,Dhapa,4,4450000.0,2918.0,1888.0,3.0,1.0
+Kolkata,Kankurgachi,21,8295000.0,2915.0,2751.0,4.0,1.0
+Kolkata,Barasat,13,3000000.0,2872.0,962.0,3.0,1.0
+Kolkata,Hazra,2,3887500.0,2853.0,1350.0,3.0,1.0
+Kolkata,Behala Thana,2,3327500.0,2837.0,1173.0,3.0,1.0
+Kolkata,Sant Nagar,9,3550000.0,2817.0,1197.0,3.0,1.0
+Kolkata,Anil Maitra Road,2,9200000.0,2782.0,3307.0,4.5,1.0
+Kolkata,B T Road,2,2720000.0,2762.0,988.0,2.0,1.0
+Kolkata,Royde Park,6,3947000.0,2751.0,1106.0,2.0,1.0
+Kolkata,New Town Aa 3,9,3163000.0,2743.0,1160.0,3.0,1.0
+Kolkata,Deshbandhu Nagar,2,3150000.0,2733.0,1220.0,2.5,1.0
+Kolkata,Keyatala,1,3056000.0,2702.0,1131.0,2.0,1.0
+Kolkata,Purbalok Main Road,2,3349000.0,2628.0,1255.0,2.5,1.0
+Kolkata,Topsia,43,5577000.0,2606.0,1906.0,3.0,1.0
+Kolkata,Lake Market,1,5226000.0,2587.0,2020.0,3.0,1.0
+Kolkata,Banamalipur,3,2952000.0,2580.0,1144.0,3.0,1.0
+Kolkata,Raja Ram Mohan Roy Road,1,3171000.0,2574.0,1232.0,3.0,1.0
+Kolkata,New Town Action Area I,1,3800000.0,2533.0,1500.0,3.0,1.0
+Kolkata,Paikpara,1,4977000.0,2505.0,1987.0,4.0,1.0
+Kolkata,Bhadreswar,5,2187000.0,2499.0,863.0,2.0,1.0
+Kolkata,Ballygunge,55,4700000.0,2408.0,1855.0,3.0,1.0
+Kolkata,Jatin Das Road,2,4027500.0,2335.0,1725.0,4.0,1.0
+Kolkata,Newtown Aa Iii,3,2856000.0,2330.0,1226.0,3.0,1.0
+Kolkata,Gitanjali Park,1,2900000.0,2320.0,1250.0,2.0,1.0
+Kolkata,Bally,1,3178000.0,2207.0,1440.0,3.0,1.0
+Kolkata,Baidyabati,1,2365000.0,2200.0,1075.0,3.0,1.0
+Kolkata,Uttar Panchanna Gram,2,2300000.0,2182.0,1050.0,3.0,1.0
+Kolkata,Block O,3,3256000.0,2169.0,1501.0,3.0,1.0
+Kolkata,Garia Place,1,2850000.0,2144.0,1329.0,3.0,1.0
+Kolkata,Sealdah,8,2550000.0,2079.0,1654.0,3.0,1.0
+Kolkata,Taltala,1,4500000.0,2066.0,2178.0,5.0,1.0
+Kolkata,Action Area Iii,10,3369000.0,1940.0,2073.0,3.0,1.0
+Kolkata,Belgachia,1,2952000.0,1864.0,1584.0,4.0,1.0
+Kolkata,Rabindra Sarovar,1,2147000.0,1804.0,1190.0,2.0,1.0
+Kolkata,Alipore,111,5929000.0,1586.0,4527.0,4.0,1.0
+Kolkata,Sodepur Road,1,2160000.0,1455.0,1485.0,3.0,1.0
+Kolkata,Kayastopara,1,2100000.0,1373.0,1530.0,3.0,1.0
+Kolkata,E M Bypass,30,4338000.0,1283.0,4024.0,4.0,1.0
+Kolkata,C R Avenue,1,2200000.0,1100.0,2000.0,3.0,1.0
+Kolkata,Sarat Bose Road,1,2431000.0,486.0,5000.0,5.0,1.0
+Mumbai,Mg Road,1,420000000.0,400000.0,1050.0,2.0,1.0
+Mumbai,Agripada,1,260000000.0,223176.0,1165.0,4.0,1.0
+Mumbai,Morya Nagar,2,136800000.0,191287.0,755.0,1.5,1.0
+Mumbai,Vishnunagar,1,66600000.0,113846.0,585.0,1.0,1.0
+Mumbai,Worli Sea Face,1,150000000.0,100000.0,1500.0,2.0,1.0
+Mumbai,Haji Ali,1,140000000.0,95498.0,1466.0,2.0,1.0
+Mumbai,Poddar Road,1,100000000.0,92593.0,1080.0,2.0,1.0
+Mumbai,Byculla,1,26800000.0,82462.0,325.0,1.0,1.0
+Mumbai,Juhu Tara,1,180000000.0,81818.0,2200.0,3.0,1.0
+Mumbai,Rasayani,2,34250000.0,71058.0,482.0,1.0,1.0
+Mumbai,Malad,1,46000000.0,70769.0,650.0,1.0,1.0
+Mumbai,Hanuman Nagar,2,155000000.0,65282.0,3175.0,4.0,1.0
+Mumbai,Kharodi,1,27900000.0,62000.0,450.0,1.0,1.0
+Mumbai,Parel Village,1,39400000.0,58806.0,670.0,1.0,1.0
+Mumbai,Gulmohar Road,1,88000000.0,58667.0,1500.0,3.0,1.0
+Mumbai,Sector8 Sanpada,1,21500000.0,57641.0,373.0,1.0,1.0
+Mumbai,Kurla East,1,42500000.0,56667.0,750.0,1.0,1.0
+Mumbai,Mahalaxmi,5,122500000.0,55351.0,1706.0,3.0,1.0
+Mumbai,Churchgate,1,65000000.0,54167.0,1200.0,2.0,1.0
+Mumbai,Peddar Road,1,100000000.0,50000.0,2000.0,3.0,1.0
+Mumbai,Tardeo,5,70000000.0,48178.0,3000.0,4.0,1.0
+Mumbai,Marine Lines,1,60000000.0,45524.0,1318.0,3.0,1.0
+Mumbai,Poonam Sagar Complex,1,45000000.0,45455.0,990.0,2.0,1.0
+Mumbai,15Th Road,1,35000000.0,43750.0,800.0,2.0,1.0
+Mumbai,Pali Hill,1,35000000.0,43750.0,800.0,2.0,1.0
+Mumbai,Napeansea Road,4,83250000.0,43505.0,1906.0,3.0,1.0
+Mumbai,Mahim,2,36100000.0,41007.0,956.0,2.5,1.0
+Mumbai,Shiv Sagar Estate,1,50000000.0,40816.0,1225.0,3.0,1.0
+Mumbai,Malabar Hill,1,41000000.0,39806.0,1030.0,2.0,1.0
+Mumbai,Nere,1,26500000.0,38406.0,690.0,1.0,1.0
+Mumbai,Shivaji Colony,1,11500000.0,37705.0,305.0,1.0,1.0
+Mumbai,Khar,7,34800000.0,36120.0,950.0,2.0,1.0
+Mumbai,Lower Parel,9,45000000.0,35000.0,1557.0,3.0,1.0
+Mumbai,Azad Nagar,1,21000000.0,33871.0,620.0,2.0,1.0
+Mumbai,Vasant Vihar,7,31000000.0,32500.0,1300.0,3.0,1.0
+Mumbai,Yari Road,2,75600000.0,32184.0,2820.0,5.0,1.0
+Mumbai,Breach Candy,2,52500000.0,32090.0,1902.0,3.0,1.0
+Mumbai,Ambivali,1,35000000.0,31963.0,1095.0,2.0,1.0
+Mumbai,Vile Parle,1,24000000.0,31579.0,760.0,1.0,1.0
+Mumbai,Kondivita Road,1,25000000.0,31250.0,800.0,1.0,1.0
+Mumbai,Almeida Park,2,35500000.0,30938.0,1250.0,2.5,1.0
+Mumbai,Vikhroli,7,18900000.0,30933.0,913.0,2.0,1.0
+Mumbai,Bhakti Park,2,33900000.0,29893.0,1132.0,2.0,1.0
+Mumbai,Sector-35 Kamothe,2,31300000.0,29810.0,1050.0,2.0,1.0
+Mumbai,Four Bunglows,1,15900000.0,28909.0,550.0,1.0,1.0
+Mumbai,Ganesh Nagar,1,21000000.0,28767.0,730.0,2.0,1.0
+Mumbai,Sector-9 Ulwe,1,31500000.0,27753.0,1135.0,2.0,1.0
+Mumbai,Dadar East,2,65750000.0,27479.0,2412.0,4.0,1.0
+Mumbai,Santacruz West,13,32500000.0,27083.0,1200.0,3.0,1.0
+Mumbai,Sector 19A Nerul,1,16000000.0,26667.0,600.0,1.0,1.0
+Mumbai,Sector 2 Ulwe,1,28000000.0,26540.0,1055.0,2.0,1.0
+Mumbai,Gokuldham,1,11700000.0,26000.0,450.0,1.0,1.0
+Mumbai,Sewri,2,15750000.0,25820.0,610.0,1.0,1.0
+Mumbai,Antop Hill,5,18000000.0,25714.0,700.0,1.0,1.0
+Mumbai,Akurli Nagar,1,11399999.0,25446.0,448.0,1.0,1.0
+Mumbai,Parel,38,34500000.0,25149.0,1177.0,3.0,1.0
+Mumbai,Santacruz East,22,16500000.0,25028.0,650.0,1.0,1.0
+Mumbai,Worli Sea Fase,1,80000000.0,25000.0,3200.0,5.0,1.0
+Mumbai,Matunga East,18,29750000.0,24618.0,1075.0,2.5,1.0
+Mumbai,Nahur,2,34550000.0,24592.0,1444.0,3.0,1.0
+Mumbai,Vichumbe,1,16500000.0,24444.0,675.0,1.0,1.0
+Mumbai,Worli,23,55000000.0,24375.0,2285.0,3.0,1.0
+Mumbai,Vakola,1,21700000.0,24111.0,900.0,2.0,1.0
+Mumbai,Ville Parle East,72,28000000.0,23810.0,1092.0,2.0,1.0
+Mumbai,Beturkar Pada,4,18200000.0,23676.0,832.0,1.5,1.0
+Mumbai,Krishanlal Marwah Marg,1,21000000.0,23596.0,890.0,2.0,1.0
+Mumbai,Haridas Nagar,2,21500000.0,23544.0,912.0,2.5,1.0
+Mumbai,Shimpoli,1,21000000.0,23333.0,900.0,2.0,1.0
+Mumbai,Soniwadi Road,1,21000000.0,23333.0,900.0,2.0,1.0
+Mumbai,Vijay Nagar,1,19800000.0,23023.0,860.0,2.0,1.0
+Mumbai,Chembur Shell Colony,1,9200000.0,23000.0,400.0,1.0,1.0
+Mumbai,Shastri Nagar,2,42000000.0,22976.0,2025.0,3.5,1.0
+Mumbai,Off Shimpoli Road,1,20500000.0,22778.0,900.0,2.0,1.0
+Mumbai,Diamond Market Road,1,34100000.0,22733.0,1500.0,3.0,1.0
+Mumbai,Dn Nagar Road,1,13600000.0,22667.0,600.0,1.0,1.0
+Mumbai,4 Bunglows,2,21500000.0,22593.0,1012.0,2.0,1.0
+Mumbai,Sector-24 Kamothe,1,13899999.0,22419.0,620.0,1.0,1.0
+Mumbai,Jawahar Nagar,4,8900000.0,22120.0,410.0,1.0,1.0
+Mumbai,Sea Face,1,55000000.0,22000.0,2500.0,7.0,1.0
+Mumbai,Charkop,2,17350000.0,21713.0,817.0,2.0,1.0
+Mumbai,Vikhroli West,2,12750000.0,21464.0,592.0,1.0,1.0
+Mumbai,Dahisar West,22,12200000.0,21430.0,610.0,1.0,1.0
+Mumbai,Wadala East Wadala,13,21000000.0,21063.0,958.0,2.0,1.0
+Mumbai,Deonar,3,14000000.0,20864.0,750.0,1.0,1.0
+Mumbai,Vivek Vidyalaya Marg,1,11000000.0,20000.0,550.0,1.0,1.0
+Mumbai,Jogeshwari East,6,25500000.0,19606.0,961.0,2.0,1.0
+Mumbai,Andheri East,92,16300000.0,19524.0,884.0,2.0,1.0
+Mumbai,Pant Nagar,3,8000000.0,19481.0,700.0,1.0,1.0
+Mumbai,Sector-8 Sanpada,1,32500000.0,19345.0,1680.0,2.0,1.0
+Mumbai,No 9,1,26000000.0,19259.0,1350.0,3.0,1.0
+Mumbai,Mahatma Gandhi Road,1,24000000.0,19200.0,1250.0,3.0,1.0
+Mumbai,Samata Nagar Thakur Village,4,30500000.0,19166.0,1575.0,3.0,1.0
+Mumbai,Ramdev Park,1,7300000.0,19060.0,383.0,1.0,1.0
+Mumbai,Sec 50 New,1,19000000.0,19000.0,1000.0,2.0,1.0
+Mumbai,Thakur Village Kandivali East,3,24500000.0,18846.0,560.0,1.0,1.0
+Mumbai,Vikroli East,4,13950000.0,18833.0,750.0,2.0,1.0
+Mumbai,Prabhadevi,8,31500000.0,18559.0,1325.0,2.5,1.0
+Mumbai,Wadala,26,27900000.0,18438.0,1331.0,3.0,1.0
+Mumbai,Govandi,3,11500000.0,18400.0,650.0,1.0,1.0
+Mumbai,Raheja Vihar,2,14450000.0,18352.0,792.0,1.5,1.0
+Mumbai,Western Express Highway Kandivali East,1,23000000.0,18182.0,1265.0,2.0,1.0
+Mumbai,Patlipada,1,19000000.0,18095.0,1050.0,2.0,1.0
+Mumbai,Link Road,2,11650000.0,18014.0,650.0,1.5,1.0
+Mumbai,Pandurangwadi,1,11700000.0,18000.0,650.0,1.0,1.0
+Mumbai,Chembur,168,15000000.0,17881.0,780.0,2.0,1.0
+Mumbai,Kolshet Road,10,12150000.0,17805.0,814.0,2.0,1.0
+Mumbai,Kanjurmarg,28,16450000.0,17727.0,750.0,2.0,1.0
+Mumbai,Hiranandani Meadows,5,21500000.0,17722.0,1345.0,3.0,1.0
+Mumbai,Wadi Bandar,1,16800000.0,17684.0,950.0,2.0,1.0
+Mumbai,Rawal Pada,1,18500000.0,17586.0,1052.0,2.0,1.0
+Mumbai,Kandivali,9,14500000.0,17442.0,1020.0,2.0,1.0
+Mumbai,Sindhi Society Chembur,1,18600000.0,17432.0,1067.0,2.0,1.0
+Mumbai,Devidas Cross Lane,1,13899999.0,17375.0,800.0,2.0,1.0
+Mumbai,Pokharan Road,1,13200000.0,17188.0,768.0,2.0,1.0
+Mumbai,Worli South,2,29300000.0,17165.0,4962.0,3.5,1.0
+Mumbai,Ghatkopar East,7,35700000.0,17155.0,1015.0,2.0,1.0
+Mumbai,Tolaram Colony,2,11000000.0,17083.0,650.0,1.5,1.0
+Mumbai,Pokhran Road No 2,1,12800000.0,17067.0,750.0,2.0,1.0
+Mumbai,Natakwala Lane,1,17000000.0,17017.0,999.0,2.0,1.0
+Mumbai,Andheri West,181,22000000.0,17000.0,1250.0,3.0,1.0
+Mumbai,Kannamwar Nagar Ii,2,7750000.0,16989.0,475.0,1.0,1.0
+Mumbai,Rajendra Nagar,8,19000000.0,16943.0,1150.0,3.0,1.0
+Mumbai,Dattapada,19,18000000.0,16800.0,1050.0,2.0,1.0
+Mumbai,Magathane,33,20500000.0,16800.0,1150.0,2.0,1.0
+Mumbai,Dahisar East,20,12750000.0,16713.0,788.0,2.0,1.0
+Mumbai,Mulund West,79,18500000.0,16466.0,927.0,2.0,1.0
+Mumbai,Bandra West,23,17000000.0,16413.0,1409.0,3.0,1.0
+Mumbai,Goregaon,19,27000000.0,16410.0,1579.0,3.0,1.0
+Mumbai,Andheri,13,18000000.0,16364.0,1100.0,2.0,1.0
+Mumbai,Thakur Complex,6,15250000.0,16291.0,940.0,1.5,1.0
+Mumbai,Charkop Sector 8,1,16500000.0,16272.0,1014.0,2.0,1.0
+Mumbai,Kopara,1,19000000.0,16225.0,1171.0,2.0,1.0
+Mumbai,West Amardeep Colony,1,17600000.0,16000.0,1100.0,2.0,1.0
+Mumbai,Nalasopara East,16,7950000.0,15952.0,700.0,1.0,1.0
+Mumbai,Kalpataru,1,19500000.0,15918.0,1225.0,2.0,1.0
+Mumbai,Manvel Pada Road,1,12000000.0,15686.0,765.0,2.0,1.0
+Mumbai,Dahisar,66,14750000.0,15671.0,855.0,2.0,1.0
+Mumbai,Borivali West,191,12500000.0,15667.0,697.0,2.0,1.0
+Mumbai,Jogeshwari West,30,14000000.0,15667.0,750.0,2.0,1.0
+Mumbai,Thakur Village,10,21250000.0,15642.0,1175.0,2.0,1.0
+Mumbai,Dombivli (West),23,9500000.0,15600.0,645.0,1.0,1.0
+Mumbai,Bandra Kurla Complex,4,20350000.0,15557.0,2032.0,3.5,1.0
+Mumbai,Panch Pakhadi,2,11000000.0,15536.0,710.0,1.5,1.0
+Mumbai,Mulund East,26,9050000.0,15497.0,596.0,1.5,1.0
+Mumbai,Tps Road,1,18500000.0,15417.0,1200.0,3.0,1.0
+Mumbai,Powai,160,15050000.0,15385.0,1000.0,2.0,1.0
+Mumbai,Samata Nagar,3,20000000.0,15385.0,1100.0,3.0,1.0
+Mumbai,Greater Khanda,5,9800000.0,15333.0,950.0,2.0,1.0
+Mumbai,Ghatkopar West,42,11450000.0,15266.0,1048.0,2.0,1.0
+Mumbai,Kulupwadi,1,14500000.0,15263.0,950.0,2.0,1.0
+Mumbai,Borivali East,43,12500000.0,15179.0,900.0,2.0,1.0
+Mumbai,Vasant Vihar Thane West,4,15000000.0,15010.0,1065.0,2.0,1.0
+Mumbai,Central Avenue,6,41950000.0,14982.0,2268.0,3.5,1.0
+Mumbai,Anjurdive,3,8200000.0,14909.0,550.0,1.0,1.0
+Mumbai,Malad East,88,17750000.0,14813.0,1158.0,2.0,1.0
+Mumbai,Chandivali,2,15500000.0,14762.0,1050.0,1.0,1.0
+Mumbai,Suman Nagar,1,14900000.0,14752.0,1010.0,2.0,1.0
+Mumbai,Adaigaon,1,8400000.0,14737.0,570.0,1.0,1.0
+Mumbai,Kandivali East,164,14500000.0,14629.0,1050.0,2.0,1.0
+Mumbai,Mulund,8,17400000.0,14626.0,1180.0,2.0,1.0
+Mumbai,Goregaon East,68,16050000.0,14594.0,1315.0,2.0,1.0
+Mumbai,Suburbs,1,8000000.0,14545.0,550.0,1.0,1.0
+Mumbai,Kandivali West,116,13849999.0,14514.0,840.0,2.0,1.0
+Mumbai,Kurla,20,10050000.0,14385.0,700.0,1.0,1.0
+Mumbai,Royal Palms Goregaon East,1,7800000.0,14312.0,545.0,1.0,1.0
+Mumbai,Palm Beach,1,16500000.0,14043.0,1175.0,2.0,1.0
+Mumbai,Malad West,171,12000000.0,14000.0,872.0,2.0,1.0
+Mumbai,I C Colony,1,5500000.0,13750.0,400.0,1.0,1.0
+Mumbai,Uran,2,12700000.0,13725.0,888.0,1.5,1.0
+Mumbai,Eastern Express Highway Vikhroli,1,17000000.0,13655.0,1245.0,2.0,1.0
+Mumbai,Shreyas Colony,1,7500000.0,13636.0,550.0,1.0,1.0
+Mumbai,Thane Belapur Road Kalwa,2,8050000.0,13569.0,618.0,1.0,1.0
+Mumbai,Sahkar Nagar,1,13799999.0,13529.0,1020.0,2.0,1.0
+Mumbai,Ghatkopar,12,22750000.0,13491.0,1494.0,3.0,1.0
+Mumbai,Borivali,3,14500000.0,13469.0,980.0,2.0,1.0
+Mumbai,Sainath Nagar,4,20750000.0,13438.0,1600.0,3.0,1.0
+Mumbai,Four Bungalows,2,8250000.0,13366.0,650.0,1.5,1.0
+Mumbai,Kanjurmarg East,4,7000000.0,13333.0,500.0,1.0,1.0
+Mumbai,Sen Nagar,3,15000000.0,13333.0,1125.0,2.0,1.0
+Mumbai,Diva,1,8800000.0,13293.0,662.0,2.0,1.0
+Mumbai,Sanpada,36,17500000.0,13229.0,1250.0,2.5,1.0
+Mumbai,Willingdon,1,11000000.0,13205.0,833.0,2.0,1.0
+Mumbai,Vartak Nagar,7,9300000.0,13151.0,600.0,1.0,1.0
+Mumbai,Koper Khairane,26,10000000.0,13084.0,938.0,2.0,1.0
+Mumbai,Dokali Pada,1,8500000.0,13077.0,650.0,2.0,1.0
+Mumbai,Shil Phata,6,6850000.0,12970.0,573.0,2.0,1.0
+Mumbai,Vangani,4,5745000.0,12926.0,570.0,1.0,1.0
+Mumbai,Pokhran 2,4,9150000.0,12924.0,659.0,1.5,1.0
+Mumbai,Thane West,502,11050000.0,12903.0,880.0,2.0,1.0
+Mumbai,Bhoiwada Kalyan,1,5000000.0,12821.0,390.0,1.0,1.0
+Mumbai,Goregaon West,94,12950000.0,12816.0,1131.0,2.0,1.0
+Mumbai,Sion,10,12000000.0,12805.0,980.0,2.0,1.0
+Mumbai,Juhu,39,14600000.0,12745.0,1500.0,3.0,1.0
+Mumbai,Majiwada,11,7575000.0,12625.0,600.0,1.0,1.0
+Mumbai,Oshiwara Police Station Road,2,41350000.0,12530.0,3300.0,4.0,1.0
+Mumbai,Chembur East,16,17350000.0,12397.0,1135.0,2.0,1.0
+Mumbai,Lokhandwala,1,11500000.0,12366.0,930.0,2.0,1.0
+Mumbai,Dahisar W,1,8000000.0,12308.0,650.0,1.0,1.0
+Mumbai,Mhada Colony 20,2,12050000.0,12214.0,950.0,2.0,1.0
+Mumbai,Jankalyan Nagar,5,11500000.0,12105.0,950.0,2.0,1.0
+Mumbai,Hanuman Chowk,1,29000000.0,11822.0,2453.0,4.0,1.0
+Mumbai,Nerul,21,13000000.0,11818.0,1286.0,2.0,1.0
+Mumbai,Cbd Belapur East,6,15250000.0,11801.0,1400.0,3.0,1.0
+Mumbai,Airoli,32,7550000.0,11755.0,663.0,1.0,1.0
+Mumbai,Bhandup West,40,14650000.0,11681.0,1475.0,3.0,1.0
+Mumbai,Ghansoli,34,14250000.0,11667.0,1142.0,2.0,1.0
+Mumbai,Lokhandwala Township,1,10500000.0,11667.0,900.0,2.0,1.0
+Mumbai,Khar West,14,15250000.0,11607.0,1338.0,3.0,1.0
+Mumbai,Seawoods,44,13900000.0,11592.0,1205.0,2.0,1.0
+Mumbai,Govind Nagar,1,8600000.0,11467.0,750.0,2.0,1.0
+Mumbai,Kurla West,11,7998999.0,11303.0,695.0,1.0,1.0
+Mumbai,Dombivali,51,8294000.0,11025.0,750.0,2.0,1.0
+Mumbai,Vakola Pipeline Road,1,11000000.0,11000.0,1000.0,2.0,1.0
+Mumbai,Sector 12 Kharghar,3,12600000.0,10957.0,1150.0,2.0,1.0
+Mumbai,Tilak Nagar,2,13000000.0,10928.0,1225.0,2.5,1.0
+Mumbai,Vazira,1,4400000.0,10864.0,405.0,1.0,1.0
+Mumbai,Sector 18 Kharghar,8,13500000.0,10839.0,1225.0,2.0,1.0
+Mumbai,Sector 15 Kharghar,3,12700000.0,10744.0,1125.0,2.0,1.0
+Mumbai,Sector 7 Kharghar,1,17500000.0,10736.0,1630.0,3.0,1.0
+Mumbai,Sector 15,3,12700000.0,10714.0,1125.0,2.0,1.0
+Mumbai,Shakti Nagar,2,6250000.0,10678.0,600.0,1.5,1.0
+Mumbai,Maharashtra Nagar,1,6500000.0,10656.0,610.0,1.0,1.0
+Mumbai,Wadala East,5,6200000.0,10526.0,955.0,2.0,1.0
+Mumbai,Sector 18,3,14000000.0,10502.0,1320.0,2.0,1.0
+Mumbai,Sector 12 A,1,13200000.0,10476.0,1260.0,2.0,1.0
+Mumbai,Vrindavan Society,1,5700000.0,10459.0,545.0,1.0,1.0
+Mumbai,Kalyan East,11,11000000.0,10377.0,1060.0,2.0,1.0
+Mumbai,Kolshet,6,9400000.0,10357.0,788.0,2.0,1.0
+Mumbai,Mira Road East,452,8200000.0,10356.0,786.0,2.0,1.0
+Mumbai,Owale,2,5300000.0,10252.0,491.0,1.0,1.0
+Mumbai,Dadar West,3,12700000.0,10242.0,1240.0,2.0,1.0
+Mumbai,Anand Nagar Thane West,1,12800000.0,10240.0,1250.0,2.0,1.0
+Mumbai,Mumbai Highway,5,13500000.0,10207.0,1450.0,3.0,1.0
+Mumbai,Sector 19 Nerul,1,5100000.0,10200.0,500.0,1.0,1.0
+Mumbai,Matunga,6,8300000.0,10109.0,954.0,2.5,1.0
+Mumbai,Sector 18 Kamothe,3,6800000.0,10000.0,625.0,1.0,1.0
+Mumbai,Sector13 Khanda Colony,1,5000000.0,10000.0,500.0,1.0,1.0
+Mumbai,Sector16 Airoli,2,5050000.0,9882.0,530.0,1.0,1.0
+Mumbai,Ghodbunder Road,1,5400000.0,9872.0,547.0,1.0,1.0
+Mumbai,Mumbai Nashik Expressway,3,4500000.0,9847.0,500.0,1.0,1.0
+Mumbai,Sector 11 Belapur,1,11500000.0,9729.0,1182.0,2.0,1.0
+Mumbai,Sector9 Kamothe,7,11299999.0,9700.0,1165.0,2.0,1.0
+Mumbai,Sector-50 Seawoods,1,16000000.0,9697.0,1650.0,3.0,1.0
+Mumbai,Godrej Hill,2,4250000.0,9693.0,438.0,1.5,1.0
+Mumbai,Badlapur,7,4650000.0,9688.0,575.0,1.0,1.0
+Mumbai,Bhayandar East,18,7650000.0,9687.0,648.0,1.0,1.0
+Mumbai,Kalwa,31,6500000.0,9677.0,647.0,1.0,1.0
+Mumbai,Kopar Khairane Sector 19A,3,10500000.0,9659.0,1100.0,2.0,1.0
+Mumbai,Sector-34B Kharghar,1,9900000.0,9659.0,1025.0,2.0,1.0
+Mumbai,Sector 35I Kharghar,4,8800000.0,9448.0,912.0,1.5,1.0
+Mumbai,Manpada,3,14600000.0,9407.0,1450.0,3.0,1.0
+Mumbai,Majiwada Thane,5,15000000.0,9375.0,1400.0,3.0,1.0
+Mumbai,Koparkhairane Station Road,6,10000000.0,9348.0,1125.0,2.0,1.0
+Mumbai,Sector 35G,2,10000000.0,9344.0,1070.0,2.0,1.0
+Mumbai,Vile Parle West,7,8500000.0,9320.0,1100.0,2.0,1.0
+Mumbai,Hiranandani Estates,9,7000000.0,9313.0,860.0,2.0,1.0
+Mumbai,Sector 5,1,10500000.0,9243.0,1136.0,2.0,1.0
+Mumbai,Patel Nagar,1,6000000.0,9231.0,650.0,1.0,1.0
+Mumbai,Bangur Nagar,1,4400000.0,9167.0,480.0,1.0,1.0
+Mumbai,Sector 10 Khanda Colony,1,14000000.0,9150.0,1530.0,3.0,1.0
+Mumbai,Sector 10,6,10250000.0,9141.0,1098.0,2.0,1.0
+Mumbai,Parsik Nagar,8,8400000.0,9114.0,985.0,2.0,1.0
+Mumbai,Kolshet Industrial Area,1,7500000.0,9080.0,826.0,2.0,1.0
+Mumbai,Mira Bhayandar,1,5200000.0,8966.0,580.0,1.0,1.0
+Mumbai,Marol,4,9900000.0,8951.0,1040.0,1.5,1.0
+Mumbai,Kapurbawadi,1,8500000.0,8947.0,950.0,2.0,1.0
+Mumbai,Vasai East,17,5200000.0,8941.0,600.0,1.0,1.0
+Mumbai,Roadpali,4,9200000.0,8929.0,672.0,1.0,1.0
+Mumbai,Ranjanpada,1,9500000.0,8920.0,1065.0,2.0,1.0
+Mumbai,Sector-12 Kamothe,2,7600000.0,8899.0,765.0,1.5,1.0
+Mumbai,Bhayandar West,1,6000000.0,8824.0,680.0,1.0,1.0
+Mumbai,Sector 21 Kamothe,7,9000000.0,8765.0,620.0,1.0,1.0
+Mumbai,Mira Road,4,9900000.0,8731.0,851.0,1.5,1.0
+Mumbai,Ville Parle West,7,10800000.0,8667.0,985.0,3.0,1.0
+Mumbai,Kharghar Sector 34C,1,13200000.0,8656.0,1525.0,2.0,1.0
+Mumbai,Dhanukarwadi,1,8500000.0,8543.0,995.0,3.0,1.0
+Mumbai,Sector 36 Kharghar,5,8500000.0,8500.0,1000.0,2.0,1.0
+Mumbai,Kharghar,534,9000000.0,8494.0,1100.0,2.0,1.0
+Mumbai,Jeejamata Nagar,2,7750000.0,8479.0,932.0,2.5,1.0
+Mumbai,Bandra East,15,7598999.0,8473.0,1150.0,2.0,1.0
+Mumbai,Sector 30,1,5500000.0,8462.0,650.0,1.0,1.0
+Mumbai,Thakurli,1,6300000.0,8400.0,750.0,1.0,1.0
+Mumbai,Sector 20 Kharghar,23,8000000.0,8387.0,1000.0,2.0,1.0
+Mumbai,Mumbai Agra National Highway,2,9250000.0,8383.0,1051.0,2.0,1.0
+Mumbai,Kalamboli,9,13500000.0,8372.0,1221.0,2.0,1.0
+Mumbai,Mumbai,15,9200000.0,8364.0,653.0,2.0,1.0
+Mumbai,Sunil Nagar,1,7500000.0,8333.0,900.0,2.0,1.0
+Mumbai,Sector 11 Kamothe,1,4400000.0,8302.0,530.0,1.0,1.0
+Mumbai,Sector 19 Kharghar,10,7400000.0,8179.0,1076.0,2.0,1.0
+Mumbai,Thane,20,4500000.0,8167.0,553.0,2.0,1.0
+Mumbai,Sector 17 Ulwe,26,7250000.0,8157.0,890.0,2.0,1.0
+Mumbai,Sector 9 Airoli,1,7000000.0,8018.0,873.0,2.0,1.0
+Mumbai,Kalyan West,184,5682500.0,8015.0,700.0,1.0,1.0
+Mumbai,Sector 36 Kamothe,1,4800000.0,8000.0,600.0,1.0,1.0
+Mumbai,Ulwe,326,7500000.0,7917.0,1025.0,2.0,1.0
+Mumbai,Balkum,3,7000000.0,7913.0,1327.0,3.0,1.0
+Mumbai,Off Nepean Sea Road,1,4700000.0,7833.0,600.0,2.0,1.0
+Mumbai,Palghar,11,4517000.0,7812.0,770.0,2.0,1.0
+Mumbai,Sector 22 Kamothe,7,5000000.0,7805.0,650.0,1.0,1.0
+Mumbai,Sector12 Kamothe,9,10800000.0,7797.0,1165.0,2.0,1.0
+Mumbai,Kamothe,108,7900000.0,7778.0,1005.0,2.0,1.0
+Mumbai,Sector 11 Kharghar,2,8250000.0,7709.0,1101.0,2.5,1.0
+Mumbai,Padle Gaon,1,5350000.0,7698.0,695.0,1.0,1.0
+Mumbai,Palava,9,6500000.0,7692.0,1150.0,3.0,1.0
+Mumbai,Sector-18 Ulwe,13,8900000.0,7692.0,1175.0,2.0,1.0
+Mumbai,Sector34 A Kharghar,1,5000000.0,7692.0,650.0,1.0,1.0
+Mumbai,Panvel,170,8200000.0,7683.0,993.0,2.0,1.0
+Mumbai,Sector-13 Kharghar,1,10500000.0,7664.0,1370.0,3.0,1.0
+Mumbai,Neral,4,4837500.0,7578.0,666.0,1.0,1.0
+Mumbai,Sector 21 Ulwe,1,7200000.0,7563.0,952.0,2.0,1.0
+Mumbai,Sector 19 Kamothe,1,8700000.0,7500.0,1160.0,2.0,1.0
+Mumbai,Petali,2,3900000.0,7465.0,548.0,1.0,1.0
+Mumbai,Taloje,1,3200000.0,7407.0,432.0,1.0,1.0
+Mumbai,Bhiwandi,27,7500000.0,7403.0,1021.0,2.0,1.0
+Mumbai,Sector-3 Ulwe,9,11000000.0,7393.0,1440.0,2.0,1.0
+Mumbai,Sector 20 Kamothe,3,5000000.0,7368.0,578.0,1.0,1.0
+Mumbai,Karanjade,33,6300000.0,7344.0,654.0,1.0,1.0
+Mumbai,Sector 5 Ulwe,6,9050000.0,7280.0,1220.0,2.0,1.0
+Mumbai,Navi Basti,6,7406500.0,7242.0,1162.0,2.0,1.0
+Mumbai,Mira Road And Beyond,20,6200000.0,7162.0,760.0,2.0,1.0
+Mumbai,Sector12 New Panvel,1,9000000.0,7143.0,1260.0,2.0,1.0
+Mumbai,Sector-8 Ulwe,6,9200000.0,7134.0,1421.0,2.5,1.0
+Mumbai,Vasai,45,4700000.0,7077.0,685.0,2.0,1.0
+Mumbai,Gandhar Nagar,1,4999000.0,7041.0,710.0,1.0,1.0
+Mumbai,Ambivli,1,4500000.0,7031.0,640.0,1.0,1.0
+Mumbai,Koproli,31,4500000.0,7000.0,650.0,2.0,1.0
+Mumbai,Vasai West,21,5500000.0,7000.0,750.0,2.0,1.0
+Mumbai,Sector 21 Kharghar,2,5950000.0,6924.0,925.0,2.0,1.0
+Mumbai,Rustomjee Global City,1,3100000.0,6889.0,450.0,1.0,1.0
+Mumbai,Kharegaon,4,2950000.0,6853.0,438.0,1.0,1.0
+Mumbai,Dombivali East,28,5900000.0,6787.0,610.0,1.0,1.0
+Mumbai,Sector-5 Kamothe,1,3800000.0,6786.0,560.0,1.0,1.0
+Mumbai,Sector35D Kharghar,4,6900000.0,6748.0,900.0,1.5,1.0
+Mumbai,Sector13 Kharghar,1,3700000.0,6727.0,550.0,1.0,1.0
+Mumbai,Mumbai Central,6,3550000.0,6725.0,578.0,1.0,1.0
+Mumbai,Powai Lake,4,5950000.0,6723.0,885.0,2.0,1.0
+Mumbai,Titwala,26,5250000.0,6587.0,648.0,1.0,1.0
+Mumbai,Dharavi,1,4200000.0,6462.0,650.0,1.0,1.0
+Mumbai,Saki Naka,2,7900000.0,6361.0,1242.0,3.0,1.0
+Mumbai,Kasar Vadavali,1,7300000.0,6353.0,1149.0,3.0,1.0
+Mumbai,Ambernath West,19,4800000.0,6266.0,644.0,1.0,1.0
+Mumbai,Kalyan,3,3985000.0,6261.0,670.0,1.0,1.0
+Mumbai,Nilje Gaon,3,4950000.0,6250.0,693.0,1.0,1.0
+Mumbai,Kavesar,6,6849500.0,6227.0,1100.0,2.0,1.0
+Mumbai,Sector-6A Kamothe,1,3600000.0,6207.0,580.0,1.0,1.0
+Mumbai,Haware City,5,5556000.0,6160.0,902.0,2.0,1.0
+Mumbai,Taloja Panchanand,8,5300000.0,6142.0,1022.0,2.0,1.0
+Mumbai,Sector-9 Ghansoli,1,14800000.0,6128.0,2415.0,4.0,1.0
+Mumbai,It Colony,3,4100000.0,6119.0,670.0,2.0,1.0
+Mumbai,Dronagiri,29,5000000.0,6087.0,688.0,1.0,1.0
+Mumbai,Naigaon East,59,3400000.0,6000.0,540.0,1.0,1.0
+Mumbai,Palidevad,1,3300000.0,6000.0,550.0,1.0,1.0
+Mumbai,Syndicate,1,2300000.0,5974.0,385.0,1.0,1.0
+Mumbai,Link Road Borivali West,1,7500000.0,5769.0,1300.0,2.0,1.0
+Mumbai,Virar,119,4067000.0,5759.0,715.0,2.0,1.0
+Mumbai,Ambernath East,16,3914500.0,5693.0,728.0,1.0,1.0
+Mumbai,Ulwe Sector 19,1,3700000.0,5692.0,650.0,1.0,1.0
+Mumbai,Vile Parle E,1,12800000.0,5689.0,2250.0,4.0,1.0
+Mumbai,Shirgaon,4,3225000.0,5679.0,655.0,1.0,1.0
+Mumbai,Sector 6,1,9000000.0,5678.0,1585.0,3.0,1.0
+Mumbai,Sector 30 Kharghar,3,4500000.0,5625.0,800.0,1.0,1.0
+Mumbai,Belapur,28,8750000.0,5576.0,1350.0,3.0,1.0
+Mumbai,Taloja,66,4200000.0,5560.0,690.0,1.0,1.0
+Mumbai,Roadpali Navimumbai,3,8250000.0,5508.0,1139.0,2.0,1.0
+Mumbai,Manpada Near Tiku Ji Ni Wadi,1,13200000.0,5500.0,2400.0,3.0,1.0
+Mumbai,Kamothe Sector 16,3,6200000.0,5462.0,1192.0,2.0,1.0
+Mumbai,Virar East,17,3000000.0,5422.0,555.0,1.0,1.0
+Mumbai,Kewale,6,5800000.0,5413.0,970.0,2.0,1.0
+Mumbai,Katrap,1,3300000.0,5392.0,612.0,2.0,1.0
+Mumbai,Bhayandarpada,1,3750000.0,5365.0,699.0,2.0,1.0
+Mumbai,Yogi Hills,1,4500000.0,5294.0,850.0,2.0,1.0
+Mumbai,Sector 23 Ulwe,3,4900000.0,5200.0,690.0,1.0,1.0
+Mumbai,Badlapur West,8,3591000.0,5187.0,660.0,1.0,1.0
+Mumbai,Sriprastha,3,4300000.0,5119.0,840.0,2.0,1.0
+Mumbai,Taloja Bypass Nitalas Link Road,1,3500000.0,5072.0,690.0,1.0,1.0
+Mumbai,Diva Gaon,1,2900000.0,5043.0,575.0,1.0,1.0
+Mumbai,Khalapur,2,4049500.0,5016.0,766.0,1.0,1.0
+Mumbai,Badlapur East,41,3600000.0,4886.0,675.0,1.0,1.0
+Mumbai,Shilphata Road Thane,1,4300000.0,4859.0,885.0,2.0,1.0
+Mumbai,Kapur Bawdi,2,9900000.0,4831.0,1710.0,3.0,1.0
+Mumbai,Nala Sopara,197,2900000.0,4746.0,585.0,1.0,1.0
+Mumbai,Sector-26 Taloja,1,2100000.0,4667.0,450.0,1.0,1.0
+Mumbai,Rutu Enclave,1,3400000.0,4658.0,730.0,1.0,1.0
+Mumbai,Goregaon (East),1,6500000.0,4626.0,1405.0,3.0,1.0
+Mumbai,Virar West,16,3724000.0,4456.0,830.0,1.5,1.0
+Mumbai,Nalasopara West,28,2450000.0,4410.0,582.0,1.0,1.0
+Mumbai,Koldongri,1,4800000.0,4364.0,1100.0,3.0,1.0
+Mumbai,Kasheli,6,2720000.0,4253.0,595.0,1.0,1.0
+Mumbai,Boisar,67,3650000.0,4186.0,820.0,2.0,1.0
+Mumbai,Vashi,13,6900000.0,3805.0,1212.0,3.0,1.0
+Mumbai,Ambarnath,4,2520000.0,3777.0,666.0,1.0,1.0
+Mumbai,Karave Nagar,1,7800000.0,3750.0,2080.0,3.0,1.0
+Mumbai,Vasind,1,2000000.0,3704.0,540.0,1.0,1.0
+Mumbai,Asangaon,1,2035000.0,3545.0,574.0,1.0,1.0
+Mumbai,Sector16 Ulwe,1,2300000.0,3538.0,650.0,1.0,1.0
+Mumbai,Seven Bunglow,1,3200000.0,3520.0,909.0,2.0,1.0
+Mumbai,Girgaon,1,3700000.0,3345.0,1106.0,3.0,1.0
+Mumbai,Versova,1,3100000.0,3298.0,940.0,2.0,1.0
+Mumbai,Phase 2,1,11000000.0,3235.0,3400.0,4.0,1.0
+Mumbai,Vedant Complex,1,2580000.0,3225.0,800.0,3.0,1.0
+Mumbai,Gulal Wadi,1,4000000.0,3200.0,1250.0,2.0,1.0
+Mumbai,Chedda Nagar,1,2400000.0,3097.0,775.0,2.0,1.0
+Mumbai,Karjat,10,2100000.0,3026.0,694.0,1.0,1.0
+Mumbai,Sector 58A Seawoods Navi,1,5700000.0,3000.0,1900.0,4.0,1.0
+Mumbai,Sector 10 Kamothe,1,4200000.0,2897.0,1450.0,3.0,1.0
+Mumbai,Khopoli,4,5433000.0,2711.0,1765.0,2.5,1.0
+Mumbai,Grant Road West,2,4025000.0,2133.0,1900.0,3.0,1.0
+Mumbai,Ulhasnagar 4,1,2050000.0,2050.0,1000.0,2.0,1.0
+Mumbai,Gundavali Gaothan,1,2164000.0,1967.0,1100.0,2.0,1.0
+Mumbai,Vitthalwadi,1,3000000.0,1500.0,2000.0,3.0,1.0
+Mumbai,Upper Worli,1,3300000.0,943.0,3500.0,7.0,1.0

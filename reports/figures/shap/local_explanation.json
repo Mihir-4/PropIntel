@@ -1,0 +1,68 @@
+{
+  "actual_price": 7450000.0,
+  "predicted_price": 6789392.289153837,
+  "base_value_log": 15.92540320523505,
+  "property_index": 8,
+  "top_factors": [
+    {
+      "feature": "market_volatility",
+      "label": "market_volatility",
+      "shap_value": -0.04170435781951027,
+      "direction": "decreases"
+    },
+    {
+      "feature": "area_category_XLarge",
+      "label": "Area_Category: XLarge",
+      "shap_value": -0.0380879775868433,
+      "direction": "decreases"
+    },
+    {
+      "feature": "bhk",
+      "label": "BHK Count",
+      "shap_value": -0.028403834511893464,
+      "direction": "decreases"
+    },
+    {
+      "feature": "infrastructure_score",
+      "label": "infrastructure_score",
+      "shap_value": -0.026251190687027824,
+      "direction": "decreases"
+    },
+    {
+      "feature": "population_density",
+      "label": "population_density",
+      "shap_value": 0.02192243767084546,
+      "direction": "increases"
+    },
+    {
+      "feature": "prime_location_flag",
+      "label": "Prime Location",
+      "shap_value": -0.02046846220635902,
+      "direction": "decreases"
+    },
+    {
+      "feature": "crime_index",
+      "label": "Crime Index",
+      "shap_value": -0.019763479953951574,
+      "direction": "decreases"
+    },
+    {
+      "feature": "bhk_category_Compact",
+      "label": "Bhk_Category: Compact",
+      "shap_value": -0.017575252551414705,
+      "direction": "decreases"
+    },
+    {
+      "feature": "bhk_category_Family",
+      "label": "Bhk_Category: Family",
+      "shap_value": -0.01633476570381749,
+      "direction": "decreases"
+    },
+    {
+      "feature": "area_category_Small",
+      "label": "Area_Category: Small",
+      "shap_value": 0.015149033465918352,
+      "direction": "increases"
+    }
+  ]
+}

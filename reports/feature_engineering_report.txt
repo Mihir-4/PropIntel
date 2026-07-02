@@ -1,0 +1,93 @@
+======================================================================
+FEATURE ENGINEERING REPORT (PHASE 1.3C)
+Generated: 2026-06-30T13:25:14.894451
+Runtime:   1.84 seconds
+======================================================================
+
+OUTPUT DATASET SUMMARY:
+----------------------------------------------------------------------
+  Rows:       34,990
+  Columns:    39
+  File Size:  7.77 MB
+
+COLUMN INVENTORY:
+----------------------------------------------------------------------
+  Column                              Dtype      Non-Null%  Source
+  ------------------------------------------------------------------
+  property_id                         object      100.0%     metadata
+  source_dataset                      object      100.0%     metadata
+  source_file                         object      100.0%     metadata
+  city                                object      100.0%     raw
+  locality_raw                        object      100.0%     raw
+  locality                            object      100.0%     raw
+  property_type                       object       17.4%     raw
+  bhk                                 float64     100.0%     raw
+  area_sqft                           float64     100.0%     raw
+  furnishing                          object       15.5%     raw
+  parking                             boolean      82.6%     raw
+  amen_gymnasium                      boolean      82.6%     raw (amenity)
+  amen_swimming_pool                  boolean      82.6%     raw (amenity)
+  amen_clubhouse                      boolean      82.6%     raw (amenity)
+  amen_24x7_security                  boolean      82.6%     raw (amenity)
+  amen_lift_available                 boolean      82.6%     raw (amenity)
+  amen_power_backup                   boolean      82.6%     raw (amenity)
+  amen_landscaped_gardens             boolean      82.6%     raw (amenity)
+  amen_shopping_mall                  boolean      82.6%     raw (amenity)
+  amen_hospital                       boolean      82.6%     raw (amenity)
+  amen_school                         boolean      82.6%     raw (amenity)
+  listed_price                        float64     100.0%     raw
+  price_per_sqft                      float64     100.0%     derived (price/area)
+  listing_density                     int64       100.0%     derived (locality)
+  locality_price_pct_rank             float64     100.0%     derived (locality)
+  amenity_score                       object       82.6%     derived (amenities)
+  crime_index                         int64       100.0%     lookup (market)
+  population_density                  int64       100.0%     lookup (market)
+  annual_appreciation_pct             float64     100.0%     lookup (market)
+  rental_yield_pct                    float64     100.0%     lookup (market)
+  market_volatility                   int64       100.0%     lookup (market)
+  growth_score                        int64       100.0%     lookup (market)
+  infrastructure_score                int64       100.0%     lookup (market)
+  city_price_percentile               float64     100.0%     derived (rank)
+  luxury_flag                         boolean     100.0%     derived (flag)
+  prime_location_flag                 boolean     100.0%     derived (flag)
+  area_category                       category    100.0%     derived (binned)
+  bhk_category                        object      100.0%     derived (binned)
+  area_per_bhk                        float64     100.0%     derived (ratio)
+
+LOCALITY STATISTICS GENERATED:
+----------------------------------------------------------------------
+  Total localities: 2294
+    Ahmedabad         508 localities
+    Bangalore         302 localities
+    Chennai           185 localities
+    Delhi             339 localities
+    Hyderabad         243 localities
+    Kolkata           306 localities
+    Mumbai            411 localities
+
+FEATURE VALUE DISTRIBUTIONS:
+----------------------------------------------------------------------
+
+  area_category:
+    Medium                 8809  ( 25.2%)
+    Small                  8753  ( 25.0%)
+    XLarge                 8741  ( 25.0%)
+    Large                  8687  ( 24.8%)
+
+  bhk_category:
+    Compact               17671  ( 50.5%)
+    Family                12833  ( 36.7%)
+    Large                  3723  ( 10.6%)
+    Luxury                  763  (  2.2%)
+
+  luxury_flag:
+    False                 34534  ( 98.7%)
+    True                    456  (  1.3%)
+
+  prime_location_flag:
+    False                 30630  ( 87.5%)
+    True                   4360  ( 12.5%)
+
+Output: data/processed/03_feature_engineered_properties.csv
+Localities: data/processed/locality_statistics.csv
+======================================================================

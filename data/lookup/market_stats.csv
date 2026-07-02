@@ -1,0 +1,8 @@
+city,crime_index,population_density,annual_appreciation_pct,rental_yield_pct,market_volatility,growth_score,infrastructure_score
+Mumbai,42,20694,7.5,2.8,55,75,82
+Delhi,48,11297,7.0,3.2,60,72,80
+Bangalore,38,4378,9.0,4.1,45,88,78
+Hyderabad,35,18480,10.0,3.8,40,90,76
+Chennai,32,26553,7.5,3.5,42,70,74
+Kolkata,40,24306,6.5,3.0,50,60,68
+Ahmedabad,28,11948,8.0,3.5,38,82,72
