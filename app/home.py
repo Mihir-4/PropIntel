@@ -1,6 +1,9 @@
 import streamlit as st
 
-st.set_page_config(page_title="Test")
+st.set_page_config(page_title="Debug")
 
-st.title("PropIntel Test")
-st.success("If you can see this, Streamlit Cloud works.")
+st.write("Started")
+
+from app.theme import inject_css
+
+st.write("Theme imported")
