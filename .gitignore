@@ -2,3 +2,5 @@ Task 7(Real Estate Platform) temp/
 Task 7(Real Estate Platform).zip
 *.zip
 .venv
+__pycache__/
+*.py[cod]
